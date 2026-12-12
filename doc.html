@@ -1,136 +1,139 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Đọc sách – Sách nói Công nghệ 12</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nghe bài học – Công nghệ 12</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1512);--ink:light-dark(#14201a,#e8f1ec);--mute:light-dark(#4d5e55,#a6b8ae);--card:light-dark(#f2f7f3,#16221d);--line:light-dark(#d4e2d8,#2a3a32);--g:light-dark(#1f7a3e,#5fd08a);--gd:#135a2c;--b:light-dark(#0b6fa4,#5cc0f2);--bd:#0a4f78;--acc:#e8a317;--hl:light-dark(#fff1b8,#4a3d10);--t:var(--g);--td:var(--gd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body.aq{--t:var(--b);--td:var(--bd)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;padding-bottom:120px}
+a{color:inherit}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
-<body class="page-reader theme-forest">
-  <header class="reader-topbar">
-    <div class="container container--reader">
-      <div class="reader-topbar__row">
-        <a class="btn-back" href="index.html" aria-label="Về mục lục">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="8" y1="6" x2="21" y2="6"></line>
-            <line x1="8" y1="12" x2="21" y2="12"></line>
-            <line x1="8" y1="18" x2="21" y2="18"></line>
-            <circle cx="4" cy="6" r="1"></circle>
-            <circle cx="4" cy="12" r="1"></circle>
-            <circle cx="4" cy="18" r="1"></circle>
-          </svg>
-          <span class="btn-back__label">Mục lục</span>
-        </a>
+<body>
 
-        <div class="reader-topbar__lesson">
-          <div class="reader-topbar__badge" id="lesson-badge">Bài 1</div>
-          <div class="reader-topbar__title" id="lesson-title">Đang tải...</div>
-        </div>
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:10px;padding-top:8px;padding-bottom:8px}
+.ml{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.tt{font-size:14px;line-height:1.3;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tt b{color:var(--t)}
+.prog{height:4px;background:var(--line)}.prog i{display:block;height:100%;width:0;background:var(--t);transition:width .3s}
+</style>
+<header class="top"><div class="wrap"><a class="ml" href="index.html">&#9776; Mục lục</a><div class="tt" id="tt"><b>Đang tải…</b></div></div><div class="prog"><i id="prog"></i></div></header>
 
-        <div class="reader-topbar__counter" id="page-counter" aria-live="polite">Trang 1 / 1</div>
-      </div>
-    </div>
-    <div class="progress-track" role="progressbar" id="progress-bar" aria-valuemin="1" aria-valuemax="1" aria-valuenow="1" aria-label="Tiến độ đọc bài">
-      <div class="progress-track__fill" id="progress-fill"></div>
-    </div>
-  </header>
+<style>
+.head{padding:22px 0 6px}
+.head small{display:block;font-size:14px;font-weight:600;color:var(--mute)}
+.head h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:4px 0 0;font-weight:800;color:var(--ink)}
+.tag{display:inline-block;font-size:15px;font-weight:700;color:#fff;background:var(--td);border-radius:8px;padding:1px 10px;margin-right:8px;vertical-align:4px}
+.muc{background:var(--card);border-left:4px solid var(--acc);border-radius:12px;padding:12px 16px;margin:14px 0 6px}
+.muc p{margin:0}.muc .lv1{list-style:upper-roman;padding-left:28px;margin:6px 0 0}.muc .lv1>li{font-weight:600;margin:4px 0}
+.muc .lv2{list-style:decimal;font-weight:400;padding-left:22px;margin:2px 0}.muc .sau{margin-top:6px;font-size:15px;color:var(--mute);font-style:italic}
+.card{background:var(--card);border-radius:18px;padding:18px;margin:16px 0;border:2px solid transparent;transition:border-color .25s,box-shadow .25s;cursor:pointer;scroll-margin-top:84px}
+.card.on{border-color:var(--t);box-shadow:0 0 0 4px color-mix(in srgb,var(--t) 18%,transparent)}
+.card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;margin-bottom:14px}
+.card h2{font-size:21px;line-height:1.25;margin:0;color:var(--t);font-weight:800}
+.card h2 span{font-size:13px;font-weight:700;color:var(--mute);display:block;margin-bottom:2px}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-top:12px}
+.box p{margin:0;font-weight:600;font-size:16px}.box ol{margin:4px 0 0;padding-left:24px}.box li{margin:3px 0}
+.ld{margin:14px 0 0;font-size:17px;line-height:1.75}
+.ld s{text-decoration:none;border-radius:4px;transition:background .2s}
+.ld s.hl{background:var(--hl);box-shadow:0 0 0 3px var(--hl)}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.nav a{flex:1 1 220px;display:flex;align-items:center;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);text-decoration:none;font-weight:600;font-size:15px}
+.nav a:last-child{justify-content:flex-end;text-align:right}
+.note{font-size:14px;color:var(--mute);text-align:center;margin:8px 0 20px}
+</style>
+<main class="wrap" id="main"></main>
 
-  <main class="reader-main">
-    <div class="container container--reader">
-      <article class="page-card" id="page-card" aria-label="Nội dung trang sách">
-        <div class="page-media" id="page-media">
-          <img class="page-media__img" id="page-image" alt="" decoding="async">
-          <div class="page-media__placeholder" id="page-placeholder" hidden>
-            <svg class="page-media__placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-              <circle cx="8.5" cy="8.5" r="1.5"></circle>
-              <polyline points="21 15 16 10 5 21"></polyline>
-            </svg>
-            <span class="page-media__placeholder-text" id="placeholder-caption">Hình minh hoạ trang sách</span>
-          </div>
-        </div>
+<style>
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.bar .in{max-width:820px;margin:0 auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center}
+.bar button{font:inherit;font-size:15px;font-weight:600;min-height:46px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px;cursor:pointer}
+.bar button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.bar #play{background:var(--td);color:#fff;border-color:transparent;min-width:120px;font-size:17px}
+.bar .sp{display:flex;gap:4px}.bar .sp button{padding:0 10px;min-width:52px}.bar .sp button.on{background:var(--t);color:var(--bg);border-color:transparent}
+.msg{max-width:820px;margin:0 auto;font-size:13px;color:var(--mute);text-align:center;min-height:0}
+</style>
+<div class="bar"><div class="in">
+<button id="prev" aria-label="Mục trước">&#9664;</button>
+<button id="play">&#9654; Nghe</button>
+<button id="next" aria-label="Mục sau">&#9654;&#9654;</button>
+<div class="sp" id="sp"><button data-r="0.8">0,8x</button><button data-r="1" class="on">1x</button><button data-r="1.2">1,2x</button></div>
+</div><div class="msg" id="msg"></div></div>
 
-        <div class="page-body">
-          <h1 class="page-title" id="page-title">Đang tải nội dung...</h1>
-
-          <ul class="keypoints-list" id="keypoints-list" aria-label="Các ý chính"></ul>
-
-          <div class="reading-options" aria-label="Tuỳ chọn đọc">
-            <div class="speed-group" role="group" aria-label="Tốc độ đọc">
-              <span class="speed-group__label">Tốc độ:</span>
-              <button type="button" class="speed-btn" data-rate="0.8" aria-pressed="false">0,8x</button>
-              <button type="button" class="speed-btn" data-rate="1" aria-pressed="true">1x</button>
-              <button type="button" class="speed-btn" data-rate="1.2" aria-pressed="false">1,2x</button>
-            </div>
-
-            <button type="button" class="auto-toggle" id="btn-auto-next" aria-pressed="false">
-              <span>Tự sang trang</span>
-              <span class="auto-toggle__pill" aria-hidden="true"></span>
-            </button>
-          </div>
-
-          <p class="audio-notice" id="audio-notice" role="status" aria-live="polite" hidden></p>
-
-          <p class="reading-text" id="reading-text"></p>
-
-          <div class="lesson-nav-row">
-            <a class="lesson-nav-link" id="prev-lesson-link" href="doc.html#bai-1" hidden>
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="15 18 9 12 15 6"></polyline>
-              </svg>
-              <span id="prev-lesson-label">Bài trước</span>
-            </a>
-
-            <a class="lesson-nav-link" id="next-lesson-link" href="doc.html#bai-2" hidden>
-              <span id="next-lesson-label">Bài tiếp theo</span>
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="9 18 15 12 9 6"></polyline>
-              </svg>
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <p class="shortcuts-hint">Phím tắt: Mũi tên trái / phải để chuyển trang, phím Cách để nghe hoặc tạm dừng. Trên điện thoại có thể vuốt ngang để sang trang.</p>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <p>Nguồn: SGK Công nghệ 12 – Lâm nghiệp, Thủy sản (Kết nối tri thức với cuộc sống)</p>
-  </footer>
-
-  <nav class="reader-dock" aria-label="Điều khiển đọc sách">
-    <div class="container container--reader reader-dock__inner">
-      <button type="button" class="nav-btn" id="btn-prev" aria-label="Trang trước">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <polyline points="15 18 9 12 15 6"></polyline>
-        </svg>
-        <span class="nav-btn__label">Trang trước</span>
-      </button>
-
-      <button type="button" class="play-btn" id="btn-play" aria-label="Nghe đọc trang này">
-        <svg class="icon" id="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <polygon points="6 4 20 12 6 20 6 4"></polygon>
-        </svg>
-        <svg class="icon" id="icon-pause" viewBox="0 0 24 24" fill="currentColor" hidden aria-hidden="true">
-          <rect x="6" y="4" width="4" height="16" rx="1"></rect>
-          <rect x="14" y="4" width="4" height="16" rx="1"></rect>
-        </svg>
-        <span id="btn-play-label">Nghe</span>
-      </button>
-
-      <button type="button" class="nav-btn" id="btn-next" aria-label="Trang sau">
-        <span class="nav-btn__label">Trang sau</span>
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <polyline points="9 18 15 12 9 6"></polyline>
-        </svg>
-      </button>
-    </div>
-  </nav>
-
-  <script src="app.js" defer></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const so=['','một','hai','ba','bốn','năm','sáu','bảy','tám'];
+let D,lesson,cards=[],cur=0,playing=false,rate=1,audio=new Audio(),timings=null,utter=null,sents=[];
+try{rate=parseFloat(localStorage.getItem('cn12_rate'))||1}catch(e){}
+function splitSent(t){const out=[];const re=/[^.?!]+[.?!]*\s*/g;let m;while((m=re.exec(t))){if(m[0].trim())out.push({s:m.index,e:m.index+m[0].length,t:m[0]})}return out}
+function render(){
+  const n=parseInt((location.hash.match(/bai-(\d+)/)||[])[1]||'1');
+  lesson=D.bai.find(b=>b.so===n)||D.bai[0];
+  document.body.classList.toggle('aq',lesson.so>7);
+  const ch=D.chuong.find(c=>c.bai.includes(lesson.so));
+  document.title='Bài '+lesson.so+': '+lesson.ten+' – Công nghệ 12';
+  $('#tt').innerHTML='<b>Bài '+lesson.so+'</b> · '+esc(lesson.ten);
+  let h='<div class="head"><small>Chương '+esc(ch?ch.so:'')+' · '+esc(ch?ch.ten:'')+'</small><h1><span class="tag">Bài '+lesson.so+'</span>'+esc(lesson.ten)+'</h1></div>';
+  if(lesson.dan_y){h+='<div class="muc"><p><b>'+esc(lesson.dan_y.tieu_de)+':</b></p><ol class="lv1">'+lesson.dan_y.muc.map(m=>'<li>'+esc(m.ten)+(m.y.length?':<ol class="lv2">'+m.y.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>':'')+'</li>').join('')+'</ol><p class="sau">Sau đây lần lượt tìm hiểu từng nội dung.</p></div>'}
+  lesson.trang.forEach((p,i)=>{
+    const st='bai-'+pad(lesson.so)+'-trang-'+pad(i+1);
+    const ss=splitSent(p.loi_doc);
+    const head=p.tieu_de.endsWith('?')?'Phần này gồm '+so[p.y_chinh.length]+' ý:':esc(p.tieu_de)+' gồm '+so[p.y_chinh.length]+' ý chính:';
+    h+='<article class="card" id="c'+i+'" data-i="'+i+'"><img alt="" loading="lazy" src="hinh/'+st+'.jpg" onerror="this.remove()"><h2><span>Mục '+(i+1)+'/'+lesson.trang.length+'</span>'+esc(p.tieu_de)+'</h2><div class="box"><p>'+head+'</p><ol>'+p.y_chinh.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol></div><p class="ld">'+ss.map((s,k)=>'<s data-k="'+k+'">'+esc(s.t)+'</s>').join('')+'</p></article>';
+  });
+  const idx=D.bai.indexOf(lesson),pv=D.bai[idx-1],nx=D.bai[idx+1];
+  h+='<nav class="nav">'+(pv?'<a href="#bai-'+pv.so+'">&#9664; Bài '+pv.so+': '+esc(pv.ten)+'</a>':'')+(nx?'<a href="#bai-'+nx.so+'">Bài '+nx.so+': '+esc(nx.ten)+' &#9654;</a>':'')+'</nav><p class="note">Bấm vào một ô để nghe từ ô đó. Nghe xong một ô, sách tự đọc tiếp ô sau.</p>';
+  $('#main').innerHTML=h;
+  cards=[...document.querySelectorAll('.card')];
+  cards.forEach(c=>c.addEventListener('click',()=>{stop();cur=+c.dataset.i;start()}));
+  stop();cur=0;mark(false);window.scrollTo(0,0);
+}
+function mark(scroll){cards.forEach((c,i)=>c.classList.toggle('on',i===cur));$('#prog').style.width=((cur+1)/cards.length*100)+'%';if(scroll&&cards[cur])cards[cur].scrollIntoView({behavior:'smooth',block:'start'})}
+function hl(k){const c=cards[cur];if(!c)return;c.querySelectorAll('.ld s').forEach(s=>s.classList.toggle('hl',+s.dataset.k===k))}
+function clearHl(){document.querySelectorAll('.ld s.hl').forEach(s=>s.classList.remove('hl'))}
+function setBtn(){$('#play').innerHTML=playing?'&#10074;&#10074; Tạm dừng':'&#9654; Nghe'}
+function stop(){playing=false;audio.pause();if(window.speechSynthesis)speechSynthesis.cancel();clearHl();setBtn()}
+function sentIdxAt(t){if(!timings)return -1;const p=lesson.trang[cur].loi_doc;let ci=-1;for(const s of timings)if(t>=s.start)ci=s.charStart;else break;if(ci<0)return 0;const ss=splitSent(p);let k=0;ss.forEach((s,i)=>{if(s.s<=ci)k=i});return k}
+async function start(){
+  if(!cards[cur])return;playing=true;setBtn();mark(true);$('#msg').textContent='';
+  const st='bai-'+pad(lesson.so)+'-trang-'+pad(cur+1);
+  timings=null;try{const r=await fetch('am-thanh/'+st+'.json');if(r.ok){const j=await r.json();timings=j.sentences||null}}catch(e){}
+  audio.src='am-thanh/'+st+'.mp3';audio.playbackRate=rate;
+  audio.onerror=()=>speak();
+  try{await audio.play()}catch(e){if(playing)speak()}
+}
+audio.ontimeupdate=()=>{if(playing&&timings)hl(sentIdxAt(audio.currentTime))};
+audio.onended=()=>{clearHl();advance()};
+function advance(){if(!playing)return;if(cur<cards.length-1){cur++;start()}else{playing=false;setBtn();$('#msg').textContent='Đã nghe hết bài. Bấm bài kế tiếp ở cuối trang để nghe tiếp.'}}
+function speak(){
+  if(!window.speechSynthesis){$('#msg').textContent='Máy này chưa phát được âm thanh.';stop();return}
+  const ss=splitSent(lesson.trang[cur].loi_doc);let k=0;
+  const vi=speechSynthesis.getVoices().find(v=>/^vi/i.test(v.lang));
+  if(!vi)$('#msg').textContent='Máy chưa có giọng đọc tiếng Việt, âm thanh có thể không rõ.';
+  const nxt=()=>{if(!playing)return;if(k>=ss.length){clearHl();advance();return}hl(k);const u=new SpeechSynthesisUtterance(ss[k].t);u.lang='vi-VN';if(vi)u.voice=vi;u.rate=rate;u.onend=()=>{k++;nxt()};speechSynthesis.speak(u)};
+  nxt();
+}
+$('#play').onclick=()=>{if(playing)stop();else start()};
+$('#prev').onclick=()=>{const p=playing;stop();if(cur>0)cur--;mark(true);if(p)start()};
+$('#next').onclick=()=>{const p=playing;stop();if(cur<cards.length-1)cur++;mark(true);if(p)start()};
+document.querySelectorAll('#sp button').forEach(b=>{b.classList.toggle('on',+b.dataset.r===rate);b.onclick=()=>{rate=+b.dataset.r;audio.playbackRate=rate;try{localStorage.setItem('cn12_rate',rate)}catch(e){}document.querySelectorAll('#sp button').forEach(x=>x.classList.toggle('on',x===b))}});
+document.addEventListener('keydown',e=>{if(e.target.tagName==='BUTTON'&&e.key===' ')return;if(e.key===' '){e.preventDefault();$('#play').click()}else if(e.key==='ArrowRight')$('#next').click();else if(e.key==='ArrowLeft')$('#prev').click()});
+window.addEventListener('hashchange',render);
+fetch('noi-dung.json').then(r=>r.json()).then(j=>{D=j;render()}).catch(()=>{$('#main').innerHTML='<p class="note">Không tải được nội dung. Thầy cô và các em kiểm tra lại mạng rồi tải lại trang.</p>'});
+}
+</script>
 </body>
 </html>

@@ -1,13 +1,95 @@
 {
   "ten_sach": "Sách nói Công nghệ 12: Lâm nghiệp – Thủy sản",
-  "phu_de": "Nghe và nhìn – Bài 1 đến Bài 12 (SGK Kết nối tri thức với cuộc sống)",
+  "phu_de": "Nghe và nhìn – Bài 1 đến Bài 27 (SGK Kết nối tri thức với cuộc sống)",
   "phong_cach_hinh": "Flat educational illustration for Vietnamese high school students, clean shapes, soft natural colors, gentle lighting, clear focal subject, Vietnamese people and landscapes, absolutely no text, no letters, no numbers, no labels, no watermark, 4:3 landscape",
   "chuong": [
-    {"so": "I", "ten": "Giới thiệu chung về lâm nghiệp", "bai": [1, 2]},
-    {"so": "II", "ten": "Trồng và chăm sóc rừng", "bai": [3, 4, 5]},
-    {"so": "III", "ten": "Bảo vệ và khai thác tài nguyên rừng bền vững", "bai": [6, 7]},
-    {"so": "IV", "ten": "Giới thiệu chung về thủy sản", "bai": [8, 9]},
-    {"so": "V", "ten": "Môi trường nuôi thủy sản", "bai": [10, 11, 12]}
+    {
+      "so": "I",
+      "ten": "Giới thiệu chung về lâm nghiệp",
+      "bai": [
+        1,
+        2
+      ]
+    },
+    {
+      "so": "II",
+      "ten": "Trồng và chăm sóc rừng",
+      "bai": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "so": "III",
+      "ten": "Bảo vệ và khai thác tài nguyên rừng bền vững",
+      "bai": [
+        6,
+        7
+      ]
+    },
+    {
+      "so": "IV",
+      "ten": "Giới thiệu chung về thủy sản",
+      "bai": [
+        8,
+        9
+      ]
+    },
+    {
+      "so": "V",
+      "ten": "Môi trường nuôi thủy sản",
+      "bai": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "so": "VI",
+      "ten": "Công nghệ giống thủy sản",
+      "bai": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "so": "VII",
+      "ten": "Công nghệ thức ăn thủy sản",
+      "bai": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "so": "VIII",
+      "ten": "Công nghệ nuôi thủy sản",
+      "bai": [
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "so": "IX",
+      "ten": "Phòng, trị bệnh thủy sản",
+      "bai": [
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "so": "X",
+      "ten": "Bảo vệ và khai thác nguồn lợi thủy sản",
+      "bai": [
+        26,
+        27
+      ]
+    }
   ],
   "bai": [
     {
@@ -16,41 +98,91 @@
       "trang": [
         {
           "tieu_de": "Lâm nghiệp là gì?",
-          "y_chinh": ["Ngành kinh tế – kĩ thuật", "Quản lí, bảo vệ, phát triển, sử dụng rừng", "Chế biến và thương mại lâm sản"],
-          "loi_doc": "Chào các em. Hôm nay chúng ta bắt đầu với Bài 1: Vai trò và triển vọng của lâm nghiệp. Lâm nghiệp là một ngành kinh tế, kĩ thuật. Ngành này làm các việc: quản lí, bảo vệ, phát triển và sử dụng rừng. Ngoài ra, lâm nghiệp còn chế biến và buôn bán lâm sản. Nói gọn lại, mọi việc liên quan đến rừng, từ trồng cây đến làm ra sản phẩm gỗ, đều thuộc lâm nghiệp.",
+          "y_chinh": [
+            "Ngành kinh tế – kĩ thuật",
+            "Quản lí, bảo vệ, phát triển, sử dụng rừng",
+            "Chế biến và thương mại lâm sản"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta bắt đầu với Bài 1: Vai trò và triển vọng của lâm nghiệp. Bài 1 gồm ba nội dung. Thứ nhất, vai trò của lâm nghiệp gồm hai vai trò: vai trò đối với đời sống con người, và vai trò đối với môi trường sinh thái. Thứ hai, triển vọng của lâm nghiệp gồm ba hướng: bảo tồn đa dạng sinh học, bảo vệ môi trường, phục vụ tiêu dùng và xuất khẩu, và thực hiện chức năng xã hội của rừng. Thứ ba, sản xuất lâm nghiệp có bốn đặc trưng; người lao động cần đáp ứng một số yêu cầu. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Câu hỏi đặt ra: Lâm nghiệp là gì? Phần này gồm ba ý. Một, ngành kinh tế, kĩ thuật. Hai, quản lí, bảo vệ, phát triển, sử dụng rừng. Ba, chế biến và thương mại lâm sản. Bây giờ, ta tìm hiểu cụ thể. Lâm nghiệp là một ngành kinh tế, kĩ thuật. Công việc của ngành này bao gồm: quản lí, bảo vệ, phát triển và sử dụng rừng. Ngoài ra, lâm nghiệp còn chế biến và buôn bán lâm sản. Nói gọn lại, mọi việc liên quan đến rừng, từ trồng cây đến làm ra sản phẩm gỗ, đều thuộc lâm nghiệp.",
           "mo_ta_hinh": "A wide green Vietnamese forest landscape with a forest ranger walking on a path, a small sawmill and stacked timber at the forest edge, mountains in the background"
         },
         {
           "tieu_de": "Vai trò đối với đời sống",
-          "y_chinh": ["Gỗ, mật ong rừng, sâm Ngọc Linh", "Nguyên liệu, dược liệu quý", "Việc làm cho đồng bào miền núi"],
-          "loi_doc": "Rừng nuôi sống con người theo nhiều cách. Rừng cho ta gỗ, mật ong rừng, các đặc sản như sâm Ngọc Linh. Rừng cung cấp nguyên liệu cho công nghiệp, nông nghiệp, xây dựng, và nhiều dược liệu quý để chữa bệnh. Lâm nghiệp còn tạo việc làm, mang lại thu nhập chính cho đồng bào các dân tộc miền núi. Có những khu rừng còn gắn với đời sống tinh thần, gọi là rừng tín ngưỡng. Năm 2022, giá trị xuất khẩu lâm sản của nước ta ước đạt gần 17 tỉ đô la Mỹ.",
+          "y_chinh": [
+            "Gỗ, mật ong rừng, sâm Ngọc Linh",
+            "Nguyên liệu, dược liệu quý",
+            "Việc làm cho đồng bào miền núi"
+          ],
+          "loi_doc": "Vai trò đối với đời sống gồm ba ý chính. Một, gỗ, mật ong rừng, sâm Ngọc Linh. Hai, nguyên liệu, dược liệu quý. Ba, việc làm cho đồng bào miền núi. Bây giờ, ta tìm hiểu cụ thể. Rừng nuôi sống con người theo nhiều cách. Rừng cho ta gỗ, mật ong rừng, các đặc sản như sâm Ngọc Linh. Rừng cung cấp nguyên liệu cho công nghiệp, nông nghiệp, xây dựng, và nhiều dược liệu quý để chữa bệnh. Lâm nghiệp còn tạo việc làm, mang lại thu nhập chính cho đồng bào các dân tộc miền núi. Có những khu rừng còn gắn với đời sống tinh thần, gọi là rừng tín ngưỡng. Năm 2022, giá trị xuất khẩu lâm sản của nước ta ước đạt gần 17 tỉ đô la Mỹ.",
           "mo_ta_hinh": "Still life of forest products on a wooden table: wooden planks, a jar of wild honey, ginseng roots, bamboo baskets, medicinal herbs"
         },
         {
           "tieu_de": "Vai trò đối với môi trường",
-          "y_chinh": ["Rừng đầu nguồn: giữ nước, chống lũ", "Rừng ven biển: chắn sóng, gió, cát", "Rừng là nhà của nhiều loài sinh vật"],
-          "loi_doc": "Rừng còn là tấm lá chắn của môi trường. Rừng phòng hộ đầu nguồn giúp điều hoà dòng chảy, chống xói mòn, giảm lũ lụt và hạn hán. Rừng phòng hộ ven biển chắn sóng, chắn gió, chống cát bay và ngăn nước mặn, bảo vệ ruộng đồng và làng xóm. Ở đô thị và khu công nghiệp, cây rừng làm sạch không khí, giảm tiếng ồn. Rừng còn là nơi sống của rất nhiều loài động vật, thực vật, nấm, nên rất quan trọng để bảo tồn đa dạng sinh học.",
+          "y_chinh": [
+            "Rừng đầu nguồn: giữ nước, chống lũ",
+            "Rừng ven biển: chắn sóng, gió, cát",
+            "Rừng là nhà của nhiều loài sinh vật"
+          ],
+          "loi_doc": "Vai trò đối với môi trường gồm ba ý chính. Một, rừng đầu nguồn có tác dụng giữ nước, chống lũ. Hai, rừng ven biển có tác dụng chắn sóng, gió, cát. Ba, rừng là nhà của nhiều loài sinh vật. Bây giờ, ta tìm hiểu cụ thể. Rừng còn là tấm lá chắn của môi trường. Rừng phòng hộ đầu nguồn giúp điều hoà dòng chảy, chống xói mòn, giảm lũ lụt và hạn hán. Rừng phòng hộ ven biển chắn sóng, chắn gió, chống cát bay và ngăn nước mặn, bảo vệ ruộng đồng và làng xóm. Ở đô thị và khu công nghiệp, cây rừng làm sạch không khí, giảm tiếng ồn. Rừng còn là nơi sống của rất nhiều loài động vật, thực vật, nấm, nên rất quan trọng để bảo tồn đa dạng sinh học.",
           "mo_ta_hinh": "Split scene: upstream mountain forest holding back a calm river on the left, coastal mangrove and casuarina belt shielding a seaside village from waves on the right"
         },
         {
           "tieu_de": "Triển vọng của lâm nghiệp",
-          "y_chinh": ["Bảo tồn đa dạng sinh học", "Phục vụ tiêu dùng và xuất khẩu", "Thực hiện chức năng xã hội của rừng"],
-          "loi_doc": "Lâm nghiệp nước ta có triển vọng phát triển theo ba hướng. Thứ nhất, phát triển để bảo tồn đa dạng sinh học và bảo vệ môi trường. Thứ hai, phát triển để phục vụ tiêu dùng và xuất khẩu. Nhà nước đặt mục tiêu đến năm 2030, xuất khẩu gỗ và lâm sản đạt 25 tỉ đô la Mỹ, và toàn bộ gỗ phải có nguồn gốc hợp pháp. Thứ ba, phát triển để thực hiện chức năng xã hội của rừng, như đào tạo nghề và nâng thu nhập cho người dân sống gần rừng.",
+          "y_chinh": [
+            "Bảo tồn đa dạng sinh học",
+            "Phục vụ tiêu dùng và xuất khẩu",
+            "Thực hiện chức năng xã hội của rừng"
+          ],
+          "loi_doc": "Triển vọng của lâm nghiệp gồm ba ý chính. Một, bảo tồn đa dạng sinh học. Hai, phục vụ tiêu dùng và xuất khẩu. Ba, thực hiện chức năng xã hội của rừng. Bây giờ, ta tìm hiểu cụ thể. Lâm nghiệp nước ta có triển vọng phát triển theo ba hướng. Thứ nhất, phát triển để bảo tồn đa dạng sinh học và bảo vệ môi trường. Thứ hai, phát triển để phục vụ tiêu dùng và xuất khẩu. Nhà nước đặt mục tiêu đến năm 2030, xuất khẩu gỗ và lâm sản đạt 25 tỉ đô la Mỹ, và toàn bộ gỗ phải có nguồn gốc hợp pháp. Thứ ba, phát triển để thực hiện chức năng xã hội của rừng, như đào tạo nghề và nâng thu nhập cho người dân sống gần rừng.",
           "mo_ta_hinh": "Modern Vietnamese wood furniture factory with workers crafting tables, shipping containers in the background, young planted forest visible through a window"
         },
         {
           "tieu_de": "Đặc trưng của sản xuất lâm nghiệp",
-          "y_chinh": ["Cây sống lâu, chu kì dài", "Địa bàn rộng, đi lại khó", "Sản phẩm đa dạng", "Tính thời vụ cao"],
-          "loi_doc": "Sản xuất lâm nghiệp có bốn đặc trưng. Một, đối tượng là cây rừng, sống lâu, từ trồng đến thu hoạch có thể kéo dài hàng chục năm. Hai, địa bàn rộng lớn, giao thông và cơ sở vật chất khó khăn. Ba, sản phẩm rất đa dạng: gỗ, lâm sản ngoài gỗ như song, mây, tre, nứa, nấm, và nhiều lợi ích về môi trường, xã hội. Bốn, mang tính thời vụ cao, việc tập trung vào mùa trồng, mùa chăm sóc và năm khai thác.",
+          "y_chinh": [
+            "Cây sống lâu, chu kì dài",
+            "Địa bàn rộng, đi lại khó",
+            "Sản phẩm đa dạng",
+            "Tính thời vụ cao"
+          ],
+          "loi_doc": "Đặc trưng của sản xuất lâm nghiệp gồm bốn ý chính. Một, cây sống lâu, chu kì dài. Hai, địa bàn rộng, đi lại khó. Ba, sản phẩm đa dạng. Bốn, tính thời vụ cao. Bây giờ, ta tìm hiểu cụ thể. Sản xuất lâm nghiệp có bốn đặc trưng. Một, đối tượng là cây rừng, sống lâu, từ trồng đến thu hoạch có thể kéo dài hàng chục năm. Hai, địa bàn rộng lớn, giao thông và cơ sở vật chất khó khăn. Ba, sản phẩm rất đa dạng, bao gồm: gỗ, lâm sản ngoài gỗ như song, mây, tre, nứa, nấm, và nhiều lợi ích về môi trường, xã hội. Bốn, mang tính thời vụ cao, việc tập trung vào mùa trồng, mùa chăm sóc và năm khai thác.",
           "mo_ta_hinh": "Four-panel style single illustration without borders: a tiny seedling growing into a tall tree over years, a winding mountain road, bamboo and rattan bundles, workers planting trees in rainy season"
         },
         {
           "tieu_de": "Em có hợp với nghề lâm nghiệp?",
-          "y_chinh": ["Sức khoẻ tốt, chịu khó", "Hiểu cây rừng, biết dùng máy móc", "Tuân thủ an toàn lao động", "Yêu thiên nhiên"],
-          "loi_doc": "Người làm nghề lâm nghiệp cần có sức khoẻ tốt, chăm chỉ, chịu khó và có trách nhiệm. Họ cần hiểu quy luật sống của cây rừng, biết trồng, chăm sóc, khai thác và bảo vệ rừng, biết vận hành máy móc. Họ phải tuân thủ an toàn lao động và bảo vệ môi trường. Nếu em yêu thiên nhiên, thích hoạt động ngoài trời, thích các môn Công nghệ, Sinh học, Địa lí, thì nghề lâm nghiệp, ví dụ kĩ sư lâm nghiệp, có thể rất hợp với em.",
+          "y_chinh": [
+            "Sức khoẻ tốt, chịu khó",
+            "Hiểu cây rừng, biết dùng máy móc",
+            "Tuân thủ an toàn lao động",
+            "Yêu thiên nhiên"
+          ],
+          "loi_doc": "Câu hỏi đặt ra: Em có hợp với nghề lâm nghiệp? Phần này gồm bốn ý. Một, sức khoẻ tốt, chịu khó. Hai, hiểu cây rừng, biết dùng máy móc. Ba, tuân thủ an toàn lao động. Bốn, yêu thiên nhiên. Bây giờ, ta tìm hiểu cụ thể. Người làm nghề lâm nghiệp cần có sức khoẻ tốt, chăm chỉ, chịu khó và có trách nhiệm. Họ cần hiểu quy luật sống của cây rừng, biết trồng, chăm sóc, khai thác và bảo vệ rừng, biết vận hành máy móc. Họ phải tuân thủ an toàn lao động và bảo vệ môi trường. Nếu em yêu thiên nhiên, thích hoạt động ngoài trời, thích các môn Công nghệ, Sinh học, Địa lí, thì nghề lâm nghiệp, ví dụ kĩ sư lâm nghiệp, có thể rất hợp với em.",
           "mo_ta_hinh": "A young Vietnamese forestry engineer in work clothes holding a tablet, measuring a tree trunk in a planted forest, friendly and confident"
         }
-      ]
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 1 gồm 3 nội dung",
+        "muc": [
+          {
+            "ten": "Vai trò của lâm nghiệp gồm 2 vai trò",
+            "y": [
+              "Vai trò đối với đời sống con người",
+              "Vai trò đối với môi trường sinh thái"
+            ]
+          },
+          {
+            "ten": "Triển vọng của lâm nghiệp gồm 3 hướng",
+            "y": [
+              "Bảo tồn đa dạng sinh học, bảo vệ môi trường",
+              "Phục vụ tiêu dùng và xuất khẩu",
+              "Thực hiện chức năng xã hội của rừng"
+            ]
+          },
+          {
+            "ten": "Sản xuất lâm nghiệp có 4 đặc trưng; người lao động cần đáp ứng một số yêu cầu",
+            "y": []
+          }
+        ]
+      }
     },
     {
       "so": 2,
@@ -58,29 +190,75 @@
       "trang": [
         {
           "tieu_de": "Năm hoạt động lâm nghiệp cơ bản",
-          "y_chinh": ["Quản lí rừng", "Bảo vệ rừng", "Phát triển rừng", "Sử dụng rừng", "Chế biến, thương mại lâm sản"],
-          "loi_doc": "Bài 2 giúp các em biết lâm nghiệp gồm những hoạt động nào, và vì sao rừng bị suy thoái. Có năm hoạt động cơ bản. Quản lí rừng: giao rừng, cho thuê rừng, chuyển loại rừng, thu hồi rừng. Bảo vệ rừng: bảo vệ hệ sinh thái, động thực vật, phòng cháy và phòng trừ sinh vật hại. Phát triển rừng: chọn giống, trồng mới, trồng lại, chăm sóc rừng, trồng cây phân tán. Sử dụng rừng: khai thác lâm sản, nghiên cứu, du lịch sinh thái. Và cuối cùng là chế biến, thương mại lâm sản.",
+          "y_chinh": [
+            "Quản lí rừng",
+            "Bảo vệ rừng",
+            "Phát triển rừng",
+            "Sử dụng rừng",
+            "Chế biến, thương mại lâm sản"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 2: Các hoạt động lâm nghiệp cơ bản và nguyên nhân chủ yếu làm suy thoái tài nguyên rừng. Bài 2 gồm ba nội dung. Thứ nhất, các hoạt động lâm nghiệp cơ bản gồm năm hoạt động: quản lí rừng, bảo vệ rừng, phát triển rừng, sử dụng rừng, và chế biến và thương mại lâm sản. Thứ hai, nguyên nhân chủ yếu làm suy thoái rừng gồm bốn nguyên nhân: khai thác không hợp lí, chăn thả gia súc, cháy rừng, và phá rừng trồng cây công nghiệp, cây đặc sản. Thứ ba, giải pháp khắc phục gồm năm nhóm giải pháp. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Năm hoạt động lâm nghiệp cơ bản gồm năm ý chính. Một, quản lí rừng. Hai, bảo vệ rừng. Ba, phát triển rừng. Bốn, sử dụng rừng. Năm, chế biến, thương mại lâm sản. Bây giờ, ta tìm hiểu cụ thể. Có năm hoạt động cơ bản. Quản lí rừng bao gồm: giao rừng, cho thuê rừng, chuyển loại rừng, thu hồi rừng. Bảo vệ rừng bao gồm: bảo vệ hệ sinh thái, động thực vật, phòng cháy và phòng trừ sinh vật hại. Phát triển rừng bao gồm: chọn giống, trồng mới, trồng lại, chăm sóc rừng, trồng cây phân tán. Sử dụng rừng bao gồm: khai thác lâm sản, nghiên cứu, du lịch sinh thái. Và cuối cùng là chế biến, thương mại lâm sản.",
           "mo_ta_hinh": "Circular composition of five forestry activities around a big tree: officials handing over land documents, rangers patrolling, people planting seedlings, eco-tourists on a forest trail, a wood workshop"
         },
         {
           "tieu_de": "Khai thác không hợp lí và chăn thả gia súc",
-          "y_chinh": ["Chặt phá, khai thác trái phép", "Phá rừng làm đồng cỏ chăn thả"],
-          "loi_doc": "Vì sao rừng bị suy thoái? Nguyên nhân đầu tiên là khai thác gỗ và lâm sản không hợp lí. Vì lợi ích kinh tế, nhiều nơi chặt phá rừng trái phép để lấy gỗ và động thực vật rừng. Nguyên nhân thứ hai là chăn thả gia súc. Người ta phá rừng để mở rộng đồng cỏ cho trâu, bò. Ở khu vực Mĩ Latin, khoảng 65 phần trăm diện tích rừng bị chặt phá là do chăn thả gia súc, ví dụ rừng Amazon ở Brazil.",
+          "y_chinh": [
+            "Chặt phá, khai thác trái phép",
+            "Phá rừng làm đồng cỏ chăn thả"
+          ],
+          "loi_doc": "Khai thác không hợp lí và chăn thả gia súc gồm hai ý chính. Một, chặt phá, khai thác trái phép. Hai, phá rừng làm đồng cỏ chăn thả. Bây giờ, ta tìm hiểu cụ thể. Vì sao rừng bị suy thoái? Nguyên nhân đầu tiên là khai thác gỗ và lâm sản không hợp lí. Vì lợi ích kinh tế, nhiều nơi chặt phá rừng trái phép để lấy gỗ và động thực vật rừng. Nguyên nhân thứ hai là chăn thả gia súc. Người ta phá rừng để mở rộng đồng cỏ cho trâu, bò. Ở khu vực Mĩ Latin, khoảng 65 phần trăm diện tích rừng bị chặt phá là do chăn thả gia súc, ví dụ rừng Amazon ở Brazil.",
           "mo_ta_hinh": "Contrast scene: dense rainforest on one side, cleared land with tree stumps and grazing cattle on the other side"
         },
         {
           "tieu_de": "Cháy rừng và phá rừng trồng cây công nghiệp",
-          "y_chinh": ["Cháy rừng làm mất rừng, mất loài quý", "Phá rừng trồng cao su, cọ dầu, cây đặc sản"],
-          "loi_doc": "Nguyên nhân thứ ba là cháy rừng. Cháy rừng làm giảm diện tích rừng, giết chết nhiều loài động thực vật quý hiếm, gây ô nhiễm môi trường. Năm 2020, nước ta xảy ra 179 vụ cháy rừng, thiệt hại 645 héc ta. Nguyên nhân thứ tư là phá rừng để trồng cây công nghiệp và cây đặc sản như cao su, cọ dầu. Từ năm 2012 đến 2017, có tới 89 phần trăm diện tích rừng tự nhiên bị mất ở nước ta là do chuyển đổi mục đích sử dụng đất.",
+          "y_chinh": [
+            "Cháy rừng làm mất rừng, mất loài quý",
+            "Phá rừng trồng cao su, cọ dầu, cây đặc sản"
+          ],
+          "loi_doc": "Cháy rừng và phá rừng trồng cây công nghiệp gồm hai ý chính. Một, cháy rừng làm mất rừng, mất loài quý. Hai, phá rừng trồng cao su, cọ dầu, cây đặc sản. Bây giờ, ta tìm hiểu cụ thể. Nguyên nhân thứ ba là cháy rừng. Cháy rừng làm giảm diện tích rừng, giết chết nhiều loài động thực vật quý hiếm, gây ô nhiễm môi trường. Năm 2020, nước ta xảy ra 179 vụ cháy rừng, thiệt hại 645 héc ta. Nguyên nhân thứ tư là phá rừng để trồng cây công nghiệp và cây đặc sản như cao su, cọ dầu. Từ năm 2012 đến 2017, có tới 89 phần trăm diện tích rừng tự nhiên bị mất ở nước ta là do chuyển đổi mục đích sử dụng đất.",
           "mo_ta_hinh": "A forest fire with smoke on a hillside at dusk, and nearby neat rows of rubber trees planted on cleared former forest land"
         },
         {
           "tieu_de": "Giải pháp khắc phục suy thoái rừng",
-          "y_chinh": ["Quy hoạch, kế hoạch bảo vệ rừng", "Giao, cho thuê, thu hồi rừng", "Quy chế riêng cho từng loại rừng", "Bảo vệ loài quý hiếm", "Hệ thống quản lí từ trung ương đến địa phương"],
-          "loi_doc": "Để khắc phục, có năm nhóm giải pháp. Một, lập quy hoạch và kế hoạch bảo vệ, phát triển rừng. Hai, giao, cho thuê, thu hồi rừng theo pháp luật, để người dân gắn bó và có trách nhiệm với rừng. Ba, kiểm soát từng loại rừng bằng quy chế pháp lí riêng. Bốn, bảo vệ động thực vật hoang dã quý hiếm, xây dựng khu bảo tồn và vườn quốc gia, như Vườn quốc gia U Minh Thượng. Năm, thiết lập hệ thống cơ quan quản lí rừng từ trung ương đến địa phương.",
+          "y_chinh": [
+            "Quy hoạch, kế hoạch bảo vệ rừng",
+            "Giao, cho thuê, thu hồi rừng",
+            "Quy chế riêng cho từng loại rừng",
+            "Bảo vệ loài quý hiếm",
+            "Hệ thống quản lí từ trung ương đến địa phương"
+          ],
+          "loi_doc": "Giải pháp khắc phục suy thoái rừng gồm năm ý chính. Một, quy hoạch, kế hoạch bảo vệ rừng. Hai, giao, cho thuê, thu hồi rừng. Ba, quy chế riêng cho từng loại rừng. Bốn, bảo vệ loài quý hiếm. Năm, hệ thống quản lí từ trung ương đến địa phương. Bây giờ, ta tìm hiểu cụ thể. Để khắc phục, có năm nhóm giải pháp. Một, lập quy hoạch và kế hoạch bảo vệ, phát triển rừng. Hai, giao, cho thuê, thu hồi rừng theo pháp luật, để người dân gắn bó và có trách nhiệm với rừng. Ba, kiểm soát từng loại rừng bằng quy chế pháp lí riêng. Bốn, bảo vệ động thực vật hoang dã quý hiếm, xây dựng khu bảo tồn và vườn quốc gia, như Vườn quốc gia U Minh Thượng. Năm, thiết lập hệ thống cơ quan quản lí rừng từ trung ương đến địa phương.",
           "mo_ta_hinh": "U Minh style melaleuca peat swamp forest national park in the Mekong Delta, a ranger station with a small boat, birds and a rare monkey in the trees"
         }
-      ]
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 2 gồm 3 nội dung",
+        "muc": [
+          {
+            "ten": "Các hoạt động lâm nghiệp cơ bản gồm 5 hoạt động",
+            "y": [
+              "Quản lí rừng",
+              "Bảo vệ rừng",
+              "Phát triển rừng",
+              "Sử dụng rừng",
+              "Chế biến và thương mại lâm sản"
+            ]
+          },
+          {
+            "ten": "Nguyên nhân chủ yếu làm suy thoái rừng gồm 4 nguyên nhân",
+            "y": [
+              "Khai thác không hợp lí",
+              "Chăn thả gia súc",
+              "Cháy rừng",
+              "Phá rừng trồng cây công nghiệp, cây đặc sản"
+            ]
+          },
+          {
+            "ten": "Giải pháp khắc phục gồm 5 nhóm giải pháp",
+            "y": []
+          }
+        ]
+      }
     },
     {
       "so": 3,
@@ -88,23 +266,56 @@
       "trang": [
         {
           "tieu_de": "Vai trò của trồng rừng",
-          "y_chinh": ["Phủ xanh đất trống, đồi núi trọc", "Cung cấp lâm sản", "Phòng hộ, bảo vệ môi trường"],
-          "loi_doc": "Bài 3 nói về vai trò và nhiệm vụ của trồng, chăm sóc rừng. Trồng rừng có ba vai trò. Thứ nhất, phủ xanh đất trống, đồi núi trọc, nơi dễ bị xói mòn, sạt lở. Thứ hai, cung cấp gỗ và lâm sản cho con người, nhờ đó giảm khai thác rừng tự nhiên. Thứ ba, phòng hộ và bảo vệ môi trường: rừng đầu nguồn giữ nước, rừng ven biển chắn cát, rừng cửa sông ngăn sóng và giữ bùn cát để tạo đất mới.",
+          "y_chinh": [
+            "Phủ xanh đất trống, đồi núi trọc",
+            "Cung cấp lâm sản",
+            "Phòng hộ, bảo vệ môi trường"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 3: Vai trò, nhiệm vụ của trồng và chăm sóc rừng. Bài 3 gồm hai nội dung. Thứ nhất, vai trò gồm hai phần: vai trò của trồng rừng, và vai trò của chăm sóc rừng. Thứ hai, nhiệm vụ gồm hai phần: nhiệm vụ của trồng rừng, và nhiệm vụ của chăm sóc rừng. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Vai trò của trồng rừng gồm ba ý chính. Một, phủ xanh đất trống, đồi núi trọc. Hai, cung cấp lâm sản. Ba, phòng hộ, bảo vệ môi trường. Bây giờ, ta tìm hiểu cụ thể. Trồng rừng có ba vai trò. Thứ nhất, phủ xanh đất trống, đồi núi trọc, nơi dễ bị xói mòn, sạt lở. Thứ hai, cung cấp gỗ và lâm sản cho con người, nhờ đó giảm khai thác rừng tự nhiên. Thứ ba, phòng hộ và bảo vệ môi trường, bao gồm: rừng đầu nguồn giữ nước, rừng ven biển chắn cát, rừng cửa sông ngăn sóng và giữ bùn cát để tạo đất mới.",
           "mo_ta_hinh": "Before and after view of a bare eroded hill turning into a green planted forest, villagers planting saplings"
         },
         {
           "tieu_de": "Vai trò của chăm sóc rừng",
-          "y_chinh": ["Giảm cạnh tranh với cỏ dại", "Cây lớn nhanh, gỗ tốt", "Hạn chế sâu bệnh"],
-          "loi_doc": "Trồng xong chưa phải là xong. Chăm sóc rừng gồm làm cỏ, chặt cây dại, tỉa cành, tỉa thưa, bón phân, tưới nước. Chăm sóc giúp cây rừng không phải tranh ánh sáng, nước, dinh dưỡng với cây dại, nên tỉ lệ sống cao và lớn nhanh. Chăm sóc tạo không gian cho cây phát triển, tăng sản lượng và chất lượng gỗ. Chăm sóc còn hạn chế tác hại của sâu, bệnh.",
+          "y_chinh": [
+            "Giảm cạnh tranh với cỏ dại",
+            "Cây lớn nhanh, gỗ tốt",
+            "Hạn chế sâu bệnh"
+          ],
+          "loi_doc": "Vai trò của chăm sóc rừng gồm ba ý chính. Một, giảm cạnh tranh với cỏ dại. Hai, cây lớn nhanh, gỗ tốt. Ba, hạn chế sâu bệnh. Bây giờ, ta tìm hiểu cụ thể. Trồng xong chưa phải là xong. Chăm sóc rừng gồm làm cỏ, chặt cây dại, tỉa cành, tỉa thưa, bón phân, tưới nước. Chăm sóc giúp cây rừng không phải tranh ánh sáng, nước, dinh dưỡng với cây dại, nên tỉ lệ sống cao và lớn nhanh. Chăm sóc tạo không gian cho cây phát triển, tăng sản lượng và chất lượng gỗ. Chăm sóc còn hạn chế tác hại của sâu, bệnh.",
           "mo_ta_hinh": "Workers weeding and pruning young acacia trees in a planted forest, a basket of fertilizer and a watering can nearby"
         },
         {
           "tieu_de": "Nhiệm vụ của trồng và chăm sóc rừng",
-          "y_chinh": ["Phủ xanh thường xuyên", "Rừng sản xuất", "Rừng phòng hộ", "Rừng đặc dụng", "Chăm sóc: tỉa cành, trồng dặm, tỉa thưa"],
-          "loi_doc": "Nhiệm vụ của trồng rừng gồm: trồng mới và trồng lại sau khai thác để phủ xanh thường xuyên; trồng rừng sản xuất lấy gỗ và đặc sản phục vụ đời sống, xuất khẩu; trồng rừng phòng hộ đầu nguồn, chắn gió, chắn cát; trồng rừng đặc dụng ở vườn quốc gia, khu bảo tồn, di tích lịch sử. Nhiệm vụ của chăm sóc rừng là tạo điều kiện cho cây sống khoẻ, sớm khép tán. Tỉa cành để gỗ ít mắt chết. Trồng dặm và tỉa thưa để mật độ cây vừa phải.",
+          "y_chinh": [
+            "Phủ xanh thường xuyên",
+            "Rừng sản xuất",
+            "Rừng phòng hộ",
+            "Rừng đặc dụng",
+            "Chăm sóc: tỉa cành, trồng dặm, tỉa thưa"
+          ],
+          "loi_doc": "Nhiệm vụ của trồng và chăm sóc rừng gồm năm ý chính. Một, phủ xanh thường xuyên. Hai, rừng sản xuất. Ba, rừng phòng hộ. Bốn, rừng đặc dụng. Năm, chăm sóc bao gồm: tỉa cành, trồng dặm, tỉa thưa. Bây giờ, ta tìm hiểu cụ thể. Nhiệm vụ của trồng rừng bao gồm: trồng mới và trồng lại sau khai thác để phủ xanh thường xuyên; trồng rừng sản xuất lấy gỗ và đặc sản phục vụ đời sống, xuất khẩu; trồng rừng phòng hộ đầu nguồn, chắn gió, chắn cát; trồng rừng đặc dụng ở vườn quốc gia, khu bảo tồn, di tích lịch sử. Nhiệm vụ của chăm sóc rừng là tạo điều kiện cho cây sống khoẻ, sớm khép tán. Tỉa cành để gỗ ít mắt chết. Trồng dặm và tỉa thưa để mật độ cây vừa phải.",
           "mo_ta_hinh": "Panorama of three forest types: a production acacia plantation, a protective forest on a mountain slope above a reservoir, and a special-use forest around an old temple"
         }
-      ]
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 3 gồm 2 nội dung",
+        "muc": [
+          {
+            "ten": "Vai trò gồm 2 phần",
+            "y": [
+              "Vai trò của trồng rừng",
+              "Vai trò của chăm sóc rừng"
+            ]
+          },
+          {
+            "ten": "Nhiệm vụ gồm 2 phần",
+            "y": [
+              "Nhiệm vụ của trồng rừng",
+              "Nhiệm vụ của chăm sóc rừng"
+            ]
+          }
+        ]
+      }
     },
     {
       "so": 4,
@@ -112,35 +323,76 @@
       "trang": [
         {
           "tieu_de": "Sinh trưởng và phát triển",
-          "y_chinh": ["Sinh trưởng: tăng kích thước, khối lượng", "Phát triển: biến đổi về chất, ra hoa, kết quả", "Hai quá trình gắn bó chặt chẽ"],
-          "loi_doc": "Bài 4 giúp các em hiểu cây rừng lớn lên theo quy luật nào. Sinh trưởng là sự tăng lên về kích thước và khối lượng, thể hiện qua đường kính, chiều cao và thể tích cây. Cây có đường kính tăng từ 2 xăng ti mét mỗi năm, hoặc năng suất từ 15 mét khối trên héc ta mỗi năm trở lên, là cây sinh trưởng nhanh. Phát triển là sự biến đổi về chất, như thành thục, ra hoa, kết quả. Không có sinh trưởng thì không có phát triển, và ngược lại.",
+          "y_chinh": [
+            "Sinh trưởng: tăng kích thước, khối lượng",
+            "Phát triển: biến đổi về chất, ra hoa, kết quả",
+            "Hai quá trình gắn bó chặt chẽ"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 4: Quy luật sinh trưởng và phát triển của cây rừng. Bài 4 gồm hai nội dung. Thứ nhất, khái niệm gồm hai khái niệm: sinh trưởng, và phát triển. Thứ hai, quy luật sinh trưởng, phát triển gồm bốn giai đoạn: giai đoạn non, giai đoạn gần thành thục, giai đoạn thành thục, và giai đoạn già cỗi. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Sinh trưởng và phát triển gồm ba ý chính. Một, sinh trưởng là tăng kích thước, khối lượng. Hai, phát triển là biến đổi về chất, ra hoa, kết quả. Ba, hai quá trình gắn bó chặt chẽ. Bây giờ, ta tìm hiểu cụ thể. Sinh trưởng là sự tăng lên về kích thước và khối lượng, thể hiện qua đường kính, chiều cao và thể tích cây. Cây có đường kính tăng từ 2 xăng ti mét mỗi năm, hoặc năng suất từ 15 mét khối trên héc ta mỗi năm trở lên, là cây sinh trưởng nhanh. Phát triển là sự biến đổi về chất, như thành thục, ra hoa, kết quả. Không có sinh trưởng thì không có phát triển, và ngược lại.",
           "mo_ta_hinh": "A tree shown growing taller and thicker with ring-like growth, a forester measuring trunk diameter with a tape, flowers and seeds on upper branches"
         },
         {
           "tieu_de": "Giai đoạn non",
-          "y_chinh": ["Từ nảy mầm đến ra hoa lần đầu", "Lớn mạnh nhưng yếu, dễ bị hại", "Cần chăm sóc kĩ"],
-          "loi_doc": "Đa số cây rừng lấy gỗ trải qua bốn giai đoạn. Giai đoạn đầu là giai đoạn non, tính từ khi hạt nảy mầm đến trước khi cây ra hoa lần thứ nhất. Lúc này cây sinh trưởng mạnh, đáp ứng tốt với bón phân, làm cỏ, tưới nước. Nhưng cây chống chịu kém, dễ bị hạn hán, nắng nóng, sâu bệnh làm hại. Vì vậy, giai đoạn non cần tập trung chăm sóc thật tốt.",
+          "y_chinh": [
+            "Từ nảy mầm đến ra hoa lần đầu",
+            "Lớn mạnh nhưng yếu, dễ bị hại",
+            "Cần chăm sóc kĩ"
+          ],
+          "loi_doc": "Giai đoạn non gồm ba ý chính. Một, từ nảy mầm đến ra hoa lần đầu. Hai, lớn mạnh nhưng yếu, dễ bị hại. Ba, cần chăm sóc kĩ. Bây giờ, ta tìm hiểu cụ thể. Đa số cây rừng lấy gỗ trải qua bốn giai đoạn. Giai đoạn đầu là giai đoạn non, tính từ khi hạt nảy mầm đến trước khi cây ra hoa lần thứ nhất. Lúc này cây sinh trưởng mạnh, đáp ứng tốt với bón phân, làm cỏ, tưới nước. Nhưng cây chống chịu kém, dễ bị hạn hán, nắng nóng, sâu bệnh làm hại. Vì vậy, giai đoạn non cần tập trung chăm sóc thật tốt.",
           "mo_ta_hinh": "Small young forest saplings in a nursery and newly planted field, a student gently watering them"
         },
         {
           "tieu_de": "Giai đoạn gần thành thục",
-          "y_chinh": ["3 đến 5 năm sau khi ra hoa lần đầu", "Hoa quả tăng, tán dần hình thành", "Tiếp tục chăm sóc, tỉa thưa"],
-          "loi_doc": "Giai đoạn thứ hai là gần thành thục, kéo dài từ 3 đến 5 năm kể từ khi cây ra hoa lần đầu. Cây vẫn sinh trưởng mạnh, lượng hoa quả tăng dần, tán cây dần hình thành, sức đề kháng tốt hơn giai đoạn non. Tuy nhiên, năng suất và chất lượng lâm sản chưa ổn định. Giai đoạn này cần tiếp tục chăm sóc và tỉa thưa cây rừng.",
+          "y_chinh": [
+            "3 đến 5 năm sau khi ra hoa lần đầu",
+            "Hoa quả tăng, tán dần hình thành",
+            "Tiếp tục chăm sóc, tỉa thưa"
+          ],
+          "loi_doc": "Giai đoạn gần thành thục gồm ba ý chính. Một, 3 đến 5 năm sau khi ra hoa lần đầu. Hai, hoa quả tăng, tán dần hình thành. Ba, tiếp tục chăm sóc, tỉa thưa. Bây giờ, ta tìm hiểu cụ thể. Giai đoạn thứ hai là gần thành thục, kéo dài từ 3 đến 5 năm kể từ khi cây ra hoa lần đầu. Cây vẫn sinh trưởng mạnh, lượng hoa quả tăng dần, tán cây dần hình thành, sức đề kháng tốt hơn giai đoạn non. Tuy nhiên, năng suất và chất lượng lâm sản chưa ổn định. Giai đoạn này cần tiếp tục chăm sóc và tỉa thưa cây rừng.",
           "mo_ta_hinh": "Medium-sized forest trees forming a canopy, first flowers and fruits on branches, workers thinning some trees"
         },
         {
           "tieu_de": "Giai đoạn thành thục",
-          "y_chinh": ["5 đến 10 năm sau khi ra hoa lần đầu", "Ra hoa, đậu quả mạnh nhất", "Thu hạt giống; khai thác ở cuối giai đoạn"],
-          "loi_doc": "Giai đoạn thứ ba là thành thục, từ 5 đến 10 năm kể từ khi cây ra hoa lần đầu. Cây sinh trưởng chậm lại, tán đã định hình, năng suất và chất lượng gỗ tương đối ổn định. Đây là lúc cây ra hoa, đậu quả mạnh nhất. Với rừng giống, đây là thời điểm thu hạt giống tốt nhất. Với rừng sản xuất, nên khai thác ở cuối giai đoạn này.",
+          "y_chinh": [
+            "5 đến 10 năm sau khi ra hoa lần đầu",
+            "Ra hoa, đậu quả mạnh nhất",
+            "Thu hạt giống; khai thác ở cuối giai đoạn"
+          ],
+          "loi_doc": "Giai đoạn thành thục gồm ba ý chính. Một, 5 đến 10 năm sau khi ra hoa lần đầu. Hai, ra hoa, đậu quả mạnh nhất. Ba, thu hạt giống; khai thác ở cuối giai đoạn. Bây giờ, ta tìm hiểu cụ thể. Giai đoạn thứ ba là thành thục, từ 5 đến 10 năm kể từ khi cây ra hoa lần đầu. Cây sinh trưởng chậm lại, tán đã định hình, năng suất và chất lượng gỗ tương đối ổn định. Đây là lúc cây ra hoa, đậu quả mạnh nhất. Với rừng giống, đây là thời điểm thu hạt giống tốt nhất. Với rừng sản xuất, nên khai thác ở cuối giai đoạn này.",
           "mo_ta_hinh": "Tall mature forest with full broad canopy, abundant seeds and fruits, people collecting seeds on the ground"
         },
         {
           "tieu_de": "Giai đoạn già cỗi",
-          "y_chinh": ["Tăng trưởng giảm rồi ngừng", "Dễ sâu bệnh, chết dần", "Rừng phòng hộ: khai thác cây già"],
-          "loi_doc": "Giai đoạn cuối cùng là già cỗi. Tăng trưởng hằng năm giảm rồi ngừng hẳn, trao đổi chất chậm, ra hoa đậu quả kém, hạt chất lượng thấp. Cây yếu, dễ bị sâu bệnh và chết. Với rừng phòng hộ, nên khai thác các cây già cỗi để tận dụng gỗ, vệ sinh rừng và nhường chỗ cho cây khác. Các em nhớ thứ tự: non, gần thành thục, thành thục, già cỗi.",
+          "y_chinh": [
+            "Tăng trưởng giảm rồi ngừng",
+            "Dễ sâu bệnh, chết dần",
+            "Rừng phòng hộ: khai thác cây già"
+          ],
+          "loi_doc": "Giai đoạn già cỗi gồm ba ý chính. Một, tăng trưởng giảm rồi ngừng. Hai, dễ sâu bệnh, chết dần. Ba, với rừng phòng hộ thì khai thác cây già. Bây giờ, ta tìm hiểu cụ thể. Giai đoạn cuối cùng là già cỗi. Tăng trưởng hằng năm giảm rồi ngừng hẳn, trao đổi chất chậm, ra hoa đậu quả kém, hạt chất lượng thấp. Cây yếu, dễ bị sâu bệnh và chết. Với rừng phòng hộ, nên khai thác các cây già cỗi để tận dụng gỗ, vệ sinh rừng và nhường chỗ cho cây khác. Các em nhớ thứ tự bốn giai đoạn bao gồm: non, gần thành thục, thành thục, già cỗi.",
           "mo_ta_hinh": "An old gnarled forest tree with dead branches, moss and fungi on the trunk, young trees growing around it"
         }
-      ]
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 4 gồm 2 nội dung",
+        "muc": [
+          {
+            "ten": "Khái niệm gồm 2 khái niệm",
+            "y": [
+              "Sinh trưởng",
+              "Phát triển"
+            ]
+          },
+          {
+            "ten": "Quy luật sinh trưởng, phát triển gồm 4 giai đoạn",
+            "y": [
+              "Giai đoạn non",
+              "Giai đoạn gần thành thục",
+              "Giai đoạn thành thục",
+              "Giai đoạn già cỗi"
+            ]
+          }
+        ]
+      }
     },
     {
       "so": 5,
@@ -148,35 +400,89 @@
       "trang": [
         {
           "tieu_de": "Thời vụ trồng rừng",
-          "y_chinh": ["Miền Bắc: tháng 2 – 7", "Miền Trung: tháng 9 – 12", "Miền Nam: tháng 5 – 11", "Thời tiết mát, đủ ẩm"],
-          "loi_doc": "Bài 5 hướng dẫn kĩ thuật trồng và chăm sóc rừng. Trồng đúng thời vụ thì cây sống nhiều, lớn tốt. Miền Bắc trồng vào mùa xuân hoặc xuân hè, từ tháng 2 đến tháng 7. Miền Trung trồng vào mùa mưa, từ tháng 9 đến tháng 12. Miền Nam, như Vĩnh Long chúng ta, trồng vào mùa mưa, từ tháng 5 đến tháng 11. Lí do chung là lúc đó thời tiết mát và đủ ẩm. Dù vậy, vẫn phải xem điều kiện cụ thể từng nơi.",
+          "y_chinh": [
+            "Miền Bắc: tháng 2 – 7",
+            "Miền Trung: tháng 9 – 12",
+            "Miền Nam: tháng 5 – 11",
+            "Thời tiết mát, đủ ẩm"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 5: Kĩ thuật trồng và chăm sóc rừng. Bài 5 gồm ba nội dung. Thứ nhất, thời vụ trồng rừng theo ba miền: miền Bắc, miền Trung, và miền Nam. Thứ hai, kĩ thuật trồng rừng gồm hai cách: trồng bằng gieo hạt thẳng, và trồng bằng cây con. Thứ ba, kĩ thuật chăm sóc rừng gồm năm công việc: làm cỏ, vun xới, bón phân thúc, tưới nước, tỉa cành, tỉa thưa, và trồng dặm. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Thời vụ trồng rừng gồm bốn ý chính. Một, miền Bắc trồng từ tháng 2 đến 7. Hai, miền Trung trồng từ tháng 9 đến 12. Ba, miền Nam trồng từ tháng 5 đến 11. Bốn, thời tiết mát, đủ ẩm. Bây giờ, ta tìm hiểu cụ thể. Trồng đúng thời vụ thì cây sống nhiều, lớn tốt. Miền Bắc trồng vào mùa xuân hoặc xuân hè, từ tháng 2 đến tháng 7. Miền Trung trồng vào mùa mưa, từ tháng 9 đến tháng 12. Miền Nam, như Vĩnh Long chúng ta, trồng vào mùa mưa, từ tháng 5 đến tháng 11. Lí do chung là lúc đó thời tiết mát và đủ ẩm. Dù vậy, vẫn phải xem điều kiện cụ thể từng nơi.",
           "mo_ta_hinh": "Map-like illustration of Vietnam without any text, three regions shown with seasonal weather: spring drizzle in the north, autumn rain in the central coast, monsoon rain in the south with people planting trees"
         },
         {
           "tieu_de": "Trồng rừng bằng gieo hạt thẳng",
-          "y_chinh": ["Gieo toàn diện, theo hàng, theo khóm", "Mỗi khóm 3 – 5 hạt", "Ưu: rễ tự nhiên, gieo diện rộng", "Nhược: tốn hạt, chăm sóc nhiều"],
-          "loi_doc": "Cách thứ nhất là gieo hạt thẳng. Làm đất toàn diện hoặc cục bộ. Hạt giống phải tốt và được xử lí để dễ nảy mầm. Có thể gieo đều trên toàn bộ diện tích, gieo theo hàng, hoặc gieo theo khóm, mỗi hố từ 3 đến 5 hạt. Ưu điểm: bộ rễ phát triển tự nhiên, gieo được trên vùng rộng lớn. Nhược điểm: phải chăm sóc nhiều lần, tốn hạt giống, cây con dễ bị côn trùng tấn công.",
+          "y_chinh": [
+            "Gieo toàn diện, theo hàng, theo khóm",
+            "Mỗi khóm 3 – 5 hạt",
+            "Ưu: rễ tự nhiên, gieo diện rộng",
+            "Nhược: tốn hạt, chăm sóc nhiều"
+          ],
+          "loi_doc": "Trồng rừng bằng gieo hạt thẳng gồm bốn ý chính. Một, gieo toàn diện, theo hàng, theo khóm. Hai, mỗi khóm 3 đến 5 hạt. Ba, ưu điểm bao gồm: rễ tự nhiên, gieo diện rộng. Bốn, nhược điểm bao gồm: tốn hạt, chăm sóc nhiều. Bây giờ, ta tìm hiểu cụ thể. Cách thứ nhất là gieo hạt thẳng. Làm đất toàn diện hoặc cục bộ. Hạt giống phải tốt và được xử lí để dễ nảy mầm. Có thể gieo đều trên toàn bộ diện tích, gieo theo hàng, hoặc gieo theo khóm, mỗi hố từ 3 đến 5 hạt. Ưu điểm bao gồm: bộ rễ phát triển tự nhiên, gieo được trên vùng rộng lớn. Nhược điểm bao gồm: phải chăm sóc nhiều lần, tốn hạt giống, cây con dễ bị côn trùng tấn công.",
           "mo_ta_hinh": "Close-up of hands sowing tree seeds in small holes along a prepared row on a hillside, a few seeds in each hole"
         },
         {
           "tieu_de": "Trồng rừng bằng cây con",
-          "y_chinh": ["Hố 30 x 30 x 30 hoặc 40 x 40 x 40 cm", "Bón lót trước khi trồng", "Cây rễ trần hoặc cây có bầu", "Ưu: tỉ lệ sống cao, tiết kiệm hạt"],
-          "loi_doc": "Cách thứ hai là trồng bằng cây con. Đào hố đúng vị trí, thường 30 nhân 30 nhân 30 xăng ti mét, hoặc 40 nhân 40 nhân 40 xăng ti mét. Bón lót phân hữu cơ hoặc NPK rồi lấp đất mặt. Cây giống phải khoẻ, không sâu bệnh. Với cây có bầu, rạch và bỏ vỏ bầu, đặt bầu vào hố, lấp và nén đất hai lần rồi vun gốc, chú ý không làm vỡ bầu. Cách này cho tỉ lệ sống cao, tiết kiệm hạt, nhưng chi phí làm và chở cây con cao hơn.",
+          "y_chinh": [
+            "Hố 30 x 30 x 30 hoặc 40 x 40 x 40 cm",
+            "Bón lót trước khi trồng",
+            "Cây rễ trần hoặc cây có bầu",
+            "Ưu: tỉ lệ sống cao, tiết kiệm hạt"
+          ],
+          "loi_doc": "Trồng rừng bằng cây con gồm bốn ý chính. Một, hố 30 nhân 30 nhân 30 hoặc 40 nhân 40 nhân 40 xăng ti mét. Hai, bón lót trước khi trồng. Ba, cây rễ trần hoặc cây có bầu. Bốn, ưu điểm bao gồm: tỉ lệ sống cao, tiết kiệm hạt. Bây giờ, ta tìm hiểu cụ thể. Cách thứ hai là trồng bằng cây con. Đào hố đúng vị trí, thường 30 nhân 30 nhân 30 xăng ti mét, hoặc 40 nhân 40 nhân 40 xăng ti mét. Bón lót phân hữu cơ hoặc NPK rồi lấp đất mặt. Cây giống phải khoẻ, không sâu bệnh. Với cây có bầu, rạch và bỏ vỏ bầu, đặt bầu vào hố, lấp và nén đất hai lần rồi vun gốc, chú ý không làm vỡ bầu. Cách này cho tỉ lệ sống cao, tiết kiệm hạt, nhưng chi phí làm và chở cây con cao hơn.",
           "mo_ta_hinh": "Step scene of planting a potted seedling: a square planting hole, removing the plastic bag from the root ball, placing it in the hole, firming soil around the base"
         },
         {
           "tieu_de": "Làm cỏ, bón phân, tưới nước",
-          "y_chinh": ["Làm cỏ, vun xới khoảng 3 năm đầu", "Làm cỏ trước khi bón thúc", "Tưới theo bộ rễ và tuổi cây"],
-          "loi_doc": "Sau khi trồng là chăm sóc. Làm cỏ, vun xới định kì khoảng 3 năm liên tục, tốt nhất làm ngay trước lúc cỏ dại mọc mạnh hoặc trước khi bón phân thúc. Việc này giúp đất tơi xốp, thấm nước, trừ cỏ dại và nơi ẩn nấp của sâu hại. Bón phân thúc giúp đất màu mỡ, cây lớn nhanh. Lượng nước tưới và số lần tưới tuỳ theo bộ rễ, tuổi cây và điều kiện nơi trồng.",
+          "y_chinh": [
+            "Làm cỏ, vun xới khoảng 3 năm đầu",
+            "Làm cỏ trước khi bón thúc",
+            "Tưới theo bộ rễ và tuổi cây"
+          ],
+          "loi_doc": "Làm cỏ, bón phân, tưới nước gồm ba ý chính. Một, làm cỏ, vun xới khoảng 3 năm đầu. Hai, làm cỏ trước khi bón thúc. Ba, tưới theo bộ rễ và tuổi cây. Bây giờ, ta tìm hiểu cụ thể. Sau khi trồng là chăm sóc. Làm cỏ, vun xới định kì khoảng 3 năm liên tục, tốt nhất làm ngay trước lúc cỏ dại mọc mạnh hoặc trước khi bón phân thúc. Việc này giúp đất tơi xốp, thấm nước, trừ cỏ dại và nơi ẩn nấp của sâu hại. Bón phân thúc giúp đất màu mỡ, cây lớn nhanh. Lượng nước tưới và số lần tưới tuỳ theo bộ rễ, tuổi cây và điều kiện nơi trồng.",
           "mo_ta_hinh": "Forest workers hoeing weeds around young trees in rows, one adding fertilizer around a trunk, another watering"
         },
         {
           "tieu_de": "Tỉa cành, tỉa thưa, trồng dặm",
-          "y_chinh": ["Cắt cành dưới 1/3 chiều cao tán", "Tỉa vào đầu mùa khô", "Sau 20 – 30 ngày kiểm tra cây sống", "Dưới 85% phải trồng dặm"],
-          "loi_doc": "Tỉa cành giúp cây lớn nhanh và gỗ ít khuyết tật. Dùng dao, kéo, cưa sắc cắt bỏ các cành phía dưới một phần ba chiều cao tán, làm vào đầu mùa khô, trời khô ráo. Tỉa thưa giữ mật độ hợp lí, mỗi hố chỉ để lại một cây. Trồng dặm: sau khi trồng khoảng 20 đến 30 ngày, kiểm tra tỉ lệ cây sống. Nếu dưới 85 phần trăm thì phải trồng dặm. Sau một năm vẫn chưa đạt 85 phần trăm thì tiếp tục trồng dặm.",
+          "y_chinh": [
+            "Cắt cành dưới 1/3 chiều cao tán",
+            "Tỉa vào đầu mùa khô",
+            "Sau 20 – 30 ngày kiểm tra cây sống",
+            "Dưới 85% phải trồng dặm"
+          ],
+          "loi_doc": "Tỉa cành, tỉa thưa, trồng dặm gồm bốn ý chính. Một, cắt cành dưới 1/3 chiều cao tán. Hai, tỉa vào đầu mùa khô. Ba, sau 20 đến 30 ngày kiểm tra cây sống. Bốn, dưới 85 phần trăm phải trồng dặm. Bây giờ, ta tìm hiểu cụ thể. Tỉa cành giúp cây lớn nhanh và gỗ ít khuyết tật. Dùng dao, kéo, cưa sắc cắt bỏ các cành phía dưới một phần ba chiều cao tán, làm vào đầu mùa khô, trời khô ráo. Tỉa thưa giữ mật độ hợp lí, mỗi hố chỉ để lại một cây. Về trồng dặm, sau khi trồng khoảng 20 đến 30 ngày, kiểm tra tỉ lệ cây sống. Nếu dưới 85 phần trăm thì phải trồng dặm. Sau một năm vẫn chưa đạt 85 phần trăm thì tiếp tục trồng dặm.",
           "mo_ta_hinh": "A worker pruning lower branches of a young tree with pruning shears, another replanting a seedling where a tree died, dry sunny day"
         }
-      ]
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 5 gồm 3 nội dung",
+        "muc": [
+          {
+            "ten": "Thời vụ trồng rừng theo 3 miền",
+            "y": [
+              "Miền Bắc",
+              "Miền Trung",
+              "Miền Nam"
+            ]
+          },
+          {
+            "ten": "Kĩ thuật trồng rừng gồm 2 cách",
+            "y": [
+              "Trồng bằng gieo hạt thẳng",
+              "Trồng bằng cây con"
+            ]
+          },
+          {
+            "ten": "Kĩ thuật chăm sóc rừng gồm 5 công việc",
+            "y": [
+              "Làm cỏ, vun xới",
+              "Bón phân thúc",
+              "Tưới nước",
+              "Tỉa cành, tỉa thưa",
+              "Trồng dặm"
+            ]
+          }
+        ]
+      }
     },
     {
       "so": 6,
@@ -184,29 +490,69 @@
       "trang": [
         {
           "tieu_de": "Ý nghĩa của bảo vệ và khai thác rừng bền vững",
-          "y_chinh": ["Giữ nơi sống cho động, thực vật", "Bảo tồn nguồn gene quý hiếm", "Điều hoà không khí, giữ nước, giảm thiên tai"],
-          "loi_doc": "Bài 6 trả lời câu hỏi: vì sao phải bảo vệ rừng, ai có nhiệm vụ bảo vệ, và thực trạng hiện nay ra sao. Bảo vệ rừng là bảo vệ nơi sống của rất nhiều loài, trong đó có loài quý hiếm. Bảo vệ và khai thác rừng bền vững giúp bảo tồn đa dạng sinh học và nguồn gene. Rừng được giữ ổn định còn giúp điều hoà không khí, giảm ô nhiễm, bảo vệ nguồn nước, ngăn lũ lụt và sạt lở đất.",
+          "y_chinh": [
+            "Giữ nơi sống cho động, thực vật",
+            "Bảo tồn nguồn gene quý hiếm",
+            "Điều hoà không khí, giữ nước, giảm thiên tai"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 6: Ý nghĩa, nhiệm vụ, thực trạng của việc bảo vệ và khai thác rừng. Bài 6 gồm ba nội dung. Thứ nhất, ý nghĩa của bảo vệ và khai thác rừng bền vững. Thứ hai, nhiệm vụ gồm hai phần: nhiệm vụ bảo vệ rừng, toàn dân, chủ rừng, uỷ ban nhân dân, và nhiệm vụ khai thác rừng bền vững. Thứ ba, thực trạng gồm hai mặt: thực trạng trồng rừng, và thực trạng bảo vệ rừng. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Ý nghĩa của bảo vệ và khai thác rừng bền vững gồm ba ý chính. Một, giữ nơi sống cho động, thực vật. Hai, bảo tồn nguồn gene quý hiếm. Ba, điều hoà không khí, giữ nước, giảm thiên tai. Bây giờ, ta tìm hiểu cụ thể. Bảo vệ rừng là bảo vệ nơi sống của rất nhiều loài, trong đó có loài quý hiếm. Bảo vệ và khai thác rừng bền vững giúp bảo tồn đa dạng sinh học và nguồn gene. Rừng được giữ ổn định còn giúp điều hoà không khí, giảm ô nhiễm, bảo vệ nguồn nước, ngăn lũ lụt và sạt lở đất.",
           "mo_ta_hinh": "Lush tropical forest with a stream, rare animals such as a langur, hornbill and pangolin, clean air and mist"
         },
         {
           "tieu_de": "Ai có nhiệm vụ bảo vệ rừng?",
-          "y_chinh": ["Toàn dân: chấp hành luật, báo vi phạm", "Chủ rừng: phương án bảo vệ, phòng cháy", "Uỷ ban nhân dân: tuyên truyền, kiểm tra, xử phạt"],
-          "loi_doc": "Bảo vệ rừng là việc của mọi người. Toàn dân phải thực hiện nghiêm Luật Lâm nghiệp, báo ngay cho cơ quan có thẩm quyền khi thấy cháy rừng hay hành vi phá rừng. Chủ rừng phải xây dựng phương án bảo vệ, chống chặt phá, chống săn bắt trái phép, phòng cháy và phòng trừ sinh vật hại. Uỷ ban nhân dân các cấp tuyên truyền pháp luật, chỉ đạo phòng cháy, kiểm tra và xử phạt vi phạm.",
+          "y_chinh": [
+            "Toàn dân: chấp hành luật, báo vi phạm",
+            "Chủ rừng: phương án bảo vệ, phòng cháy",
+            "Uỷ ban nhân dân: tuyên truyền, kiểm tra, xử phạt"
+          ],
+          "loi_doc": "Câu hỏi đặt ra: Ai có nhiệm vụ bảo vệ rừng? Phần này gồm ba ý. Một, toàn dân có nhiệm vụ chấp hành luật, báo vi phạm. Hai, chủ rừng có nhiệm vụ phương án bảo vệ, phòng cháy. Ba, uỷ ban nhân dân có nhiệm vụ tuyên truyền, kiểm tra, xử phạt. Bây giờ, ta tìm hiểu cụ thể. Bảo vệ rừng là việc của mọi người. Toàn dân phải thực hiện nghiêm Luật Lâm nghiệp, báo ngay cho cơ quan có thẩm quyền khi thấy cháy rừng hay hành vi phá rừng. Chủ rừng phải xây dựng phương án bảo vệ, chống chặt phá, chống săn bắt trái phép, phòng cháy và phòng trừ sinh vật hại. Uỷ ban nhân dân các cấp tuyên truyền pháp luật, chỉ đạo phòng cháy, kiểm tra và xử phạt vi phạm.",
           "mo_ta_hinh": "Community meeting in a Vietnamese village hall about forest protection, rangers and local officials talking with villagers and students"
         },
         {
           "tieu_de": "Khai thác rừng bền vững",
-          "y_chinh": ["Đúng pháp luật, đúng quy hoạch", "Hài hoà kinh tế và phòng hộ", "Trồng lại rừng ngay vụ sau", "Loài quý hiếm theo quy định riêng"],
-          "loi_doc": "Khai thác rừng phải đúng pháp luật, đúng quy hoạch và kế hoạch. Kĩ thuật khai thác phải hài hoà giữa lợi ích kinh tế với phòng hộ và bảo vệ môi trường. Khai thác xong phải trồng lại rừng ngay trong vụ trồng kế tiếp, hoặc để rừng tái sinh. Riêng các loài nguy cấp, quý, hiếm phải theo quy định của Chính phủ và công ước quốc tế.",
+          "y_chinh": [
+            "Đúng pháp luật, đúng quy hoạch",
+            "Hài hoà kinh tế và phòng hộ",
+            "Trồng lại rừng ngay vụ sau",
+            "Loài quý hiếm theo quy định riêng"
+          ],
+          "loi_doc": "Khai thác rừng bền vững gồm bốn ý chính. Một, đúng pháp luật, đúng quy hoạch. Hai, hài hoà kinh tế và phòng hộ. Ba, trồng lại rừng ngay vụ sau. Bốn, loài quý hiếm theo quy định riêng. Bây giờ, ta tìm hiểu cụ thể. Khai thác rừng phải đúng pháp luật, đúng quy hoạch và kế hoạch. Kĩ thuật khai thác phải hài hoà giữa lợi ích kinh tế với phòng hộ và bảo vệ môi trường. Khai thác xong phải trồng lại rừng ngay trong vụ trồng kế tiếp, hoặc để rừng tái sinh. Riêng các loài nguy cấp, quý, hiếm phải theo quy định của Chính phủ và công ước quốc tế.",
           "mo_ta_hinh": "A harvested plantation block next to freshly replanted seedlings, logs stacked neatly by the road, a forester checking a plan"
         },
         {
           "tieu_de": "Thực trạng ở nước ta",
-          "y_chinh": ["Diện tích rừng trồng tăng nhưng chưa đạt mục tiêu", "Rừng tập trung: 0,23 / 0,3 triệu ha mỗi năm", "Rừng bị thiệt hại giảm nhưng còn cao"],
-          "loi_doc": "Diện tích rừng trồng nước ta tăng liên tục, nhưng vẫn chưa đạt mục tiêu. Mỗi năm trồng được khoảng 0,23 triệu héc ta rừng tập trung, trong khi mục tiêu là 0,3 triệu. Cây phân tán chỉ đạt khoảng 55 triệu cây mỗi năm, so với mục tiêu 200 triệu cây. Rừng trồng chủ yếu vì kinh tế, chưa ưu tiên rừng phòng hộ, đặc dụng. Diện tích rừng bị cháy và chặt phá có giảm, năm 2022 còn hơn 1 100 héc ta, nhưng vẫn ở mức cao. Mỗi em hãy nghĩ: mình có thể làm gì để giúp rừng?",
+          "y_chinh": [
+            "Diện tích rừng trồng tăng nhưng chưa đạt mục tiêu",
+            "Rừng tập trung: 0,23 / 0,3 triệu ha mỗi năm",
+            "Rừng bị thiệt hại giảm nhưng còn cao"
+          ],
+          "loi_doc": "Thực trạng ở nước ta gồm ba ý chính. Một, diện tích rừng trồng tăng nhưng chưa đạt mục tiêu. Hai, rừng tập trung mới trồng được 0,23 triệu héc ta mỗi năm, so với mục tiêu 0,3 triệu. Ba, rừng bị thiệt hại giảm nhưng còn cao. Bây giờ, ta tìm hiểu cụ thể. Diện tích rừng trồng nước ta tăng liên tục, nhưng vẫn chưa đạt mục tiêu. Mỗi năm trồng được khoảng 0,23 triệu héc ta rừng tập trung, trong khi mục tiêu là 0,3 triệu. Cây phân tán chỉ đạt khoảng 55 triệu cây mỗi năm, so với mục tiêu 200 triệu cây. Rừng trồng chủ yếu vì kinh tế, chưa ưu tiên rừng phòng hộ, đặc dụng. Diện tích rừng bị cháy và chặt phá có giảm, năm 2022 còn hơn 1 100 héc ta, nhưng vẫn ở mức cao. Mỗi em hãy nghĩ: mình có thể làm gì để giúp rừng?",
           "mo_ta_hinh": "Students planting trees along a canal and schoolyard in the Mekong Delta, a forest ranger watching a distant hillside"
         }
-      ]
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 6 gồm 3 nội dung",
+        "muc": [
+          {
+            "ten": "Ý nghĩa của bảo vệ và khai thác rừng bền vững",
+            "y": []
+          },
+          {
+            "ten": "Nhiệm vụ gồm 2 phần",
+            "y": [
+              "Nhiệm vụ bảo vệ rừng (toàn dân, chủ rừng, uỷ ban nhân dân)",
+              "Nhiệm vụ khai thác rừng bền vững"
+            ]
+          },
+          {
+            "ten": "Thực trạng gồm 2 mặt",
+            "y": [
+              "Thực trạng trồng rừng",
+              "Thực trạng bảo vệ rừng"
+            ]
+          }
+        ]
+      }
     },
     {
       "so": 7,
@@ -214,29 +560,70 @@
       "trang": [
         {
           "tieu_de": "Biện pháp bảo vệ rừng (phần 1)",
-          "y_chinh": ["Nâng cao ý thức", "Trồng cây xanh", "Ngăn chặn hành vi phá rừng"],
-          "loi_doc": "Bài 7 nêu các biện pháp bảo vệ rừng và cách khai thác rừng. Biện pháp thứ nhất là nâng cao ý thức, tuyên truyền về giá trị của rừng và trách nhiệm chấp hành pháp luật. Thứ hai là trồng cây, cả ở thành thị và nông thôn: trường học, bệnh viện, vỉa hè, ven sông, kênh mương. Thứ ba là ngăn chặn hành vi phá rừng: tăng cường tuần tra, phát hiện kịp thời việc chặt phá, đốt nương làm rẫy, săn bắt trái phép.",
+          "y_chinh": [
+            "Nâng cao ý thức",
+            "Trồng cây xanh",
+            "Ngăn chặn hành vi phá rừng"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 7: Biện pháp bảo vệ và khai thác tài nguyên rừng. Bài 7 gồm hai nội dung. Thứ nhất, biện pháp bảo vệ rừng gồm sáu biện pháp: nâng cao ý thức, trồng cây, ngăn chặn phá rừng, phòng chống cháy rừng, khu bảo tồn thiên nhiên, và chính sách, luật. Thứ hai, phương thức khai thác rừng gồm ba phương thức: khai thác trắng, khai thác dần, và khai thác chọn. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Biện pháp bảo vệ rừng, phần 1 gồm ba ý chính. Một, nâng cao ý thức. Hai, trồng cây xanh. Ba, ngăn chặn hành vi phá rừng. Bây giờ, ta tìm hiểu cụ thể. Biện pháp thứ nhất là nâng cao ý thức, tuyên truyền về giá trị của rừng và trách nhiệm chấp hành pháp luật. Thứ hai là trồng cây, cả ở thành thị và nông thôn, bao gồm: trường học, bệnh viện, vỉa hè, ven sông, kênh mương. Thứ ba là ngăn chặn hành vi phá rừng, bao gồm: tăng cường tuần tra, phát hiện kịp thời việc chặt phá, đốt nương làm rẫy, săn bắt trái phép.",
           "mo_ta_hinh": "Students putting up a forest protection poster without text, villagers planting trees along a Mekong canal, rangers on patrol"
         },
         {
           "tieu_de": "Biện pháp bảo vệ rừng (phần 2)",
-          "y_chinh": ["Phòng chống cháy rừng", "Khu bảo tồn thiên nhiên", "Chính sách và luật"],
-          "loi_doc": "Biện pháp thứ tư là phòng chống cháy rừng: tập huấn cho người dân, đặt biển báo ở nơi dễ cháy, chuẩn bị sẵn dụng cụ chữa cháy. Thứ năm là xây dựng và bảo vệ khu bảo tồn thiên nhiên. Có bốn loại: vườn quốc gia, khu dự trữ thiên nhiên, khu bảo tồn loài và sinh cảnh, khu bảo vệ cảnh quan. Thứ sáu là chính sách và luật: Nhà nước đầu tư cho rừng phòng hộ, đặc dụng, xây dựng lực lượng chữa cháy, miễn giảm thuế cho người trồng rừng.",
+          "y_chinh": [
+            "Phòng chống cháy rừng",
+            "Khu bảo tồn thiên nhiên",
+            "Chính sách và luật"
+          ],
+          "loi_doc": "Biện pháp bảo vệ rừng, phần 2 gồm ba ý chính. Một, phòng chống cháy rừng. Hai, khu bảo tồn thiên nhiên. Ba, chính sách và luật. Bây giờ, ta tìm hiểu cụ thể. Biện pháp thứ tư là phòng chống cháy rừng, bao gồm: tập huấn cho người dân, đặt biển báo ở nơi dễ cháy, chuẩn bị sẵn dụng cụ chữa cháy. Thứ năm là xây dựng và bảo vệ khu bảo tồn thiên nhiên. Có bốn loại, bao gồm: vườn quốc gia, khu dự trữ thiên nhiên, khu bảo tồn loài và sinh cảnh, khu bảo vệ cảnh quan. Thứ sáu là chính sách và luật, bao gồm: Nhà nước đầu tư cho rừng phòng hộ, đặc dụng, xây dựng lực lượng chữa cháy, miễn giảm thuế cho người trồng rừng.",
           "mo_ta_hinh": "Forest fire watchtower, firefighting tools and water tank at a forest edge, a national park entrance gate with lush forest behind"
         },
         {
           "tieu_de": "Khai thác trắng",
-          "y_chinh": ["Chặt toàn bộ cây trong một mùa", "Dưới 1 năm", "Phục hồi bằng trồng rừng", "Không áp dụng nơi dốc cao, mưa nhiều"],
-          "loi_doc": "Có ba phương thức khai thác rừng. Khai thác trắng là chặt toàn bộ cây rừng ở một khu vực trong một mùa khai thác, dưới 1 năm. Muốn có rừng lại thì phải trồng rừng. Ở nước ta, không áp dụng khai thác trắng ở nơi có độ dốc cao, mưa nhiều, vì đất trống sẽ bị xói mòn, sạt lở.",
+          "y_chinh": [
+            "Chặt toàn bộ cây trong một mùa",
+            "Dưới 1 năm",
+            "Phục hồi bằng trồng rừng",
+            "Không áp dụng nơi dốc cao, mưa nhiều"
+          ],
+          "loi_doc": "Khai thác trắng gồm bốn ý chính. Một, chặt toàn bộ cây trong một mùa. Hai, dưới 1 năm. Ba, phục hồi bằng trồng rừng. Bốn, không áp dụng nơi dốc cao, mưa nhiều. Bây giờ, ta tìm hiểu cụ thể. Có ba phương thức khai thác rừng. Khai thác trắng là chặt toàn bộ cây rừng ở một khu vực trong một mùa khai thác, dưới 1 năm. Muốn có rừng lại thì phải trồng rừng. Ở nước ta, không áp dụng khai thác trắng ở nơi có độ dốc cao, mưa nhiều, vì đất trống sẽ bị xói mòn, sạt lở.",
           "mo_ta_hinh": "A fully cleared harvest block in a flat plantation area with all trees cut, logs stacked, new seedlings being planted at one corner"
         },
         {
           "tieu_de": "Khai thác dần và khai thác chọn",
-          "y_chinh": ["Khai thác dần: chặt hết nhưng chia 3 – 4 mùa", "Khai thác chọn: chỉ chặt cây thành thục", "Cả hai: rừng tự tái sinh"],
-          "loi_doc": "Khai thác dần cũng chặt toàn bộ cây ở một khu vực, nhưng chia ra nhiều lần, trong 3 đến 4 mùa. Rừng tự phục hồi nhờ cây con tái sinh tự nhiên. Khai thác chọn là chỉ chặt những cây đã thành thục, giữ lại cây non, cây tốt, cây khoẻ. Cách này không giới hạn thời gian và số lần khai thác, rừng cũng tự tái sinh. Các em hãy so sánh: với rừng phòng hộ, rừng đặc dụng, cách nào phù hợp nhất?",
+          "y_chinh": [
+            "Khai thác dần: chặt hết nhưng chia 3 – 4 mùa",
+            "Khai thác chọn: chỉ chặt cây thành thục",
+            "Cả hai: rừng tự tái sinh"
+          ],
+          "loi_doc": "Khai thác dần và khai thác chọn gồm ba ý chính. Một, khai thác dần là chặt hết nhưng chia 3 đến 4 mùa. Hai, khai thác chọn là chỉ chặt cây thành thục. Ba, cả hai cách đều để rừng tự tái sinh. Bây giờ, ta tìm hiểu cụ thể. Khai thác dần cũng chặt toàn bộ cây ở một khu vực, nhưng chia ra nhiều lần, trong 3 đến 4 mùa. Rừng tự phục hồi nhờ cây con tái sinh tự nhiên. Khai thác chọn là chỉ chặt những cây đã thành thục, giữ lại cây non, cây tốt, cây khoẻ. Cách này không giới hạn thời gian và số lần khai thác, rừng cũng tự tái sinh. Các em hãy so sánh: với rừng phòng hộ, rừng đặc dụng, cách nào phù hợp nhất?",
           "mo_ta_hinh": "Selective logging in a natural forest: only a few big mature trees marked and cut, many young trees left standing, natural seedlings on the forest floor"
         }
-      ]
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 7 gồm 2 nội dung",
+        "muc": [
+          {
+            "ten": "Biện pháp bảo vệ rừng gồm 6 biện pháp",
+            "y": [
+              "Nâng cao ý thức",
+              "Trồng cây",
+              "Ngăn chặn phá rừng",
+              "Phòng chống cháy rừng",
+              "Khu bảo tồn thiên nhiên",
+              "Chính sách, luật"
+            ]
+          },
+          {
+            "ten": "Phương thức khai thác rừng gồm 3 phương thức",
+            "y": [
+              "Khai thác trắng",
+              "Khai thác dần",
+              "Khai thác chọn"
+            ]
+          }
+        ]
+      }
     },
     {
       "so": 8,
@@ -244,29 +631,74 @@
       "trang": [
         {
           "tieu_de": "Vai trò của thủy sản",
-          "y_chinh": ["Thực phẩm giàu protein", "Nguyên liệu chế biến, xuất khẩu", "Việc làm, phát triển kinh tế", "Khẳng định chủ quyền biển đảo"],
-          "loi_doc": "Từ Bài 8, chúng ta chuyển sang phần thủy sản, rất gần với quê hương Vĩnh Long. Thủy sản có bốn vai trò lớn. Một, cung cấp thực phẩm giàu protein: cá, tôm, cua, nghêu, sò, rong, tảo. Hai, cung cấp nguyên liệu cho chế biến và xuất khẩu; năm 2022, xuất khẩu thủy sản nước ta đạt 11 tỉ đô la Mỹ. Ba, phát triển kinh tế, tạo việc làm. Bốn, ngư dân đánh bắt xa bờ góp phần khẳng định chủ quyền biển đảo và bảo đảm an ninh quốc phòng.",
+          "y_chinh": [
+            "Thực phẩm giàu protein",
+            "Nguyên liệu chế biến, xuất khẩu",
+            "Việc làm, phát triển kinh tế",
+            "Khẳng định chủ quyền biển đảo"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 8: Vai trò và triển vọng của thủy sản. Bài 8 gồm ba nội dung. Thứ nhất, vai trò của thủy sản gồm bốn vai trò: cung cấp thực phẩm, cung cấp nguyên liệu chế biến, xuất khẩu, phát triển kinh tế, tạo việc làm, và khẳng định chủ quyền biển đảo. Thứ hai, triển vọng và xu hướng phát triển, trong đó triển vọng bao gồm lợi thế tự nhiên, nhu cầu tăng, hội nhập, và xu hướng bao gồm phát triển bền vững, tăng nuôi, công nghệ cao, VietGAP. Thứ ba, yêu cầu đối với người lao động ngành thủy sản. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Vai trò của thủy sản gồm bốn ý chính. Một, thực phẩm giàu protein. Hai, nguyên liệu chế biến, xuất khẩu. Ba, việc làm, phát triển kinh tế. Bốn, khẳng định chủ quyền biển đảo. Bây giờ, ta tìm hiểu cụ thể. Thủy sản có bốn vai trò lớn. Một, cung cấp thực phẩm giàu protein, bao gồm: cá, tôm, cua, nghêu, sò, rong, tảo. Hai, cung cấp nguyên liệu cho chế biến và xuất khẩu; năm 2022, xuất khẩu thủy sản nước ta đạt 11 tỉ đô la Mỹ. Ba, phát triển kinh tế, tạo việc làm. Bốn, ngư dân đánh bắt xa bờ góp phần khẳng định chủ quyền biển đảo và bảo đảm an ninh quốc phòng.",
           "mo_ta_hinh": "Mekong Delta fish market with catfish, shrimp, crabs and clams, a seafood processing line in the background, fishing boats with Vietnamese flags at sea in the distance"
         },
         {
           "tieu_de": "Triển vọng phát triển",
-          "y_chinh": ["Bờ biển dài hơn 3 260 km", "Nhu cầu tiêu dùng tăng", "Hội nhập, nhiều hiệp định thương mại", "Kinh tế biển gắn chủ quyền"],
-          "loi_doc": "Nước ta có bờ biển dài hơn 3 260 ki lô mét, nhiều vũng vịnh, đầm phá, rừng ngập mặn và mạng lưới sông ngòi dày đặc. Nhu cầu ăn thủy sản trên thế giới ngày càng tăng. Việt Nam lại kí nhiều hiệp định thương mại tự do, mở rộng thị trường xuất khẩu. Mục tiêu đến năm 2030, tổng sản lượng thủy sản đạt 9,8 triệu tấn, trong đó nuôi trồng 7 triệu tấn, và xuất khẩu đạt khoảng 14 đến 16 tỉ đô la Mỹ mỗi năm.",
+          "y_chinh": [
+            "Bờ biển dài hơn 3 260 km",
+            "Nhu cầu tiêu dùng tăng",
+            "Hội nhập, nhiều hiệp định thương mại",
+            "Kinh tế biển gắn chủ quyền"
+          ],
+          "loi_doc": "Triển vọng phát triển gồm bốn ý chính. Một, bờ biển dài hơn 3 260 ki lô mét. Hai, nhu cầu tiêu dùng tăng. Ba, hội nhập, nhiều hiệp định thương mại. Bốn, kinh tế biển gắn chủ quyền. Bây giờ, ta tìm hiểu cụ thể. Nước ta có bờ biển dài hơn 3 260 ki lô mét, nhiều vũng vịnh, đầm phá, rừng ngập mặn và mạng lưới sông ngòi dày đặc. Nhu cầu ăn thủy sản trên thế giới ngày càng tăng. Việt Nam lại kí nhiều hiệp định thương mại tự do, mở rộng thị trường xuất khẩu. Mục tiêu đến năm 2030, tổng sản lượng thủy sản đạt 9,8 triệu tấn, trong đó nuôi trồng 7 triệu tấn, và xuất khẩu đạt khoảng 14 đến 16 tỉ đô la Mỹ mỗi năm.",
           "mo_ta_hinh": "Aerial view of a long Vietnamese coastline with lagoons, mangroves, fish cages in a bay, and rivers flowing into the sea"
         },
         {
           "tieu_de": "Xu hướng phát triển",
-          "y_chinh": ["Phát triển bền vững", "Tăng nuôi, giảm khai thác", "Áp dụng công nghệ cao", "Nuôi theo VietGAP, GlobalGAP"],
-          "loi_doc": "Thủy sản Việt Nam và thế giới đang đi theo bốn xu hướng. Một, phát triển bền vững, gắn với bảo vệ nguồn lợi và môi trường. Hai, tăng tỉ lệ nuôi, giảm tỉ lệ khai thác, vì khoảng 48 phần trăm ngư trường thế giới đang bị khai thác quá mức. Ba, áp dụng công nghệ cao như công nghệ sinh học, hệ thống nuôi tuần hoàn, Internet vạn vật. Bốn, nuôi theo tiêu chuẩn VietGAP, GlobalGAP để sản phẩm an toàn và dễ xuất khẩu.",
+          "y_chinh": [
+            "Phát triển bền vững",
+            "Tăng nuôi, giảm khai thác",
+            "Áp dụng công nghệ cao",
+            "Nuôi theo VietGAP, GlobalGAP"
+          ],
+          "loi_doc": "Xu hướng phát triển gồm bốn ý chính. Một, phát triển bền vững. Hai, tăng nuôi, giảm khai thác. Ba, áp dụng công nghệ cao. Bốn, nuôi theo VietGAP, GlobalGAP. Bây giờ, ta tìm hiểu cụ thể. Thủy sản Việt Nam và thế giới đang đi theo bốn xu hướng. Một, phát triển bền vững, gắn với bảo vệ nguồn lợi và môi trường. Hai, tăng tỉ lệ nuôi, giảm tỉ lệ khai thác, vì khoảng 48 phần trăm ngư trường thế giới đang bị khai thác quá mức. Ba, áp dụng công nghệ cao như công nghệ sinh học, hệ thống nuôi tuần hoàn, Internet vạn vật. Bốn, nuôi theo tiêu chuẩn VietGAP, GlobalGAP để sản phẩm an toàn và dễ xuất khẩu.",
           "mo_ta_hinh": "High-tech indoor recirculating aquaculture system with blue round tanks, sensors and a technician checking a tablet"
         },
         {
           "tieu_de": "Người lao động ngành thủy sản",
-          "y_chinh": ["Sức khoẻ, trách nhiệm", "Kiến thức nuôi, phòng bệnh, khai thác", "An toàn lao động, bảo vệ môi trường", "Hiểu luật thủy sản"],
-          "loi_doc": "Người làm nghề thủy sản cần có sức khoẻ tốt, chăm chỉ, có trách nhiệm. Họ cần kiến thức và kĩ năng về nuôi trồng, phòng trị bệnh, khai thác và bảo vệ nguồn lợi thủy sản, biết vận hành máy móc. Họ phải tuân thủ an toàn lao động, bảo vệ môi trường, hiểu quy định pháp luật về khai thác và xuất khẩu. Nếu em yêu sinh vật và thích hoạt động ngoài trời, ngành thủy sản là một lựa chọn đáng cân nhắc.",
+          "y_chinh": [
+            "Sức khoẻ, trách nhiệm",
+            "Kiến thức nuôi, phòng bệnh, khai thác",
+            "An toàn lao động, bảo vệ môi trường",
+            "Hiểu luật thủy sản"
+          ],
+          "loi_doc": "Người lao động ngành thủy sản gồm bốn ý chính. Một, sức khoẻ, trách nhiệm. Hai, kiến thức nuôi, phòng bệnh, khai thác. Ba, an toàn lao động, bảo vệ môi trường. Bốn, hiểu luật thủy sản. Bây giờ, ta tìm hiểu cụ thể. Người làm nghề thủy sản cần có sức khoẻ tốt, chăm chỉ, có trách nhiệm. Họ cần kiến thức và kĩ năng về nuôi trồng, phòng trị bệnh, khai thác và bảo vệ nguồn lợi thủy sản, biết vận hành máy móc. Họ phải tuân thủ an toàn lao động, bảo vệ môi trường, hiểu quy định pháp luật về khai thác và xuất khẩu. Nếu em yêu sinh vật và thích hoạt động ngoài trời, ngành thủy sản là một lựa chọn đáng cân nhắc.",
           "mo_ta_hinh": "Young Vietnamese aquaculture technician in rubber boots measuring water at a shrimp pond with paddle wheel aerators"
         }
-      ]
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 8 gồm 3 nội dung",
+        "muc": [
+          {
+            "ten": "Vai trò của thủy sản gồm 4 vai trò",
+            "y": [
+              "Cung cấp thực phẩm",
+              "Cung cấp nguyên liệu chế biến, xuất khẩu",
+              "Phát triển kinh tế, tạo việc làm",
+              "Khẳng định chủ quyền biển đảo"
+            ]
+          },
+          {
+            "ten": "Triển vọng và xu hướng phát triển",
+            "y": [
+              "Triển vọng: lợi thế tự nhiên, nhu cầu tăng, hội nhập",
+              "Xu hướng: bền vững, tăng nuôi, công nghệ cao, VietGAP"
+            ]
+          },
+          {
+            "ten": "Yêu cầu đối với người lao động ngành thủy sản",
+            "y": []
+          }
+        ]
+      }
     },
     {
       "so": 9,
@@ -274,35 +706,78 @@
       "trang": [
         {
           "tieu_de": "Phân loại theo nguồn gốc",
-          "y_chinh": ["Bản địa: cá diếc, ốc nhồi, ếch đồng", "Nhập nội: cá hồi vân, cá tầm, cá nheo Mĩ"],
-          "loi_doc": "Bài 9 giúp các em phân loại thủy sản và biết các cách nuôi. Theo nguồn gốc, có hai nhóm. Loài bản địa là loài có nguồn gốc và phân bố tự nhiên ở một vùng địa lí, ví dụ ở Việt Nam có cá diếc, ốc nhồi, ếch đồng. Loài nhập nội là loài được đưa từ nước ngoài về nuôi, ví dụ cá hồi vân, cá tầm, cá nheo Mĩ.",
+          "y_chinh": [
+            "Bản địa: cá diếc, ốc nhồi, ếch đồng",
+            "Nhập nội: cá hồi vân, cá tầm, cá nheo Mĩ"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 9: Các nhóm thủy sản và một số phương thức nuôi phổ biến. Bài 9 gồm hai nội dung. Thứ nhất, phân loại thủy sản gồm hai cách: theo nguồn gốc, gồm loài bản địa và loài nhập nội, và theo đặc tính sinh vật học, gồm cấu tạo, tính ăn và môi trường sống. Thứ hai, phương thức nuôi gồm ba phương thức: quảng canh, bán thâm canh, và thâm canh. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Phân loại theo nguồn gốc gồm hai ý chính. Một, loài bản địa bao gồm: cá diếc, ốc nhồi, ếch đồng. Hai, loài nhập nội bao gồm: cá hồi vân, cá tầm, cá nheo Mĩ. Bây giờ, ta tìm hiểu cụ thể. Theo nguồn gốc, có hai nhóm. Loài bản địa là loài có nguồn gốc và phân bố tự nhiên ở một vùng địa lí, ví dụ ở Việt Nam có cá diếc, ốc nhồi, ếch đồng. Loài nhập nội là loài được đưa từ nước ngoài về nuôi, ví dụ cá hồi vân, cá tầm, cá nheo Mĩ.",
           "mo_ta_hinh": "Two groups side by side: native Vietnamese crucian carp, apple snail and field frog in a rice paddy; imported rainbow trout and sturgeon in a cold mountain stream"
         },
         {
           "tieu_de": "Phân loại theo cấu tạo",
-          "y_chinh": ["Cá", "Giáp xác: tôm, cua", "Thân mềm: nghêu, sò, mực", "Rong, tảo", "Bò sát, lưỡng cư: ba ba, ếch"],
-          "loi_doc": "Theo đặc điểm cấu tạo, thủy sản chia thành năm nhóm. Nhóm cá: có xương sống, bơi bằng vây, thở bằng mang, như cá tra, cá rô phi. Nhóm giáp xác: tôm, cua. Nhóm thân mềm: cơ thể mềm, có thể có vỏ đá vôi, như nghêu, sò huyết, mực. Nhóm rong, tảo: như tảo xoắn, rong nho, rong sụn. Và nhóm bò sát, lưỡng cư: như ba ba, ếch.",
+          "y_chinh": [
+            "Cá",
+            "Giáp xác: tôm, cua",
+            "Thân mềm: nghêu, sò, mực",
+            "Rong, tảo",
+            "Bò sát, lưỡng cư: ba ba, ếch"
+          ],
+          "loi_doc": "Phân loại theo cấu tạo gồm năm ý chính. Một, cá. Hai, nhóm giáp xác bao gồm: tôm, cua. Ba, nhóm thân mềm bao gồm: nghêu, sò, mực. Bốn, rong, tảo. Năm, nhóm bò sát, lưỡng cư bao gồm: ba ba, ếch. Bây giờ, ta tìm hiểu cụ thể. Theo đặc điểm cấu tạo, thủy sản chia thành năm nhóm. Nhóm cá có đặc điểm: có xương sống, bơi bằng vây, thở bằng mang, như cá tra, cá rô phi. Nhóm giáp xác bao gồm: tôm, cua. Nhóm thân mềm có đặc điểm: cơ thể mềm, có thể có vỏ đá vôi, như nghêu, sò huyết, mực. Nhóm rong, tảo bao gồm: tảo xoắn, rong nho, rong sụn. Và nhóm bò sát, lưỡng cư bao gồm: ba ba, ếch.",
           "mo_ta_hinh": "Five aquatic animal groups arranged in a clean grid without borders: a carp, a shrimp and crab, clams and a squid, green seaweed, a softshell turtle and a frog"
         },
         {
           "tieu_de": "Phân loại theo tính ăn và môi trường",
-          "y_chinh": ["Ăn thực vật: cá trắm cỏ", "Ăn tạp: cá rô phi", "Ăn động vật: cá lóc", "Nước ngọt, lợ, mặn; ôn đới, nhiệt đới"],
-          "loi_doc": "Theo tính ăn, có ba nhóm: ăn thực vật như cá trắm cỏ, ăn tạp như cá rô phi, ăn động vật như cá quả, hay còn gọi là cá lóc. Theo môi trường, dựa vào khả năng chịu mặn, có loài nước ngọt như cá chép, loài nước mặn như cá song, còn gọi là cá mú, và loài nước lợ. Theo khí hậu, có cá ôn đới ưa nước lạnh như cá tầm, cá hồi, và cá nhiệt đới ưa nước ấm như cá rô phi, cá tra.",
+          "y_chinh": [
+            "Ăn thực vật: cá trắm cỏ",
+            "Ăn tạp: cá rô phi",
+            "Ăn động vật: cá lóc",
+            "Nước ngọt, lợ, mặn; ôn đới, nhiệt đới"
+          ],
+          "loi_doc": "Phân loại theo tính ăn và môi trường gồm bốn ý chính. Một, nhóm ăn thực vật, ví dụ cá trắm cỏ. Hai, nhóm ăn tạp, ví dụ cá rô phi. Ba, nhóm ăn động vật, ví dụ cá lóc. Bốn, nước ngọt, lợ, mặn; ôn đới, nhiệt đới. Bây giờ, ta tìm hiểu cụ thể. Theo tính ăn, có ba nhóm, bao gồm: ăn thực vật như cá trắm cỏ, ăn tạp như cá rô phi, ăn động vật như cá quả, hay còn gọi là cá lóc. Theo môi trường, dựa vào khả năng chịu mặn, có loài nước ngọt như cá chép, loài nước mặn như cá song, còn gọi là cá mú, và loài nước lợ. Theo khí hậu, có cá ôn đới ưa nước lạnh như cá tầm, cá hồi, và cá nhiệt đới ưa nước ấm như cá rô phi, cá tra.",
           "mo_ta_hinh": "Underwater scene: a grass carp eating water plants, a tilapia nibbling mixed food, a snakehead chasing a small fish"
         },
         {
           "tieu_de": "Nuôi quảng canh",
-          "y_chinh": ["Dựa hoàn toàn vào giống, thức ăn tự nhiên", "Diện tích lớn, mật độ thấp", "Ưu: vốn thấp, ít rủi ro, giá bán cao", "Nhược: năng suất thấp"],
-          "loi_doc": "Ở nước ta có ba phương thức nuôi phổ biến. Thứ nhất là nuôi quảng canh: dựa hoàn toàn vào con giống và thức ăn tự nhiên. Ao đầm rộng, ít đầu tư, mật độ nuôi thấp. Ưu điểm là vốn thấp, ít rủi ro dịch bệnh và ô nhiễm, giá bán thường cao hơn. Nhược điểm là năng suất thấp, khó quản lí.",
+          "y_chinh": [
+            "Dựa hoàn toàn vào giống, thức ăn tự nhiên",
+            "Diện tích lớn, mật độ thấp",
+            "Ưu: vốn thấp, ít rủi ro, giá bán cao",
+            "Nhược: năng suất thấp"
+          ],
+          "loi_doc": "Nuôi quảng canh gồm bốn ý chính. Một, dựa hoàn toàn vào giống, thức ăn tự nhiên. Hai, diện tích lớn, mật độ thấp. Ba, ưu điểm bao gồm: vốn thấp, ít rủi ro, giá bán cao. Bốn, nhược điểm bao gồm: năng suất thấp. Bây giờ, ta tìm hiểu cụ thể. Ở nước ta có ba phương thức nuôi phổ biến. Thứ nhất là nuôi quảng canh, tức là dựa hoàn toàn vào con giống và thức ăn tự nhiên. Ao đầm rộng, ít đầu tư, mật độ nuôi thấp. Ưu điểm là vốn thấp, ít rủi ro dịch bệnh và ô nhiễm, giá bán thường cao hơn. Nhược điểm là năng suất thấp, khó quản lí.",
           "mo_ta_hinh": "Large natural extensive shrimp and crab pond inside a mangrove forest in the Mekong Delta, simple sluice gate, few facilities"
         },
         {
           "tieu_de": "Nuôi bán thâm canh và thâm canh",
-          "y_chinh": ["Bán thâm canh: thức ăn tự nhiên + nhân tạo", "Thâm canh: giống nhân tạo, thức ăn công nghiệp", "Thâm canh: năng suất cao, vốn lớn, rủi ro cao"],
-          "loi_doc": "Nuôi bán thâm canh là kiểm soát được một phần quá trình nuôi; con nuôi ăn cả thức ăn tự nhiên và thức ăn nhân tạo. Cách này dễ vận hành, hợp với điều kiện kinh tế nhiều hộ, hiệu quả cao hơn quảng canh. Nuôi thâm canh là kiểm soát toàn bộ: giống nhân tạo, thức ăn công nghiệp, cấp và thoát nước chủ động, có máy móc hỗ trợ. Năng suất và hiệu quả cao, nhưng vốn lớn và rủi ro cao nếu người nuôi không vững kĩ thuật.",
+          "y_chinh": [
+            "Bán thâm canh: thức ăn tự nhiên + nhân tạo",
+            "Thâm canh: giống nhân tạo, thức ăn công nghiệp",
+            "Thâm canh: năng suất cao, vốn lớn, rủi ro cao"
+          ],
+          "loi_doc": "Nuôi bán thâm canh và thâm canh gồm ba ý chính. Một, bán thâm canh dùng thức ăn tự nhiên cộng nhân tạo. Hai, thâm canh dùng giống nhân tạo, thức ăn công nghiệp. Ba, thâm canh cho năng suất cao, vốn lớn, rủi ro cao. Bây giờ, ta tìm hiểu cụ thể. Nuôi bán thâm canh là kiểm soát được một phần quá trình nuôi; con nuôi ăn cả thức ăn tự nhiên và thức ăn nhân tạo. Cách này dễ vận hành, hợp với điều kiện kinh tế nhiều hộ, hiệu quả cao hơn quảng canh. Nuôi thâm canh là kiểm soát toàn bộ, bao gồm: giống nhân tạo, thức ăn công nghiệp, cấp và thoát nước chủ động, có máy móc hỗ trợ. Năng suất và hiệu quả cao, nhưng vốn lớn và rủi ro cao nếu người nuôi không vững kĩ thuật.",
           "mo_ta_hinh": "Intensive shrimp pond lined with plastic, many paddle wheel aerators splashing water, a feeding tray, next to a smaller semi-intensive fish pond with a farmer"
         }
-      ]
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 9 gồm 2 nội dung",
+        "muc": [
+          {
+            "ten": "Phân loại thủy sản gồm 2 cách",
+            "y": [
+              "Theo nguồn gốc: bản địa, nhập nội",
+              "Theo đặc tính sinh vật học: cấu tạo, tính ăn, môi trường sống"
+            ]
+          },
+          {
+            "ten": "Phương thức nuôi gồm 3 phương thức",
+            "y": [
+              "Quảng canh",
+              "Bán thâm canh",
+              "Thâm canh"
+            ]
+          }
+        ]
+      }
     },
     {
       "so": 10,
@@ -310,35 +785,82 @@
       "trang": [
         {
           "tieu_de": "Nhiệt độ nước",
-          "y_chinh": ["Thủy sản là động vật biến nhiệt", "Ảnh hưởng hô hấp, tiêu hoá, sinh sản", "Rô phi thích hợp 25 – 30 °C", "Cá chép 23 – 28 °C"],
-          "loi_doc": "Bài 10 giới thiệu môi trường nuôi thủy sản. Môi trường nuôi có các yêu cầu về thủy lí, thủy hoá và thủy sinh. Đầu tiên là nhiệt độ nước. Hầu hết động vật thủy sản là động vật biến nhiệt, thân nhiệt thay đổi theo nước. Vì vậy, nhiệt độ ảnh hưởng trực tiếp đến hô hấp, tiêu hoá, sinh sản. Mỗi loài thích một khoảng nhiệt độ riêng: cá rô phi thích từ 25 đến 30 độ C, cá chép từ 23 đến 28 độ, cá tầm từ 18 đến 25 độ, tôm càng xanh từ 28 đến 30 độ.",
+          "y_chinh": [
+            "Thủy sản là động vật biến nhiệt",
+            "Ảnh hưởng hô hấp, tiêu hoá, sinh sản",
+            "Rô phi thích hợp 25 – 30 °C",
+            "Cá chép 23 – 28 °C"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 10: Giới thiệu về môi trường nuôi thủy sản. Bài 10 gồm hai nội dung. Thứ nhất, yêu cầu của môi trường nuôi gồm ba nhóm: yêu cầu về thủy lí, yêu cầu về thủy hoá, và yêu cầu về thủy sinh. Thứ hai, yếu tố ảnh hưởng đến môi trường nuôi gồm năm yếu tố: nguồn nước, tính lưu động của nước, thổ nhưỡng, thời tiết, và quy trình nuôi. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Nhiệt độ nước gồm bốn ý chính. Một, thủy sản là động vật biến nhiệt. Hai, ảnh hưởng hô hấp, tiêu hoá, sinh sản. Ba, rô phi thích hợp 25 đến 30 độ C. Bốn, cá chép 23 đến 28 độ C. Bây giờ, ta tìm hiểu cụ thể. Môi trường nuôi có các yêu cầu về thủy lí, thủy hoá và thủy sinh. Đầu tiên là nhiệt độ nước. Hầu hết động vật thủy sản là động vật biến nhiệt, thân nhiệt thay đổi theo nước. Vì vậy, nhiệt độ ảnh hưởng trực tiếp đến hô hấp, tiêu hoá, sinh sản. Mỗi loài thích một khoảng nhiệt độ riêng, cụ thể cá rô phi thích từ 25 đến 30 độ C, cá chép từ 23 đến 28 độ, cá tầm từ 18 đến 25 độ, tôm càng xanh từ 28 đến 30 độ.",
           "mo_ta_hinh": "Fish pond with a floating thermometer in the water, warm sunlight, tilapia swimming actively"
         },
         {
           "tieu_de": "Độ trong và màu nước",
-          "y_chinh": ["Độ trong: cá 20 – 30 cm, tôm 30 – 45 cm", "Nước ngọt: xanh nõn chuối", "Nước lợ, mặn: vàng nâu", "Tránh: xanh rêu, vàng cam, đỏ gạch"],
-          "loi_doc": "Tiếp theo là độ trong và màu nước. Nước quá đục thì tảo khó quang hợp, thiếu oxygen. Nước quá trong thì ít sinh vật phù du, thiếu thức ăn tự nhiên. Độ trong thích hợp với cá là 20 đến 30 xăng ti mét, với tôm là 30 đến 45 xăng ti mét. Màu nước tốt nhất cho thủy sản nước ngọt là xanh nõn chuối, do tảo lục. Nước lợ, mặn thì màu vàng nâu như nước trà. Màu xanh rêu, vàng cam do phèn, hay đỏ gạch do nhiều phù sa đều không tốt.",
+          "y_chinh": [
+            "Độ trong: cá 20 – 30 cm, tôm 30 – 45 cm",
+            "Nước ngọt: xanh nõn chuối",
+            "Nước lợ, mặn: vàng nâu",
+            "Tránh: xanh rêu, vàng cam, đỏ gạch"
+          ],
+          "loi_doc": "Độ trong và màu nước gồm bốn ý chính. Một, độ trong thích hợp với cá 20 đến 30 xăng ti mét, tôm 30 đến 45 xăng ti mét. Hai, nước ngọt tốt nhất có màu xanh nõn chuối. Ba, nước lợ, mặn tốt nhất có màu vàng nâu. Bốn, cần tránh các màu xanh rêu, vàng cam, đỏ gạch. Bây giờ, ta tìm hiểu cụ thể. Tiếp theo là độ trong và màu nước. Nước quá đục thì tảo khó quang hợp, thiếu oxygen. Nước quá trong thì ít sinh vật phù du, thiếu thức ăn tự nhiên. Độ trong thích hợp với cá là 20 đến 30 xăng ti mét, với tôm là 30 đến 45 xăng ti mét. Màu nước tốt nhất cho thủy sản nước ngọt là xanh nõn chuối, do tảo lục. Nước lợ, mặn thì màu vàng nâu như nước trà. Màu xanh rêu, vàng cam do phèn, hay đỏ gạch do nhiều phù sa đều không tốt.",
           "mo_ta_hinh": "Two pond water samples side by side: a healthy light green pond with a white Secchi disk lowered into the water, and an unhealthy dark moss green pond with surface scum"
         },
         {
           "tieu_de": "Yêu cầu về thủy hoá",
-          "y_chinh": ["pH: tôm thích hợp 6,5 – 8,5", "NH3 cho phép dưới 0,5 mg/L", "Thiếu oxygen: cá nổi đầu"],
-          "loi_doc": "Về thủy hoá, cần chú ý độ pH, khí NH3 và oxygen hoà tan. Mỗi loài cần pH khác nhau; ví dụ tôm thích hợp với pH từ 6,5 đến 8,5. pH quá cao hay quá thấp đều làm con nuôi chậm lớn. Khí NH3 sinh ra khi chất hữu cơ bị phân huỷ, hàm lượng cho phép phải dưới 0,5 mi li gam mỗi lít, nếu cao có thể làm chết thủy sản. Khi nước thiếu oxygen hoà tan, cá thường nổi đầu lên mặt nước để thở.",
+          "y_chinh": [
+            "pH: tôm thích hợp 6,5 – 8,5",
+            "NH3 cho phép dưới 0,5 mg/L",
+            "Thiếu oxygen: cá nổi đầu"
+          ],
+          "loi_doc": "Yêu cầu về thủy hoá gồm ba ý chính. Một, về pH, tôm thích hợp 6,5 đến 8,5. Hai, NH3 cho phép dưới 0,5 mi li gam mỗi lít. Ba, khi thiếu oxygen thì cá nổi đầu. Bây giờ, ta tìm hiểu cụ thể. Về thủy hoá, cần chú ý độ pH, khí NH3 và oxygen hoà tan. Mỗi loài cần pH khác nhau; ví dụ tôm thích hợp với pH từ 6,5 đến 8,5. pH quá cao hay quá thấp đều làm con nuôi chậm lớn. Khí NH3 sinh ra khi chất hữu cơ bị phân huỷ, hàm lượng cho phép phải dưới 0,5 mi li gam mỗi lít, nếu cao có thể làm chết thủy sản. Khi nước thiếu oxygen hoà tan, cá thường nổi đầu lên mặt nước để thở.",
           "mo_ta_hinh": "Fish gasping at the surface of a murky pond at dawn, a farmer looking worried, a water test kit with color tubes on the pond bank"
         },
         {
           "tieu_de": "Yêu cầu về thủy sinh",
-          "y_chinh": ["Vi sinh vật có lợi: phân giải chất thải, khí độc", "Vi sinh vật có hại: gây bệnh, sinh khí độc", "Giảm có hại, tăng có lợi"],
-          "loi_doc": "Trong nước nuôi có rất nhiều vi sinh vật. Vi sinh vật có lợi, như Bacillus, Lactobacillus, Nitrosomonas, Nitrobacter, giúp phân giải thức ăn thừa, chất thải, biến khí độc thành chất không độc. Vi sinh vật có hại, như Aeromonas, Vibrio, có thể gây bệnh. Một số vi khuẩn kị khí còn sinh ra khí độc NH3, H2S. Vì vậy khi nuôi, cần giảm vi sinh vật có hại và tăng vi sinh vật có lợi.",
+          "y_chinh": [
+            "Vi sinh vật có lợi: phân giải chất thải, khí độc",
+            "Vi sinh vật có hại: gây bệnh, sinh khí độc",
+            "Giảm có hại, tăng có lợi"
+          ],
+          "loi_doc": "Yêu cầu về thủy sinh gồm ba ý chính. Một, vi sinh vật có lợi giúp phân giải chất thải, khí độc. Hai, vi sinh vật có hại thì gây bệnh, sinh khí độc. Ba, giảm có hại, tăng có lợi. Bây giờ, ta tìm hiểu cụ thể. Trong nước nuôi có rất nhiều vi sinh vật. Vi sinh vật có lợi, như Bacillus, Lactobacillus, Nitrosomonas, Nitrobacter, giúp phân giải thức ăn thừa, chất thải, biến khí độc thành chất không độc. Vi sinh vật có hại, như Aeromonas, Vibrio, có thể gây bệnh. Một số vi khuẩn kị khí còn sinh ra khí độc NH3, H2S. Vì vậy khi nuôi, cần giảm vi sinh vật có hại và tăng vi sinh vật có lợi.",
           "mo_ta_hinh": "Magnified view of pond water showing friendly round rod-shaped beneficial bacteria breaking down waste particles, and a few dark harmful bacteria near a fish, microscope style"
         },
         {
           "tieu_de": "Các yếu tố ảnh hưởng môi trường nuôi",
-          "y_chinh": ["Nguồn nước", "Tính lưu động của nước", "Thổ nhưỡng", "Thời tiết", "Quy trình nuôi"],
-          "loi_doc": "Có năm yếu tố ảnh hưởng đến môi trường nuôi. Một, nguồn nước, yếu tố quan trọng nhất: nước ngọt có độ mặn dưới 5 phần nghìn, nước biển ven bờ trên 5 phần nghìn. Hai, tính lưu động: nước đứng trong ao dễ ô nhiễm, cần bơm, sục khí, quạt nước. Ba, thổ nhưỡng: chất trong đất khuếch tán vào nước. Bốn, thời tiết: nắng, mưa bão, gió. Năm, quy trình nuôi: nuôi quá dày hoặc cho ăn dư thừa sẽ làm nước ô nhiễm.",
+          "y_chinh": [
+            "Nguồn nước",
+            "Tính lưu động của nước",
+            "Thổ nhưỡng",
+            "Thời tiết",
+            "Quy trình nuôi"
+          ],
+          "loi_doc": "Các yếu tố ảnh hưởng môi trường nuôi gồm năm ý chính. Một, nguồn nước. Hai, tính lưu động của nước. Ba, thổ nhưỡng. Bốn, thời tiết. Năm, quy trình nuôi. Bây giờ, ta tìm hiểu cụ thể. Có năm yếu tố ảnh hưởng đến môi trường nuôi. Một, nguồn nước là yếu tố quan trọng nhất, bao gồm: nước ngọt có độ mặn dưới 5 phần nghìn, nước biển ven bờ trên 5 phần nghìn. Hai, về tính lưu động, nước đứng trong ao dễ ô nhiễm, cần bơm, sục khí, quạt nước. Ba, về thổ nhưỡng, chất trong đất khuếch tán vào nước. Bốn, thời tiết bao gồm: nắng, mưa bão, gió. Năm, về quy trình nuôi, nuôi quá dày hoặc cho ăn dư thừa sẽ làm nước ô nhiễm.",
           "mo_ta_hinh": "Mekong Delta fish pond with paddle wheel aerator running, a canal feeding water in, clouds and rain approaching, a fish cage on a nearby river"
         }
-      ]
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 10 gồm 2 nội dung",
+        "muc": [
+          {
+            "ten": "Yêu cầu của môi trường nuôi gồm 3 nhóm",
+            "y": [
+              "Yêu cầu về thủy lí",
+              "Yêu cầu về thủy hoá",
+              "Yêu cầu về thủy sinh"
+            ]
+          },
+          {
+            "ten": "Yếu tố ảnh hưởng đến môi trường nuôi gồm 5 yếu tố",
+            "y": [
+              "Nguồn nước",
+              "Tính lưu động của nước",
+              "Thổ nhưỡng",
+              "Thời tiết",
+              "Quy trình nuôi"
+            ]
+          }
+        ]
+      }
     },
     {
       "so": 11,
@@ -346,41 +868,92 @@
       "trang": [
         {
           "tieu_de": "Vì sao phải quản lí môi trường nuôi?",
-          "y_chinh": ["Điều kiện sống ổn định cho con nuôi", "Ngăn ô nhiễm lan rộng", "Giảm chi phí xử lí", "Bảo vệ sức khoẻ con người"],
-          "loi_doc": "Bài 11 nói về quản lí môi trường nuôi thủy sản. Môi trường nuôi quyết định năng suất và chất lượng thủy sản. Quản lí tốt môi trường giúp con nuôi có điều kiện sống ổn định để lớn nhanh, ngăn ô nhiễm lan rộng, giảm chi phí xử lí, và hạn chế tác hại đến sức khoẻ con người.",
+          "y_chinh": [
+            "Điều kiện sống ổn định cho con nuôi",
+            "Ngăn ô nhiễm lan rộng",
+            "Giảm chi phí xử lí",
+            "Bảo vệ sức khoẻ con người"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 11: Quản lí môi trường nuôi thủy sản. Bài 11 gồm ba nội dung. Thứ nhất, vai trò của quản lí môi trường nuôi. Thứ hai, biện pháp quản lí gồm ba giai đoạn: trước khi nuôi, trong khi nuôi, và sau khi nuôi. Thứ ba, thực hành gồm hai bài: đo độ mặn, pH, oxygen hoà tan, và quan sát sinh vật phù du. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Câu hỏi đặt ra: Vì sao phải quản lí môi trường nuôi? Phần này gồm bốn ý. Một, điều kiện sống ổn định cho con nuôi. Hai, ngăn ô nhiễm lan rộng. Ba, giảm chi phí xử lí. Bốn, bảo vệ sức khoẻ con người. Bây giờ, ta tìm hiểu cụ thể. Môi trường nuôi quyết định năng suất và chất lượng thủy sản. Quản lí tốt môi trường giúp con nuôi có điều kiện sống ổn định để lớn nhanh, ngăn ô nhiễm lan rộng, giảm chi phí xử lí, và hạn chế tác hại đến sức khoẻ con người.",
           "mo_ta_hinh": "Clean well-managed shrimp farm with neat ponds, reservoir pond, healthy green water and a farmer smiling"
         },
         {
           "tieu_de": "Quản lí nước trước khi nuôi",
-          "y_chinh": ["Kiểm tra, đánh giá, xử lí nguồn nước", "Chỉ thả giống khi nước đạt chuẩn", "Có ao dự trữ nước"],
-          "loi_doc": "Trước khi nuôi, nguồn nước phải được kiểm tra, đánh giá và xử lí các chỉ số an toàn. Chỉ thả giống khi nước đạt chất lượng. Người nuôi cần chủ động cả số lượng, lưu lượng và chất lượng nước, có hệ thống ao dự trữ để cấp nước khi cần. Nước nuôi và nước thải phải được xử lí đúng quy định.",
+          "y_chinh": [
+            "Kiểm tra, đánh giá, xử lí nguồn nước",
+            "Chỉ thả giống khi nước đạt chuẩn",
+            "Có ao dự trữ nước"
+          ],
+          "loi_doc": "Quản lí nước trước khi nuôi gồm ba ý chính. Một, kiểm tra, đánh giá, xử lí nguồn nước. Hai, chỉ thả giống khi nước đạt chuẩn. Ba, có ao dự trữ nước. Bây giờ, ta tìm hiểu cụ thể. Trước khi nuôi, nguồn nước phải được kiểm tra, đánh giá và xử lí các chỉ số an toàn. Chỉ thả giống khi nước đạt chất lượng. Người nuôi cần chủ động cả số lượng, lưu lượng và chất lượng nước, có hệ thống ao dự trữ để cấp nước khi cần. Nước nuôi và nước thải phải được xử lí đúng quy định.",
           "mo_ta_hinh": "Farmer taking a water sample from a canal into a bottle before filling a new pond, a storage reservoir pond nearby"
         },
         {
           "tieu_de": "Quản lí nước trong khi nuôi",
-          "y_chinh": ["Thủy lí: che mát, nâng nhiệt", "Thủy hoá: đo độ mặn, pH, oxygen, NH3", "Thủy sinh: theo dõi tảo, màu nước", "Chất thải: chế phẩm vi sinh, enzyme"],
-          "loi_doc": "Trong khi nuôi, cần kiểm tra thường xuyên. Về thủy lí: trời nắng nóng thì che mát hoặc thêm nước, trời lạnh thì nâng nhiệt, chiếu đèn. Về thủy hoá: định kì đo độ mặn, pH, oxygen hoà tan, NH3; thấy cá nổi đầu thì sục khí, chạy quạt nước. Về thủy sinh: khi mặt nước nổi váng, màu nước đổi, có thể tảo quá dày, cần thay bớt nước mặt và sục khí. Về chất thải: bổ sung chế phẩm vi sinh, enzyme và thu gom chất thải định kì.",
+          "y_chinh": [
+            "Thủy lí: che mát, nâng nhiệt",
+            "Thủy hoá: đo độ mặn, pH, oxygen, NH3",
+            "Thủy sinh: theo dõi tảo, màu nước",
+            "Chất thải: chế phẩm vi sinh, enzyme"
+          ],
+          "loi_doc": "Quản lí nước trong khi nuôi gồm bốn ý chính. Một, về thủy lí, cần che mát, nâng nhiệt. Hai, về thủy hoá, cần đo độ mặn, pH, oxygen, NH3. Ba, về thủy sinh, cần theo dõi tảo, màu nước. Bốn, về chất thải, dùng chế phẩm vi sinh, enzyme. Bây giờ, ta tìm hiểu cụ thể. Trong khi nuôi, cần kiểm tra thường xuyên. Về thủy lí, trời nắng nóng thì che mát hoặc thêm nước, trời lạnh thì nâng nhiệt, chiếu đèn. Về thủy hoá, định kì đo độ mặn, pH, oxygen hoà tan, NH3; thấy cá nổi đầu thì sục khí, chạy quạt nước. Về thủy sinh, khi mặt nước nổi váng, màu nước đổi, có thể tảo quá dày, cần thay bớt nước mặt và sục khí. Về chất thải, bổ sung chế phẩm vi sinh, enzyme và thu gom chất thải định kì.",
           "mo_ta_hinh": "Farmer at a pond using a handheld digital water meter, aerator running, shade net over part of the pond"
         },
         {
           "tieu_de": "Quản lí nước sau khi nuôi",
-          "y_chinh": ["Xử lí trước khi thải ra môi trường", "Bể lắng, lọc", "Hoá chất, chế phẩm sinh học"],
-          "loi_doc": "Sau mỗi vụ nuôi, nước thải và nước bị ô nhiễm phải được xử lí trước khi thải ra môi trường. Tuỳ mức độ ô nhiễm, có thể cho vào bể lắng, lọc, xử lí bằng hoá chất hoặc bằng chế phẩm sinh học. Như vậy, sông rạch quanh nhà mới không bị ô nhiễm.",
+          "y_chinh": [
+            "Xử lí trước khi thải ra môi trường",
+            "Bể lắng, lọc",
+            "Hoá chất, chế phẩm sinh học"
+          ],
+          "loi_doc": "Quản lí nước sau khi nuôi gồm ba ý chính. Một, xử lí trước khi thải ra môi trường. Hai, bể lắng, lọc. Ba, hoá chất, chế phẩm sinh học. Bây giờ, ta tìm hiểu cụ thể. Sau mỗi vụ nuôi, nước thải và nước bị ô nhiễm phải được xử lí trước khi thải ra môi trường. Tuỳ mức độ ô nhiễm, có thể cho vào bể lắng, lọc, xử lí bằng hoá chất hoặc bằng chế phẩm sinh học. Như vậy, sông rạch quanh nhà mới không bị ô nhiễm.",
           "mo_ta_hinh": "Wastewater from a harvested pond flowing into a settling pond with aquatic plants before reaching a clean river"
         },
         {
           "tieu_de": "Thực hành: đo độ mặn, pH, oxygen hoà tan",
-          "y_chinh": ["Bước 1: Khởi động máy đo", "Bước 2: Chọn chế độ, nhúng điện cực", "Bước 3: Đợi 5 – 10 giây, đọc kết quả"],
-          "loi_doc": "Phần thực hành, các em làm theo nhóm, mỗi nhóm không quá 5 bạn. Chuẩn bị máy đo độ mặn, pH, oxygen hoà tan và cốc đựng mẫu nước lấy ở nhiều nơi. Bước 1, lắp pin, bấm nút bật máy. Bước 2, chọn chế độ đo, mở nắp điện cực và nhúng vào mẫu nước. Bước 3, đợi từ 5 đến 10 giây, đọc và ghi kết quả. Sau đó so sánh kết quả giữa các nhóm.",
+          "y_chinh": [
+            "Bước 1: Khởi động máy đo",
+            "Bước 2: Chọn chế độ, nhúng điện cực",
+            "Bước 3: Đợi 5 – 10 giây, đọc kết quả"
+          ],
+          "loi_doc": "Bài thực hành đo độ mặn, pH, oxygen hoà tan gồm ba ý chính. Một, bước 1 là khởi động máy đo. Hai, bước 2 là chọn chế độ, nhúng điện cực. Ba, bước 3 là đợi 5 đến 10 giây, đọc kết quả. Bây giờ, ta tìm hiểu cụ thể. Phần thực hành, các em làm theo nhóm, mỗi nhóm không quá 5 bạn. Chuẩn bị máy đo độ mặn, pH, oxygen hoà tan và cốc đựng mẫu nước lấy ở nhiều nơi. Bước 1, lắp pin, bấm nút bật máy. Bước 2, chọn chế độ đo, mở nắp điện cực và nhúng vào mẫu nước. Bước 3, đợi từ 5 đến 10 giây, đọc và ghi kết quả. Sau đó so sánh kết quả giữa các nhóm.",
           "mo_ta_hinh": "Vietnamese high school students in a lab measuring water samples in plastic cups with a handheld digital multi-parameter meter"
         },
         {
           "tieu_de": "Thực hành: quan sát sinh vật phù du",
-          "y_chinh": ["Đặt bông lên lam kính, nhỏ mẫu nước", "Đậy lamen", "Soi từ vật kính nhỏ đến lớn", "Ghi chép, vẽ lại"],
-          "loi_doc": "Thực hành thứ hai là quan sát sinh vật phù du trong nước. Bước 1, đặt một ít sợi bông lên lam kính, nhỏ một giọt nước mẫu lên bông, rồi đậy lamen. Bước 2, đặt tiêu bản lên kính hiển vi, quan sát từ vật kính nhỏ đến vật kính lớn. Bước 3, ghi chép và vẽ lại những sinh vật quan sát được. Cuối buổi, thu dọn và bảo quản kính hiển vi đúng cách.",
+          "y_chinh": [
+            "Đặt bông lên lam kính, nhỏ mẫu nước",
+            "Đậy lamen",
+            "Soi từ vật kính nhỏ đến lớn",
+            "Ghi chép, vẽ lại"
+          ],
+          "loi_doc": "Bài thực hành quan sát sinh vật phù du gồm bốn ý chính. Một, đặt bông lên lam kính, nhỏ mẫu nước. Hai, đậy lamen. Ba, soi từ vật kính nhỏ đến lớn. Bốn, ghi chép, vẽ lại. Bây giờ, ta tìm hiểu cụ thể. Thực hành thứ hai là quan sát sinh vật phù du trong nước. Bước 1, đặt một ít sợi bông lên lam kính, nhỏ một giọt nước mẫu lên bông, rồi đậy lamen. Bước 2, đặt tiêu bản lên kính hiển vi, quan sát từ vật kính nhỏ đến vật kính lớn. Bước 3, ghi chép và vẽ lại những sinh vật quan sát được. Cuối buổi, thu dọn và bảo quản kính hiển vi đúng cách.",
           "mo_ta_hinh": "Student looking through a light microscope, inset circle showing colorful plankton such as green algae, diatoms and tiny copepods"
         }
-      ]
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 11 gồm 3 nội dung",
+        "muc": [
+          {
+            "ten": "Vai trò của quản lí môi trường nuôi",
+            "y": []
+          },
+          {
+            "ten": "Biện pháp quản lí gồm 3 giai đoạn",
+            "y": [
+              "Trước khi nuôi",
+              "Trong khi nuôi",
+              "Sau khi nuôi"
+            ]
+          },
+          {
+            "ten": "Thực hành gồm 2 bài",
+            "y": [
+              "Đo độ mặn, pH, oxygen hoà tan",
+              "Quan sát sinh vật phù du"
+            ]
+          }
+        ]
+      }
     },
     {
       "so": 12,
@@ -388,41 +961,882 @@
       "trang": [
         {
           "tieu_de": "Bốn bước xử lí nước trước khi nuôi",
-          "y_chinh": ["Bước 1: Lắng lọc", "Bước 2: Diệt tạp, khử khuẩn", "Bước 3: Khử hoá chất", "Bước 4: Bón phân gây màu"],
-          "loi_doc": "Bài 12 là bài cuối của chương V, nói về cách xử lí môi trường nuôi. Trước khi nuôi, xử lí nước theo bốn bước. Bước 1, lắng lọc để loại rác, cá tạp, chất lơ lửng. Bước 2, diệt tạp, khử khuẩn để diệt mầm bệnh và ấu trùng không mong muốn. Bước 3, khử hoá chất còn dư từ bước 2. Bước 4, bón phân gây màu để sinh vật phù du phát triển, làm thức ăn tự nhiên và tạo oxygen. Hoá chất dùng phải nằm trong danh mục cho phép.",
+          "y_chinh": [
+            "Bước 1: Lắng lọc",
+            "Bước 2: Diệt tạp, khử khuẩn",
+            "Bước 3: Khử hoá chất",
+            "Bước 4: Bón phân gây màu"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 12: Biện pháp xử lí môi trường nuôi thủy sản. Bài 12 gồm ba nội dung. Thứ nhất, xử lí nước trước khi nuôi gồm bốn bước: lắng lọc, diệt tạp, khử khuẩn, khử hoá chất, và bón phân gây màu. Thứ hai, xử lí nước sau thu hoạch gồm hai cách: dùng vi sinh vật có lợi, và dùng hệ động, thực vật. Thứ ba, ứng dụng công nghệ sinh học gồm ba hướng: xử lí chất thải hữu cơ, xử lí khí độc, và diệt vi sinh vật gây bệnh. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Bốn bước xử lí nước trước khi nuôi gồm bốn ý chính. Một, bước 1 là lắng lọc. Hai, bước 2 là diệt tạp, khử khuẩn. Ba, bước 3 là khử hoá chất. Bốn, bước 4 là bón phân gây màu. Bây giờ, ta tìm hiểu cụ thể. Trước khi nuôi, xử lí nước theo bốn bước. Bước 1, lắng lọc để loại rác, cá tạp, chất lơ lửng. Bước 2, diệt tạp, khử khuẩn để diệt mầm bệnh và ấu trùng không mong muốn. Bước 3, khử hoá chất còn dư từ bước 2. Bước 4, bón phân gây màu để sinh vật phù du phát triển, làm thức ăn tự nhiên và tạo oxygen. Hoá chất dùng phải nằm trong danh mục cho phép.",
           "mo_ta_hinh": "Sequence along a row of ponds: water entering through a filter bag, a settling pond, workers treating water, finally a light green pond ready for stocking"
         },
         {
           "tieu_de": "Ví dụ: xử lí nước trước khi nuôi tôm",
-          "y_chinh": ["Cấp nước qua túi lọc, lắng 3 – 7 ngày", "Quạt nước 2 – 3 ngày cho trứng nở", "Diệt tạp bằng chlorine, thuốc tím", "Quạt 10 ngày, kiểm tra dư lượng"],
-          "loi_doc": "Ví dụ với ao nuôi tôm. Đầu tiên, cấp nước vào ao lắng qua túi lọc, để lắng từ 3 đến 7 ngày. Tiếp theo, chạy quạt nước liên tục 2 đến 3 ngày để trứng tôm tạp, ốc, côn trùng nở thành ấu trùng. Sau đó dùng hoá chất thích hợp như chlorine, thuốc tím để diệt tạp, diệt khuẩn. Rồi quạt nước liên tục 10 ngày cho hoá chất phân huỷ, kiểm tra dư lượng bằng thuốc thử. Cuối cùng, lấy nước đã xử lí vào ao nuôi qua túi lọc.",
+          "y_chinh": [
+            "Cấp nước qua túi lọc, lắng 3 – 7 ngày",
+            "Quạt nước 2 – 3 ngày cho trứng nở",
+            "Diệt tạp bằng chlorine, thuốc tím",
+            "Quạt 10 ngày, kiểm tra dư lượng"
+          ],
+          "loi_doc": "Ví dụ về xử lí nước trước khi nuôi tôm gồm bốn ý chính. Một, cấp nước qua túi lọc, lắng 3 đến 7 ngày. Hai, quạt nước 2 đến 3 ngày cho trứng nở. Ba, diệt tạp bằng chlorine, thuốc tím. Bốn, quạt 10 ngày, kiểm tra dư lượng. Bây giờ, ta tìm hiểu cụ thể. Ví dụ với ao nuôi tôm. Đầu tiên, cấp nước vào ao lắng qua túi lọc, để lắng từ 3 đến 7 ngày. Tiếp theo, chạy quạt nước liên tục 2 đến 3 ngày để trứng tôm tạp, ốc, côn trùng nở thành ấu trùng. Sau đó dùng hoá chất thích hợp như chlorine, thuốc tím để diệt tạp, diệt khuẩn. Rồi quạt nước liên tục 10 ngày cho hoá chất phân huỷ, kiểm tra dư lượng bằng thuốc thử. Cuối cùng, lấy nước đã xử lí vào ao nuôi qua túi lọc.",
           "mo_ta_hinh": "Shrimp farm settling pond with a long mesh filter bag on the inlet pipe and paddle wheel aerators running, Mekong Delta coconut trees around"
         },
         {
           "tieu_de": "Xử lí nước sau thu hoạch",
-          "y_chinh": ["Bổ sung vi sinh vật có lợi", "Thực vật, tảo, rong hút chất độc", "Nghêu, sò, hàu lọc sạch nước"],
-          "loi_doc": "Nước sau khi thu hoạch chứa nhiều chất độc từ thức ăn thừa và chất thải. Có hai cách xử lí. Cách thứ nhất, bổ sung hệ vi sinh vật có lợi để phân giải chất hữu cơ và chất độc. Cách thứ hai, dùng hệ động thực vật: thực vật phù du, tảo, rong hấp thụ chất độc, sau đó các loài như nghêu, sò huyết, hàu ăn tảo và lọc sạch nước.",
+          "y_chinh": [
+            "Bổ sung vi sinh vật có lợi",
+            "Thực vật, tảo, rong hút chất độc",
+            "Nghêu, sò, hàu lọc sạch nước"
+          ],
+          "loi_doc": "Xử lí nước sau thu hoạch gồm ba ý chính. Một, bổ sung vi sinh vật có lợi. Hai, thực vật, tảo, rong hút chất độc. Ba, nghêu, sò, hàu lọc sạch nước. Bây giờ, ta tìm hiểu cụ thể. Nước sau khi thu hoạch chứa nhiều chất độc từ thức ăn thừa và chất thải. Có hai cách xử lí. Cách thứ nhất, bổ sung hệ vi sinh vật có lợi để phân giải chất hữu cơ và chất độc. Cách thứ hai, dùng hệ động thực vật, bao gồm: thực vật phù du, tảo, rong hấp thụ chất độc, sau đó các loài như nghêu, sò huyết, hàu ăn tảo và lọc sạch nước.",
           "mo_ta_hinh": "Treatment pond with seaweed and algae, oysters and clams on ropes filtering water, clear water flowing out"
         },
         {
           "tieu_de": "Công nghệ sinh học xử lí chất thải hữu cơ",
-          "y_chinh": ["Chế phẩm vi sinh: Bacillus, Lactobacillus, nấm men", "Enzyme: amylase, protease, cellulase"],
-          "loi_doc": "Công nghệ sinh học giúp xử lí môi trường nuôi rất hiệu quả. Với chất thải hữu cơ, người ta tuyển chọn các chủng vi khuẩn an toàn, có khả năng phân giải chất thải, nhân nuôi thành chế phẩm vi sinh rồi đưa vào ao. Ví dụ Bacillus subtilis, Lactobacillus acidophilus, nấm men Saccharomyces cerevisiae. Người ta cũng tách chiết các enzyme như amylase, protease, cellulase để phân giải chất hữu cơ trong nước.",
+          "y_chinh": [
+            "Chế phẩm vi sinh: Bacillus, Lactobacillus, nấm men",
+            "Enzyme: amylase, protease, cellulase"
+          ],
+          "loi_doc": "Công nghệ sinh học xử lí chất thải hữu cơ gồm hai ý chính. Một, chế phẩm vi sinh bao gồm: Bacillus, Lactobacillus, nấm men. Hai, các enzyme bao gồm: amylase, protease, cellulase. Bây giờ, ta tìm hiểu cụ thể. Công nghệ sinh học giúp xử lí môi trường nuôi rất hiệu quả. Với chất thải hữu cơ, người ta tuyển chọn các chủng vi khuẩn an toàn, có khả năng phân giải chất thải, nhân nuôi thành chế phẩm vi sinh rồi đưa vào ao. Ví dụ Bacillus subtilis, Lactobacillus acidophilus, nấm men Saccharomyces cerevisiae. Người ta cũng tách chiết các enzyme như amylase, protease, cellulase để phân giải chất hữu cơ trong nước.",
           "mo_ta_hinh": "Farmer pouring a liquid probiotic product from a container into a pond, with a magnified bubble showing bacteria digesting organic waste"
         },
         {
           "tieu_de": "Xử lí khí độc nhờ vi khuẩn",
-          "y_chinh": ["NH3 rất độc", "Nitrosomonas: NH3 thành NO2−", "Nitrobacter: NO2− thành NO3−", "NO3− ít độc, cây thủy sinh hấp thụ"],
-          "loi_doc": "Với khí độc, hai nhóm vi khuẩn quan trọng là Nitrosomonas và Nitrobacter. Thức ăn thừa, chất thải của cá sinh ra amoniac, NH3, rất độc với cá. Vi khuẩn Nitrosomonas biến NH3 thành nitrit, NO2, vẫn còn độc. Tiếp theo, vi khuẩn Nitrobacter biến nitrit thành nitrat, NO3, không độc ở hàm lượng nhỏ, và được thực vật thủy sinh hấp thụ. Các em nhớ chuỗi: NH3, sang NO2, sang NO3.",
+          "y_chinh": [
+            "NH3 rất độc",
+            "Nitrosomonas: NH3 thành NO2−",
+            "Nitrobacter: NO2− thành NO3−",
+            "NO3− ít độc, cây thủy sinh hấp thụ"
+          ],
+          "loi_doc": "Xử lí khí độc nhờ vi khuẩn gồm bốn ý chính. Một, NH3 rất độc. Hai, vi khuẩn Nitrosomonas biến NH3 thành NO2. Ba, vi khuẩn Nitrobacter biến NO2 thành NO3. Bốn, NO3 ít độc, cây thủy sinh hấp thụ. Bây giờ, ta tìm hiểu cụ thể. Với khí độc, hai nhóm vi khuẩn quan trọng là Nitrosomonas và Nitrobacter. Thức ăn thừa, chất thải của cá sinh ra amoniac, NH3, rất độc với cá. Vi khuẩn Nitrosomonas biến NH3 thành nitrit, NO2, vẫn còn độc. Tiếp theo, vi khuẩn Nitrobacter biến nitrit thành nitrat, NO3, không độc ở hàm lượng nhỏ, và được thực vật thủy sinh hấp thụ. Các em nhớ chuỗi chuyển hoá NH3, sang NO2, sang NO3.",
           "mo_ta_hinh": "Cycle diagram style illustration without any text: fish producing waste, two kinds of colored bacteria passing transformed molecules along, aquatic plants absorbing nutrients"
         },
         {
           "tieu_de": "Diệt vi sinh vật gây bệnh",
-          "y_chinh": ["Vi sinh vật có lợi đối kháng mầm bệnh", "Probiotics: Bacillus, Enterococcus, Lactobacillus", "Streptomyces sinh chất kháng khuẩn"],
-          "loi_doc": "Cuối cùng, công nghệ sinh học còn giúp chống vi sinh vật gây bệnh. Người ta phân lập, tuyển chọn vi sinh vật có lợi, có khả năng đối kháng với mầm bệnh, rồi đưa vào môi trường nuôi để ức chế hoặc tiêu diệt chúng. Phổ biến là các vi khuẩn probiotics như Bacillus, Enterococcus, Lactobacillus, và nhóm Streptomyces có khả năng sinh chất kháng khuẩn. Chúc mừng các em đã học xong 12 bài đầu tiên. Hãy nghe lại những trang mình chưa nhớ nhé.",
+          "y_chinh": [
+            "Vi sinh vật có lợi đối kháng mầm bệnh",
+            "Probiotics: Bacillus, Enterococcus, Lactobacillus",
+            "Streptomyces sinh chất kháng khuẩn"
+          ],
+          "loi_doc": "Diệt vi sinh vật gây bệnh gồm ba ý chính. Một, vi sinh vật có lợi đối kháng mầm bệnh. Hai, nhóm vi khuẩn có lợi bao gồm: Bacillus, Enterococcus, Lactobacillus. Ba, Streptomyces sinh chất kháng khuẩn. Bây giờ, ta tìm hiểu cụ thể. Cuối cùng, công nghệ sinh học còn giúp chống vi sinh vật gây bệnh. Người ta phân lập, tuyển chọn vi sinh vật có lợi, có khả năng đối kháng với mầm bệnh, rồi đưa vào môi trường nuôi để ức chế hoặc tiêu diệt chúng. Phổ biến là các vi khuẩn probiotics như Bacillus, Enterococcus, Lactobacillus, và nhóm Streptomyces có khả năng sinh chất kháng khuẩn. Chúc mừng các em đã học xong 12 bài đầu tiên. Hãy nghe lại những trang mình chưa nhớ nhé.",
           "mo_ta_hinh": "Microscopic battle scene: bright friendly probiotic bacteria surrounding and blocking dark pathogenic bacteria near a healthy shrimp"
         }
-      ]
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 12 gồm 3 nội dung",
+        "muc": [
+          {
+            "ten": "Xử lí nước trước khi nuôi gồm 4 bước",
+            "y": [
+              "Lắng lọc",
+              "Diệt tạp, khử khuẩn",
+              "Khử hoá chất",
+              "Bón phân gây màu"
+            ]
+          },
+          {
+            "ten": "Xử lí nước sau thu hoạch gồm 2 cách",
+            "y": [
+              "Dùng vi sinh vật có lợi",
+              "Dùng hệ động, thực vật"
+            ]
+          },
+          {
+            "ten": "Ứng dụng công nghệ sinh học gồm 3 hướng",
+            "y": [
+              "Xử lí chất thải hữu cơ",
+              "Xử lí khí độc",
+              "Diệt vi sinh vật gây bệnh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "so": 13,
+      "ten": "Vai trò của giống trong nuôi thủy sản",
+      "trang": [
+        {
+          "tieu_de": "Giống thủy sản là gì?",
+          "y_chinh": [
+            "Khái niệm giống thủy sản",
+            "Đặc điểm chung của một giống",
+            "Bốn yêu cầu khi lưu thông"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 13: Vai trò của giống trong nuôi thủy sản. Bài 13 gồm hai nội dung. Thứ nhất, giống thủy sản: khái niệm và bốn yêu cầu khi lưu thông. Thứ hai, vai trò của giống gồm hai vai trò: quyết định năng suất, và quy định chất lượng sản phẩm. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Câu hỏi đặt ra: Giống thủy sản là gì? Phần này gồm ba ý. Một, khái niệm giống thủy sản. Hai, đặc điểm chung của một giống. Ba, bốn yêu cầu khi lưu thông. Bây giờ, ta tìm hiểu cụ thể. Giống thủy sản là loài động vật thủy sản, rong, tảo dùng để sản xuất giống và làm giống cho nuôi trồng. Giống thủy sản bao gồm: bố mẹ, trứng, tinh, phôi, ấu trùng, mảnh cơ thể, bào tử và con giống. Các cá thể cùng một giống có ngoại hình, thể chất, sức sinh sản và tính năng sản xuất tương đối giống nhau. Con giống trước khi bán ra thị trường phải đáp ứng bốn yêu cầu, bao gồm: thuộc danh mục loài được phép kinh doanh, được công bố tiêu chuẩn và hợp quy, có chất lượng đúng tiêu chuẩn đã công bố, và được kiểm dịch theo quy định.",
+          "mo_ta_hinh": "Healthy fingerling fish, tilapia and catfish juveniles and shrimp postlarvae in clear tanks at a Mekong Delta hatchery"
+        },
+        {
+          "tieu_de": "Vai trò của giống",
+          "y_chinh": [
+            "Quyết định năng suất nuôi",
+            "Quy định chất lượng sản phẩm"
+          ],
+          "loi_doc": "Vai trò của giống gồm hai ý chính. Một, quyết định năng suất nuôi. Hai, quy định chất lượng sản phẩm. Bây giờ, ta tìm hiểu cụ thể. Giống có hai vai trò chính. Vai trò thứ nhất là quyết định năng suất nuôi. Trong cùng điều kiện nuôi, các giống khác nhau cho năng suất và hiệu quả khác nhau. Ví dụ, trong ao nuôi thâm canh, sau 4 tháng, cá trê vàng đạt từ 250 đến 300 gam mỗi con, còn cá trê phi đạt từ 500 gam đến 1 ki lô gam mỗi con. Vai trò thứ hai là quy định chất lượng sản phẩm. Mỗi loài, mỗi giống có hàm lượng protein, chất béo, khoáng chất và vitamin trong phần ăn được khác nhau. Vì vậy, chọn đúng giống là bước đầu tiên để nuôi thành công.",
+          "mo_ta_hinh": "Two ponds side by side with different catfish breeds of clearly different sizes being weighed by a farmer"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 13 gồm 2 nội dung",
+        "muc": [
+          {
+            "ten": "Giống thủy sản: khái niệm và 4 yêu cầu khi lưu thông",
+            "y": []
+          },
+          {
+            "ten": "Vai trò của giống gồm 2 vai trò",
+            "y": [
+              "Quyết định năng suất",
+              "Quy định chất lượng sản phẩm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "so": 14,
+      "ten": "Sinh sản của cá và tôm",
+      "trang": [
+        {
+          "tieu_de": "Đặc điểm sinh sản của cá",
+          "y_chinh": [
+            "Tuổi thành thục sinh dục",
+            "Mùa sinh sản",
+            "Phương thức sinh sản",
+            "Điều kiện và sức sinh sản"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 14: Sinh sản của cá và tôm. Bài 14 gồm hai nội dung. Thứ nhất, đặc điểm sinh sản gồm hai đối tượng, mỗi đối tượng xét năm đặc điểm: đặc điểm sinh sản của cá, và đặc điểm sinh sản của tôm. Thứ hai, kĩ thuật ương nuôi giống gồm hai kĩ thuật: ương nuôi cá giống, 2 giai đoạn, và ương nuôi tôm giống trong bể. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Đặc điểm sinh sản của cá gồm bốn ý chính. Một, tuổi thành thục sinh dục. Hai, mùa sinh sản. Ba, phương thức sinh sản. Bốn, điều kiện và sức sinh sản. Bây giờ, ta tìm hiểu cụ thể. Đặc điểm sinh sản của cá bao gồm năm điểm. Về tuổi thành thục sinh dục, mỗi loài khác nhau: cá rô phi khoảng 4 đến 6 tháng tuổi, cá chép khoảng 12 đến 18 tháng, cá tra đực khoảng 24 tháng và cá tra cái khoảng 36 tháng. Về mùa sinh sản, ở miền Bắc chủ yếu vào tháng 3, tháng 4, còn ở miền Nam vào đầu mùa mưa, khoảng tháng 5. Về phương thức, hầu hết cá đẻ trứng và thụ tinh ngoài trong nước. Về điều kiện, sinh sản chịu ảnh hưởng của nhiệt độ, độ mặn, oxygen, dòng chảy, ánh sáng và thức ăn; ví dụ cá tra bơi ngược dòng sông Mê Kông lên tận Campuchia để đẻ. Về sức sinh sản, cá có sức sinh sản cao, ví dụ cá tra từ 500 nghìn đến 750 nghìn trứng mỗi con cái.",
+          "mo_ta_hinh": "Pair of carp spawning among aquatic plants in fresh rainy-season water, eggs attached to plants"
+        },
+        {
+          "tieu_de": "Đặc điểm sinh sản của tôm",
+          "y_chinh": [
+            "Tuổi thành thục: sú 8 tháng, thẻ 10 tháng",
+            "Phương thức: giao vĩ rồi đẻ trứng",
+            "Di cư sinh sản",
+            "Sức sinh sản"
+          ],
+          "loi_doc": "Đặc điểm sinh sản của tôm gồm bốn ý chính. Một, tuổi thành thục: sú 8 tháng, thẻ 10 tháng. Hai, phương thức: giao vĩ rồi đẻ trứng. Ba, di cư sinh sản. Bốn, sức sinh sản. Bây giờ, ta tìm hiểu cụ thể. Đặc điểm sinh sản của tôm cũng bao gồm năm điểm. Tuổi thành thục của tôm sú khoảng 8 tháng, tôm thẻ chân trắng khoảng 10 tháng. Mùa sinh sản khác nhau theo loài: tôm sú đẻ quanh năm, rộ vào tháng 3 đến 4 và tháng 7 đến 10; tôm thẻ chân trắng từ tháng 12 đến tháng 4 năm sau. Phương thức sinh sản là giao vĩ rồi đẻ trứng. Tôm nước ngọt như tôm càng xanh ôm trứng ở chân bụng cho đến khi nở. Về điều kiện, nhiều loài tôm di cư sinh sản: tôm càng xanh ra vùng cửa sông nước lợ, tôm sú ra vùng biển sâu. Về sức sinh sản, tôm sú trong tự nhiên đẻ từ 300 nghìn đến 1 triệu 200 nghìn trứng mỗi con cái.",
+          "mo_ta_hinh": "Giant freshwater prawn female carrying orange eggs under her abdomen in a river estuary"
+        },
+        {
+          "tieu_de": "Ương nuôi cá giống",
+          "y_chinh": [
+            "Giai đoạn 1: cá bột lên cá hương",
+            "Giai đoạn 2: cá hương lên cá giống",
+            "Thả cá sáng sớm hoặc chiều mát"
+          ],
+          "loi_doc": "Ương nuôi cá giống gồm ba ý chính. Một, giai đoạn 1: cá bột lên cá hương. Hai, giai đoạn 2: cá hương lên cá giống. Ba, thả cá sáng sớm hoặc chiều mát. Bây giờ, ta tìm hiểu cụ thể. Ương nuôi cá giống bao gồm hai giai đoạn. Giai đoạn một là ương từ cá bột lên cá hương: ao rộng từ 500 đến 2 nghìn mét vuông, sâu 1,2 đến 1,5 mét, mật độ từ 100 đến 250 con mỗi mét vuông, nuôi khoảng 25 ngày. Giai đoạn hai là ương từ cá hương lên cá giống: ao rộng từ 1 nghìn đến 2 nghìn mét vuông, mật độ từ 10 đến 20 con mỗi mét vuông, cho ăn thức ăn công nghiệp có độ đạm từ 30 đến 40 phần trăm, nuôi khoảng 30 đến 60 ngày. Khi thả, cần cân bằng nhiệt độ để cá không bị sốc. Trước khi thu hoạch, ngừng cho cá ăn 1 đến 2 ngày.",
+          "mo_ta_hinh": "Small rectangular nursery pond with workers gently netting tiny fingerlings in early morning light"
+        },
+        {
+          "tieu_de": "Ương nuôi tôm giống trong bể",
+          "y_chinh": [
+            "Bể 4 – 8 m³, nước mặn 28 – 30‰",
+            "Bốn giai đoạn ấu trùng",
+            "Thu hoạch tôm hậu ấu trùng"
+          ],
+          "loi_doc": "Ương nuôi tôm giống trong bể gồm ba ý chính. Một, bể 4 đến 8 mét khối, nước mặn 28 đến 30 phần nghìn. Hai, bốn giai đoạn ấu trùng. Ba, thu hoạch tôm hậu ấu trùng. Bây giờ, ta tìm hiểu cụ thể. Ương tôm giống được thực hiện trong bể xi măng, bể composite hoặc bể lót bạt, thể tích từ 4 đến 8 mét khối, độ mặn từ 28 đến 30 phần nghìn. Ấu trùng tôm trải qua bốn giai đoạn, bao gồm: Nauplius, Zoea, Mysis và hậu ấu trùng. Ở giai đoạn Nauplius chưa cho ăn. Giai đoạn Zoea cho ăn tảo và thức ăn nhân tạo, 4 lần mỗi ngày. Giai đoạn Mysis cho ăn thức ăn nhân tạo kết hợp ấu trùng Artemia. Khi tôm chuyển sang hậu ấu trùng được khoảng 12 ngày với tôm thẻ, hoặc khoảng 15 ngày với tôm sú, thì tiến hành thu hoạch.",
+          "mo_ta_hinh": "Indoor shrimp hatchery with rows of round blue tanks, aeration bubbles, a technician checking larvae in a beaker"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 14 gồm 2 nội dung",
+        "muc": [
+          {
+            "ten": "Đặc điểm sinh sản gồm 2 đối tượng (mỗi đối tượng xét 5 đặc điểm)",
+            "y": [
+              "Đặc điểm sinh sản của cá",
+              "Đặc điểm sinh sản của tôm"
+            ]
+          },
+          {
+            "ten": "Kĩ thuật ương nuôi giống gồm 2 kĩ thuật",
+            "y": [
+              "Ương nuôi cá giống (2 giai đoạn)",
+              "Ương nuôi tôm giống trong bể"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "so": 15,
+      "ten": "Ứng dụng công nghệ sinh học trong chọn và nhân giống thủy sản",
+      "trang": [
+        {
+          "tieu_de": "Ứng dụng chỉ thị phân tử trong chọn giống",
+          "y_chinh": [
+            "Chọn cá thể mang gene mong muốn",
+            "Chọn sớm, rút ngắn thời gian",
+            "Ví dụ: cá tra chịu mặn, tôm thẻ lớn nhanh"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 15: Ứng dụng công nghệ sinh học trong chọn và nhân giống thủy sản. Bài 15 gồm hai nội dung. Thứ nhất, ứng dụng trong chọn giống bao gồm: chỉ thị phân tử. Thứ hai, ứng dụng trong nhân giống gồm ba ứng dụng: chất kích thích sinh sản, điều khiển giới tính, và bảo quản lạnh tinh trùng. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Ứng dụng chỉ thị phân tử trong chọn giống gồm ba ý chính. Một, chọn cá thể mang gene mong muốn. Hai, chọn sớm, rút ngắn thời gian. Ba, ví dụ: cá tra chịu mặn, tôm thẻ lớn nhanh. Bây giờ, ta tìm hiểu cụ thể. Chỉ thị phân tử được dùng để chọn những cá thể mang gene mong muốn, như gene sinh trưởng nhanh hay gene kháng bệnh. Ưu điểm của cách này bao gồm: xác định chính xác cá thể tốt ngay từ giai đoạn sớm, rút ngắn thời gian chọn giống, giảm chi phí và công lao động. Ở Việt Nam, nhờ chỉ thị phân tử, các nhà khoa học đã chọn được dòng cá tra chịu mặn, lớn nhanh và dòng tôm thẻ chân trắng tăng trưởng nhanh.",
+          "mo_ta_hinh": "Scientist in a lab taking a small fin sample from a catfish, DNA analysis equipment and test tubes on the bench"
+        },
+        {
+          "tieu_de": "Ứng dụng trong nhân giống",
+          "y_chinh": [
+            "Chất kích thích sinh sản",
+            "Điều khiển giới tính",
+            "Bảo quản lạnh tinh trùng"
+          ],
+          "loi_doc": "Ứng dụng trong nhân giống gồm ba ý chính. Một, chất kích thích sinh sản. Hai, điều khiển giới tính. Ba, bảo quản lạnh tinh trùng. Bây giờ, ta tìm hiểu cụ thể. Ứng dụng công nghệ sinh học trong nhân giống bao gồm ba kĩ thuật. Thứ nhất là dùng chất kích thích sinh sản, như LRHa, HCG, PG, GnRHa, tiêm cho cá đã thành thục để chủ động cho cá đẻ trên quy mô lớn. Thứ hai là điều khiển giới tính, vì cá rô phi đực và tôm càng xanh đực lớn nhanh hơn con cái. Ví dụ, trộn hormone 17 alpha methyl testosterone vào thức ăn cho cá rô phi bột ăn trong 21 ngày, tỉ lệ cá đực đạt từ 85 đến 95 phần trăm. Thứ ba là bảo quản lạnh tinh trùng. Bảo quản ngắn hạn trong tủ lạnh từ 0 đến 4 độ C, giữ được vài giờ đến một tháng. Bảo quản dài hạn trong nitrogen lỏng ở âm 196 độ C.",
+          "mo_ta_hinh": "Fish breeding technician injecting a broodstock catfish, and a liquid nitrogen tank with sperm straws nearby"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 15 gồm 2 nội dung",
+        "muc": [
+          {
+            "ten": "Ứng dụng trong chọn giống",
+            "y": [
+              "Chỉ thị phân tử"
+            ]
+          },
+          {
+            "ten": "Ứng dụng trong nhân giống gồm 3 ứng dụng",
+            "y": [
+              "Chất kích thích sinh sản",
+              "Điều khiển giới tính",
+              "Bảo quản lạnh tinh trùng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "so": 16,
+      "ten": "Thức ăn thủy sản",
+      "trang": [
+        {
+          "tieu_de": "Thành phần dinh dưỡng của thức ăn",
+          "y_chinh": [
+            "Nước",
+            "Chất hữu cơ: protein, lipid, carbohydrate, vitamin",
+            "Chất vô cơ: khoáng đa lượng, vi lượng"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 16: Thức ăn thủy sản. Bài 16 gồm hai nội dung. Thứ nhất, thành phần dinh dưỡng gồm hai phần: nước, và chất khô, hữu cơ và vô cơ. Thứ hai, vai trò các nhóm thức ăn gồm bốn nhóm: thức ăn hỗn hợp, chất bổ sung, thức ăn tươi sống, và nguyên liệu. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Thành phần dinh dưỡng của thức ăn gồm ba ý chính. Một, nước. Hai, chất hữu cơ: protein, lipid, carbohydrate, vitamin. Ba, chất vô cơ: khoáng đa lượng, vi lượng. Bây giờ, ta tìm hiểu cụ thể. Thức ăn thủy sản là sản phẩm cung cấp dinh dưỡng cho động vật thủy sản, bao gồm: thức ăn hỗn hợp, chất bổ sung, thức ăn tươi sống và nguyên liệu. Thành phần dinh dưỡng của thức ăn bao gồm nước và chất khô. Chất khô lại gồm chất hữu cơ và chất vô cơ. Chất hữu cơ bao gồm: protein, lipid, carbohydrate và vitamin. Chất vô cơ là các khoáng chất, gồm khoáng đa lượng như canxi, phốt pho, magie, và khoáng vi lượng như sắt, đồng, mangan, kẽm.",
+          "mo_ta_hinh": "Assorted aquaculture feeds on a table: floating pellets, earthworms, green algae, fish meal in bowls"
+        },
+        {
+          "tieu_de": "Vai trò của các nhóm thức ăn",
+          "y_chinh": [
+            "Thức ăn hỗn hợp",
+            "Chất bổ sung",
+            "Thức ăn tươi sống",
+            "Nguyên liệu"
+          ],
+          "loi_doc": "Vai trò của các nhóm thức ăn gồm bốn ý chính. Một, thức ăn hỗn hợp. Hai, chất bổ sung. Ba, thức ăn tươi sống. Bốn, nguyên liệu. Bây giờ, ta tìm hiểu cụ thể. Thức ăn thủy sản được chia thành bốn nhóm. Nhóm thứ nhất là thức ăn hỗn hợp, chứa đầy đủ chất dinh dưỡng phù hợp từng loài và từng giai đoạn. Nhóm thứ hai là chất bổ sung, bao gồm: vitamin, khoáng chất, amino acid, giúp tăng giá trị dinh dưỡng và giúp con nuôi tiêu hoá, hấp thu tốt hơn. Nhóm thứ ba là thức ăn tươi sống, bao gồm: giun quế, sinh vật phù du, tảo xanh, thường giàu protein, phù hợp loài bắt mồi chủ động. Nhóm thứ tư là nguyên liệu, bao gồm: nhóm cung cấp protein, nhóm cung cấp năng lượng và chất phụ gia, dùng để phối chế thức ăn.",
+          "mo_ta_hinh": "Fish farmer feeding pellets to a pond while a basket of earthworms and a bucket of green water sit nearby"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 16 gồm 2 nội dung",
+        "muc": [
+          {
+            "ten": "Thành phần dinh dưỡng gồm 2 phần",
+            "y": [
+              "Nước",
+              "Chất khô (hữu cơ và vô cơ)"
+            ]
+          },
+          {
+            "ten": "Vai trò các nhóm thức ăn gồm 4 nhóm",
+            "y": [
+              "Thức ăn hỗn hợp",
+              "Chất bổ sung",
+              "Thức ăn tươi sống",
+              "Nguyên liệu"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "so": 17,
+      "ten": "Phương pháp bảo quản và chế biến thức ăn thủy sản",
+      "trang": [
+        {
+          "tieu_de": "Bảo quản thức ăn thủy sản",
+          "y_chinh": [
+            "Thức ăn hỗn hợp: nơi khô, kê kệ",
+            "Chất bổ sung: bao gói riêng",
+            "Thức ăn tươi sống: làm lạnh",
+            "Nguyên liệu: sấy khô, bọc kín"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 17: Phương pháp bảo quản và chế biến thức ăn thủy sản. Bài 17 gồm ba nội dung. Thứ nhất, bảo quản thức ăn gồm bốn nhóm: thức ăn hỗn hợp, chất bổ sung, thức ăn tươi sống, và nguyên liệu. Thứ hai, chế biến thức ăn gồm hai cách: chế biến thủ công, và chế biến công nghiệp. Thứ ba, thực hành gồm hai bài: chế biến cỏ cho cá trắm cỏ giống, và chế biến cá xay cho lươn, ba ba. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Bảo quản thức ăn thủy sản gồm bốn ý chính. Một, thức ăn hỗn hợp: nơi khô, kê kệ. Hai, chất bổ sung: bao gói riêng. Ba, thức ăn tươi sống: làm lạnh. Bốn, nguyên liệu: sấy khô, bọc kín. Bây giờ, ta tìm hiểu cụ thể. Bảo quản thức ăn thủy sản bao gồm bốn nhóm. Thức ăn hỗn hợp dạng viên nổi hoặc viên chìm được đóng bao, để nơi khô, mát, thông thoáng, kê trên kệ cách sàn từ 10 đến 15 xăng ti mét, giữ được 2 đến 3 tháng. Chất bổ sung được bao gói riêng từng loại, dán nhãn đầy đủ, tránh ánh sáng, giữ được đến 2 năm. Thức ăn tươi sống chứa nhiều nước nên phải làm lạnh: ở ngăn mát 4 đến 8 độ C giữ được 3 đến 5 ngày, ở tủ đông cá tạp giữ được khoảng 1 tháng. Nguyên liệu như bột cá cần sấy khô và bọc kín; ngô, khoai, sắn nên để dạng hạt hoặc miếng khô.",
+          "mo_ta_hinh": "Clean feed storeroom with feed bags stacked on raised wooden pallets and a freezer with trash fish"
+        },
+        {
+          "tieu_de": "Chế biến thức ăn thủy sản",
+          "y_chinh": [
+            "Chế biến thủ công",
+            "Chế biến công nghiệp: 5 bước"
+          ],
+          "loi_doc": "Chế biến thức ăn thủy sản gồm hai ý chính. Một, chế biến thủ công. Hai, chế biến công nghiệp: 5 bước. Bây giờ, ta tìm hiểu cụ thể. Chế biến thức ăn bao gồm hai cách. Cách thứ nhất là chế biến thủ công ở quy mô nhỏ, bao gồm: cắt, thái, xay, nghiền cho vừa cỡ miệng con nuôi; ví dụ cắt nhỏ cỏ cho cá trắm cỏ giống, xay cá tạp cho ba ba. Cách thứ hai là chế biến công nghiệp ở quy mô lớn, gồm năm bước. Bước 1 là chọn nguyên liệu. Bước 2 là sơ chế bằng phơi, sấy, băm, nghiền. Bước 3 là phối trộn và bổ sung khoáng, phụ gia. Bước 4 là trộn chất kết dính rồi ép viên. Bước 5 là sấy khô, đóng gói, bảo quản.",
+          "mo_ta_hinh": "Small aquafeed factory line with a pellet press producing feed pellets onto a conveyor"
+        },
+        {
+          "tieu_de": "Thực hành chế biến thức ăn",
+          "y_chinh": [
+            "Cắt cỏ cho cá trắm cỏ giống",
+            "Xay cá tạp cho lươn, ba ba"
+          ],
+          "loi_doc": "Thực hành chế biến thức ăn gồm hai ý chính. Một, cắt cỏ cho cá trắm cỏ giống. Hai, xay cá tạp cho lươn, ba ba. Bây giờ, ta tìm hiểu cụ thể. Phần thực hành bao gồm hai bài. Bài thứ nhất là chế biến thức ăn cho cá trắm cỏ giống: cắt cỏ thành đoạn dài 5 đến 10 xăng ti mét, cho vào túi nylon buộc kín, để nơi thoáng mát rồi cho cá ăn dần. Bài thứ hai là chế biến cá xay cho lươn hoặc ba ba: cắt nhỏ cá tạp, xay nhuyễn bằng máy xay sinh tố, cho vào hộp nhựa đậy nắp, bảo quản ngăn mát tủ lạnh. Các em thực hành theo nhóm từ 3 đến 5 bạn, cuối buổi thu dọn và vệ sinh dụng cụ.",
+          "mo_ta_hinh": "High school students in a school lab cutting fresh grass into short pieces and blending small fish"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 17 gồm 3 nội dung",
+        "muc": [
+          {
+            "ten": "Bảo quản thức ăn gồm 4 nhóm",
+            "y": [
+              "Thức ăn hỗn hợp",
+              "Chất bổ sung",
+              "Thức ăn tươi sống",
+              "Nguyên liệu"
+            ]
+          },
+          {
+            "ten": "Chế biến thức ăn gồm 2 cách",
+            "y": [
+              "Chế biến thủ công",
+              "Chế biến công nghiệp"
+            ]
+          },
+          {
+            "ten": "Thực hành gồm 2 bài",
+            "y": [
+              "Chế biến cỏ cho cá trắm cỏ giống",
+              "Chế biến cá xay cho lươn, ba ba"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "so": 18,
+      "ten": "Ứng dụng công nghệ sinh học trong bảo quản, chế biến thức ăn thủy sản",
+      "trang": [
+        {
+          "tieu_de": "Thức ăn giàu lysine từ phế phụ phẩm cá tra",
+          "y_chinh": [
+            "Khoảng 60% thân cá tra không làm thực phẩm",
+            "Dùng enzyme thủy phân protein",
+            "5 bước chế biến"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 18: Ứng dụng công nghệ sinh học trong bảo quản, chế biến thức ăn thủy sản. Bài 18 gồm hai nội dung. Thứ nhất, ứng dụng trong chế biến gồm hai ứng dụng: thức ăn giàu lysine từ phế phụ phẩm cá tra, và lên men khô đậu nành. Thứ hai, ứng dụng trong bảo quản bao gồm: enzyme và chế phẩm vi sinh ức chế nấm mốc, vi khuẩn. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Thức ăn giàu lysine từ phế phụ phẩm cá tra gồm ba ý chính. Một, khoảng 60 phần trăm thân cá tra không làm thực phẩm. Hai, dùng enzyme thủy phân protein. Ba, 5 bước chế biến. Bây giờ, ta tìm hiểu cụ thể. Trong chế biến cá tra, khoảng 60 phần trăm cơ thể cá không dùng làm thực phẩm, bao gồm: đầu, mỡ, da, nội tạng và xương. Các nhà khoa học dùng enzyme để thủy phân protein trong phế phụ phẩm này, tạo ra thức ăn giàu lysine. Quy trình gồm năm bước. Bước 1 là xử lí nguyên liệu, loại bỏ phần nhiều mỡ. Bước 2 là làm khô, nghiền thành bột. Bước 3 là thủy phân bằng enzyme. Bước 4 là ép viên, sấy khô. Bước 5 là đóng bao, bảo quản và tiêu thụ.",
+          "mo_ta_hinh": "Catfish processing by-products being turned into feed pellets in a clean processing facility"
+        },
+        {
+          "tieu_de": "Lên men khô đậu nành và bảo quản thức ăn",
+          "y_chinh": [
+            "Khô đậu nành lên men giàu protein hơn",
+            "5 bước lên men",
+            "Bảo quản bằng enzyme, chế phẩm vi sinh"
+          ],
+          "loi_doc": "Lên men khô đậu nành và bảo quản thức ăn gồm ba ý chính. Một, khô đậu nành lên men giàu protein hơn. Hai, 5 bước lên men. Ba, bảo quản bằng enzyme, chế phẩm vi sinh. Bây giờ, ta tìm hiểu cụ thể. Protein thực vật như đậu nành được dùng thay bột cá để giảm giá thành, nhưng khó tiêu hoá và có chất kháng dinh dưỡng. Lên men khô đậu nành giúp tăng protein và loại bỏ chất kháng dinh dưỡng. Quy trình gồm năm bước, bao gồm: nhân sinh khối vi sinh vật có lợi, phối trộn, lên men, đánh giá chế phẩm, và sấy ở 40 độ C đến độ ẩm 9 đến 11 phần trăm rồi đóng gói. Trong bảo quản, người ta bổ sung enzyme và chế phẩm vi sinh để ức chế nấm mốc, vi khuẩn, nhờ đó thức ăn để được lâu hơn.",
+          "mo_ta_hinh": "Fermentation tanks with soybean meal and a technician checking samples in a feed laboratory"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 18 gồm 2 nội dung",
+        "muc": [
+          {
+            "ten": "Ứng dụng trong chế biến gồm 2 ứng dụng",
+            "y": [
+              "Thức ăn giàu lysine từ phế phụ phẩm cá tra",
+              "Lên men khô đậu nành"
+            ]
+          },
+          {
+            "ten": "Ứng dụng trong bảo quản",
+            "y": [
+              "Enzyme và chế phẩm vi sinh ức chế nấm mốc, vi khuẩn"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "so": 19,
+      "ten": "Công nghệ nuôi một số loài thủy sản phổ biến ở Việt Nam",
+      "trang": [
+        {
+          "tieu_de": "Nuôi cá rô phi trong lồng",
+          "y_chinh": [
+            "Chọn nơi đặt lồng, nước sạch",
+            "Thả giống tháng 3 – 4",
+            "Cho ăn 2 lần mỗi ngày",
+            "Thu hoạch sau 6 – 8 tháng"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 19: Công nghệ nuôi một số loài thủy sản phổ biến ở Việt Nam. Bài 19 gồm ba nội dung. Thứ nhất, nuôi cá rô phi trong lồng. Thứ hai, nuôi tôm thẻ chân trắng trong ao. Thứ ba, nuôi ngao Bến Tre ngoài bãi triều. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Nuôi cá rô phi trong lồng gồm bốn ý chính. Một, chọn nơi đặt lồng, nước sạch. Hai, thả giống tháng 3 đến 4. Ba, cho ăn 2 lần mỗi ngày. Bốn, thu hoạch sau 6 đến 8 tháng. Bây giờ, ta tìm hiểu cụ thể. Kĩ thuật nuôi cá rô phi trong lồng bao gồm bốn bước. Bước 1 là chuẩn bị lồng: đặt ở nơi đã quy hoạch, nước sạch, pH từ 6,5 đến 8,5, oxygen hoà tan trên 4 mi li gam mỗi lít, dòng chảy khoảng 0,2 đến 0,3 mét mỗi giây. Bước 2 là thả giống vào tháng 3 đến tháng 4, tắm cá bằng nước muối 2 phần trăm từ 5 đến 10 phút. Bước 3 là chăm sóc: cho ăn viên nổi 2 lần mỗi ngày, đạm 30 đến 35 phần trăm lúc nhỏ và 28 đến 30 phần trăm khi lớn; vệ sinh lồng định kì. Bước 4 là thu hoạch sau 6 đến 8 tháng, khi cá đạt trên 1 ki lô gam.",
+          "mo_ta_hinh": "Tilapia floating net cages on a wide Mekong river with a farmer throwing floating feed"
+        },
+        {
+          "tieu_de": "Nuôi tôm thẻ chân trắng trong ao",
+          "y_chinh": [
+            "Ao lót bạt, chia 3 giai đoạn",
+            "Mật độ giảm dần qua từng giai đoạn",
+            "Cho ăn 4 – 6 lần mỗi ngày",
+            "Thu hoạch 30 – 50 con/kg"
+          ],
+          "loi_doc": "Nuôi tôm thẻ chân trắng trong ao gồm bốn ý chính. Một, ao lót bạt, chia 3 giai đoạn. Hai, mật độ giảm dần qua từng giai đoạn. Ba, cho ăn 4 đến 6 lần mỗi ngày. Bốn, thu hoạch 30 đến 50 con con mỗi ki lô gam. Bây giờ, ta tìm hiểu cụ thể. Nuôi tôm thẻ chân trắng chia làm ba giai đoạn, mỗi giai đoạn một ao rộng 1 nghìn đến 2 nghìn mét vuông, lót bạt HDPE. Mật độ thả bao gồm: giai đoạn một từ 500 đến 1 nghìn con mỗi mét vuông, giai đoạn hai từ 250 đến 500 con, giai đoạn ba từ 100 đến 150 con. Tôm được cho ăn thức ăn công nghiệp 4 đến 6 lần mỗi ngày, kiểm tra bằng sàng ăn. Hằng ngày xi phông thu gom chất thải; cứ 4 đến 5 ngày thay 20 đến 30 phần trăm nước. Khi tôm đạt 30 đến 50 con mỗi ki lô gam thì thu hoạch.",
+          "mo_ta_hinh": "Round plastic-lined intensive shrimp ponds with paddle wheel aerators and a shade roof, worker checking a feeding tray"
+        },
+        {
+          "tieu_de": "Nuôi ngao Bến Tre ngoài bãi triều",
+          "y_chinh": [
+            "Bãi cát bùn, độ mặn 15 – 25‰",
+            "Thả giống tháng 4 – 6 và 9 – 10",
+            "Ngao ăn lọc, không cần cho ăn",
+            "Thu sau 12 – 18 tháng"
+          ],
+          "loi_doc": "Nuôi ngao Bến Tre ngoài bãi triều gồm bốn ý chính. Một, bãi cát bùn, độ mặn 15 đến 25 phần nghìn. Hai, thả giống tháng 4 đến 6 và 9 đến 10. Ba, ngao ăn lọc, không cần cho ăn. Bốn, thu sau 12 đến 18 tháng. Bây giờ, ta tìm hiểu cụ thể. Nuôi ngao Bến Tre bao gồm bốn bước. Bước 1 là chọn bãi triều có đáy cát bùn, cát chiếm 60 đến 80 phần trăm, độ mặn 15 đến 25 phần nghìn, thời gian phơi bãi không quá 8 giờ mỗi ngày; dọn bãi và quây lưới. Bước 2 là thả giống khoẻ, vỏ sáng bóng, vào hai vụ: tháng 4 đến 6 và tháng 9 đến 10. Bước 3 là chăm sóc: ngao ăn lọc sinh vật phù du nên không cần cho ăn, chỉ cần san thưa và vệ sinh lưới. Bước 4 là thu hoạch sau 12 đến 18 tháng, khi đạt 30 đến 50 con mỗi ki lô gam.",
+          "mo_ta_hinh": "Clam farmers raking hard clams on a sandy tidal flat at low tide with net fences, coastal Ben Tre"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 19 gồm 3 nội dung",
+        "muc": [
+          {
+            "ten": "Nuôi cá rô phi trong lồng",
+            "y": []
+          },
+          {
+            "ten": "Nuôi tôm thẻ chân trắng trong ao",
+            "y": []
+          },
+          {
+            "ten": "Nuôi ngao Bến Tre ngoài bãi triều",
+            "y": []
+          }
+        ]
+      }
+    },
+    {
+      "so": 20,
+      "ten": "Nuôi thủy sản theo tiêu chuẩn VietGAP",
+      "trang": [
+        {
+          "tieu_de": "VietGAP là gì? Lợi ích ra sao?",
+          "y_chinh": [
+            "Quy phạm thực hành nuôi tốt",
+            "Lợi ích cho cơ sở nuôi, người lao động",
+            "Lợi ích cho cơ sở chế biến, người tiêu dùng"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 20: Nuôi thủy sản theo tiêu chuẩn VietGAP. Bài 20 gồm hai nội dung. Thứ nhất, khái niệm và lợi ích của VietGAP. Thứ hai, quy trình nuôi theo VietGAP gồm bảy bước. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Câu hỏi đặt ra: VietGAP là gì? Lợi ích ra sao? Phần này gồm ba ý. Một, quy phạm thực hành nuôi tốt. Hai, lợi ích cho cơ sở nuôi, người lao động. Ba, lợi ích cho cơ sở chế biến, người tiêu dùng. Bây giờ, ta tìm hiểu cụ thể. VietGAP thủy sản là quy phạm thực hành nuôi trồng tốt, nhằm bảo đảm an toàn thực phẩm, giảm dịch bệnh, giảm ô nhiễm môi trường, có trách nhiệm xã hội và truy xuất được nguồn gốc sản phẩm. Lợi ích của VietGAP bao gồm: cơ sở nuôi giảm chi phí, sản phẩm ổn định; người lao động làm việc an toàn, được đào tạo; cơ sở chế biến có nguồn nguyên liệu bảo đảm, dễ xuất khẩu; người tiêu dùng biết rõ nguồn gốc thực phẩm.",
+          "mo_ta_hinh": "Neat certified fish farm with signboards without text, workers in protective clothing recording data in a notebook"
+        },
+        {
+          "tieu_de": "Quy trình nuôi theo VietGAP",
+          "y_chinh": [
+            "Chuẩn bị nơi nuôi",
+            "Chọn và thả giống",
+            "Quản lí, chăm sóc",
+            "Thu hoạch, xử lí chất thải, ghi chép, kiểm tra nội bộ"
+          ],
+          "loi_doc": "Quy trình nuôi theo VietGAP gồm bốn ý chính. Một, chuẩn bị nơi nuôi. Hai, chọn và thả giống. Ba, quản lí, chăm sóc. Bốn, thu hoạch, xử lí chất thải, ghi chép, kiểm tra nội bộ. Bây giờ, ta tìm hiểu cụ thể. Quy trình nuôi theo VietGAP bao gồm bảy bước. Bước 1 là chuẩn bị nơi nuôi: nằm trong vùng quy hoạch, cải tạo, cấp nước qua lưới lọc và nhận diện các mối nguy. Bước 2 là chọn giống rõ nguồn gốc, được kiểm dịch và khử trùng trước khi thả. Bước 3 là quản lí thức ăn, môi trường và dịch bệnh; không dùng hormone kích thích tăng trưởng. Bước 4 là thu hoạch và ghi chép nơi chuyển đến. Bước 5 là thu gom, xử lí chất thải. Bước 6 là ghi chép, lưu hồ sơ để truy xuất nguồn gốc. Bước 7 là kiểm tra nội bộ ít nhất mỗi năm một lần.",
+          "mo_ta_hinh": "Fish farmer writing in a logbook beside a pond with an aerator, feed bags with clear origin stacked nearby"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 20 gồm 2 nội dung",
+        "muc": [
+          {
+            "ten": "Khái niệm và lợi ích của VietGAP",
+            "y": []
+          },
+          {
+            "ten": "Quy trình nuôi theo VietGAP gồm 7 bước",
+            "y": []
+          }
+        ]
+      }
+    },
+    {
+      "so": 21,
+      "ten": "Một số ứng dụng công nghệ cao trong nuôi thủy sản",
+      "trang": [
+        {
+          "tieu_de": "Công nghệ nuôi tuần hoàn RAS",
+          "y_chinh": [
+            "Tái sử dụng nước trong vòng khép kín",
+            "Năm bể của hệ thống",
+            "Ưu điểm và hạn chế"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 21: Một số ứng dụng công nghệ cao trong nuôi thủy sản. Bài 21 gồm hai nội dung. Thứ nhất, công nghệ nuôi tuần hoàn, RAS bao gồm: khái niệm, ưu, nhược điểm, thành phần và nguyên lí, và ứng dụng. Thứ hai, công nghệ Biofloc bao gồm: khái niệm, ưu, nhược điểm, và ứng dụng. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Công nghệ nuôi tuần hoàn RAS gồm ba ý chính. Một, tái sử dụng nước trong vòng khép kín. Hai, năm bể của hệ thống. Ba, ưu điểm và hạn chế. Bây giờ, ta tìm hiểu cụ thể. Công nghệ nuôi tuần hoàn, gọi tắt là RAS, là công nghệ tái sử dụng nước: nước thải được xử lí rồi quay lại bể nuôi trong một vòng khép kín. Hệ thống bao gồm năm bể: bể nuôi, bể lọc cơ học, bể chứa chất thải hoà tan, bể lọc sinh học và bể chứa nước sạch. Ưu điểm bao gồm: năng suất cao, tiết kiệm nước, an toàn sinh học, hạn chế ô nhiễm và mầm bệnh. Hạn chế bao gồm: chỉ hợp với loài có giá trị cao như cá hồi, cá tầm, tôm hùm; vốn đầu tư và điện năng lớn; cần người vận hành có trình độ. Hệ thống tuần hoàn kết hợp trồng rau thủy canh gọi là Aquaponic.",
+          "mo_ta_hinh": "Indoor recirculating aquaculture system with blue fish tanks, a drum filter and biofilter tanks connected by pipes"
+        },
+        {
+          "tieu_de": "Công nghệ Biofloc",
+          "y_chinh": [
+            "Hạt lơ lửng gồm vi khuẩn, tảo, nguyên sinh vật",
+            "Giữ tỉ lệ C/N từ 10 đến 20",
+            "Ưu điểm và nhược điểm"
+          ],
+          "loi_doc": "Công nghệ Biofloc gồm ba ý chính. Một, hạt lơ lửng gồm vi khuẩn, tảo, nguyên sinh vật. Hai, giữ tỉ lệ carbon trên nitrogen từ 10 đến 20. Ba, ưu điểm và nhược điểm. Bây giờ, ta tìm hiểu cụ thể. Công nghệ Biofloc dùng tập hợp vi khuẩn, tảo, động vật nguyên sinh kết lại thành các hạt lơ lửng trong nước, giúp làm sạch nước, xử lí chất thải và ngăn ngừa dịch bệnh. Người nuôi bổ sung nguồn carbon để giữ tỉ lệ carbon trên nitrogen từ 10 đến 20; vi khuẩn biến chất thải thành sinh khối, làm thức ăn bổ sung cho tôm cá. Ưu điểm bao gồm: an toàn sinh học, tiết kiệm nước, tiết kiệm thức ăn; nuôi tôm thẻ giảm chi phí 17 phần trăm, giảm thức ăn 30 phần trăm, tỉ lệ sống đạt 95 phần trăm. Nhược điểm bao gồm: vốn lớn, sục khí liên tục nên tốn điện, người nuôi phải được đào tạo.",
+          "mo_ta_hinh": "Biofloc shrimp tank with brownish water full of suspended flocs and strong aeration, close view of a shrimp"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 21 gồm 2 nội dung",
+        "muc": [
+          {
+            "ten": "Công nghệ nuôi tuần hoàn (RAS)",
+            "y": [
+              "Khái niệm",
+              "Ưu, nhược điểm",
+              "Thành phần và nguyên lí",
+              "Ứng dụng"
+            ]
+          },
+          {
+            "ten": "Công nghệ Biofloc",
+            "y": [
+              "Khái niệm",
+              "Ưu, nhược điểm",
+              "Ứng dụng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "so": 22,
+      "ten": "Bảo quản và chế biến sản phẩm thủy sản",
+      "trang": [
+        {
+          "tieu_de": "Phương pháp bảo quản thủy sản",
+          "y_chinh": [
+            "Bảo quản lạnh",
+            "Làm khô",
+            "Ướp muối",
+            "Công nghệ cao: nano UFB, polyurethane"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 22: Bảo quản và chế biến sản phẩm thủy sản. Bài 22 gồm ba nội dung. Thứ nhất, bảo quản thủy sản gồm ba phương pháp và hai ứng dụng công nghệ cao: bảo quản lạnh, làm khô, ướp muối, và công nghệ nano UFB, vật liệu polyurethane. Thứ hai, chế biến thủy sản gồm bốn phương pháp và một ứng dụng công nghệ cao: nước mắm, tôm chua, cá phi lê đông lạnh, đóng hộp, và surimi. Thứ ba, thực hành gồm hai bài: phơi, sấy khô thủy sản, và làm chả cá. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Phương pháp bảo quản thủy sản gồm bốn ý chính. Một, bảo quản lạnh. Hai, làm khô. Ba, ướp muối. Bốn, công nghệ cao: nano UFB, polyurethane. Bây giờ, ta tìm hiểu cụ thể. Phương pháp bảo quản thủy sản phổ biến bao gồm ba cách. Bảo quản lạnh dùng nhiệt độ dưới 4 độ C để ức chế enzyme và vi sinh vật. Làm khô bằng phơi nắng hoặc sấy, rồi đóng gói kín, giữ được từ 6 tháng đến 1 năm. Ướp muối dựa vào nồng độ muối cao để ức chế vi sinh vật. Ngoài ra còn có công nghệ cao. Công nghệ bọt khí nitrogen siêu nhỏ, gọi là nano UFB, giúp cá ngừ đại dương giữ tươi lâu. Hầm bảo quản bằng vật liệu polyurethane trên tàu giữ hải sản được 20 ngày, trong khi hầm truyền thống chỉ được 7 ngày.",
+          "mo_ta_hinh": "Fresh fish on crushed ice in insulated boxes beside dried shrimp and salted fish on drying racks"
+        },
+        {
+          "tieu_de": "Phương pháp chế biến thủy sản",
+          "y_chinh": [
+            "Nước mắm truyền thống",
+            "Tôm chua",
+            "Cá phi lê đông lạnh, đóng hộp",
+            "Surimi"
+          ],
+          "loi_doc": "Phương pháp chế biến thủy sản gồm bốn ý chính. Một, nước mắm truyền thống. Hai, tôm chua. Ba, cá phi lê đông lạnh, đóng hộp. Bốn, surimi. Bây giờ, ta tìm hiểu cụ thể. Phương pháp chế biến thủy sản bao gồm bốn phương pháp phổ biến. Làm nước mắm truyền thống gồm bốn bước: chuẩn bị cá và muối, ủ chượp từ 6 đến 12 tháng, rút và lọc mắm, đóng chai. Làm tôm chua: sơ chế tôm, ngâm rượu, trộn gia vị gồm tỏi, ớt, riềng, muối, ủ từ 5 đến 7 ngày. Chế biến cá phi lê đông lạnh: phi lê, rửa, phân cỡ, cấp đông đến khi tâm sản phẩm dưới âm 18 độ C, bảo quản kho âm 20 độ C. Chế biến đóng hộp: thủy sản được xử lí, đóng hộp kín và thanh trùng. Công nghệ cao có sản xuất surimi từ mực đại dương, dùng enzyme để tăng khả năng tạo gel.",
+          "mo_ta_hinh": "Traditional fish sauce wooden barrels in a coastal factory and a jar of sour shrimp, frozen fish fillets on a tray"
+        },
+        {
+          "tieu_de": "Thực hành bảo quản và chế biến",
+          "y_chinh": [
+            "Phơi, sấy khô thủy sản",
+            "Làm chả cá"
+          ],
+          "loi_doc": "Thực hành bảo quản và chế biến gồm hai ý chính. Một, phơi, sấy khô thủy sản. Hai, làm chả cá. Bây giờ, ta tìm hiểu cụ thể. Phần thực hành bao gồm hai bài. Bài thứ nhất là phơi hoặc sấy khô cá, tôm, mực: rửa sạch, làm sạch ruột, xếp lên khay hoặc treo trên dây, phơi hoặc sấy đến độ khô thích hợp, rồi đóng gói, bảo quản tủ lạnh. Bài thứ hai là làm chả cá gồm năm bước: sơ chế lọc lấy thịt cá, để ngăn đá khoảng 2 giờ, xay nhuyễn với gia vị, nặn thành viên, rồi chiên hoặc trữ đông. Sản phẩm đạt yêu cầu là chả cá đều nhau, vàng đẹp, thơm tự nhiên, không cháy khét.",
+          "mo_ta_hinh": "Students making fish cakes in a school kitchen, golden fried fish cakes on a plate"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 22 gồm 3 nội dung",
+        "muc": [
+          {
+            "ten": "Bảo quản thủy sản gồm 3 phương pháp và 2 ứng dụng công nghệ cao",
+            "y": [
+              "Bảo quản lạnh, làm khô, ướp muối",
+              "Công nghệ nano UFB, vật liệu polyurethane"
+            ]
+          },
+          {
+            "ten": "Chế biến thủy sản gồm 4 phương pháp và 1 ứng dụng công nghệ cao",
+            "y": [
+              "Nước mắm, tôm chua, cá phi lê đông lạnh, đóng hộp",
+              "Surimi"
+            ]
+          },
+          {
+            "ten": "Thực hành gồm 2 bài",
+            "y": [
+              "Phơi, sấy khô thủy sản",
+              "Làm chả cá"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "so": 23,
+      "ten": "Vai trò của phòng, trị bệnh thủy sản",
+      "trang": [
+        {
+          "tieu_de": "Bệnh thủy sản là gì?",
+          "y_chinh": [
+            "Trạng thái không bình thường do nguyên nhân tác động",
+            "Biểu hiện khi bị bệnh",
+            "Con đường mầm bệnh xâm nhập"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 23: Vai trò của phòng, trị bệnh thủy sản. Bài 23 gồm hai nội dung. Thứ nhất, khái niệm bệnh thủy sản. Thứ hai, vai trò của phòng, trị bệnh gồm bốn vai trò: đối với thủy sản, đối với sức khoẻ con người, đối với kinh tế, xã hội, và đối với môi trường sinh thái. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Câu hỏi đặt ra: Bệnh thủy sản là gì? Phần này gồm ba ý. Một, trạng thái không bình thường do nguyên nhân tác động. Hai, biểu hiện khi bị bệnh. Ba, con đường mầm bệnh xâm nhập. Bây giờ, ta tìm hiểu cụ thể. Bệnh thủy sản là trạng thái không bình thường của các loài thủy sản khi có nguyên nhân tác động. Biểu hiện khi bị bệnh bao gồm: phản xạ chậm, bơi tách đàn, mất thăng bằng, giảm ăn hoặc bỏ ăn, chậm lớn, có tổn thương trên cơ thể, bệnh nặng có thể chết. Mầm bệnh có thể xâm nhập vào hệ thống nuôi qua nhiều con đường, bao gồm: con giống, nguồn nước cấp vào ao, thức ăn, dụng cụ nuôi và kí chủ trung gian.",
+          "mo_ta_hinh": "Sick fish swimming alone near the pond edge while a farmer observes, healthy fish group in the background"
+        },
+        {
+          "tieu_de": "Vai trò của phòng, trị bệnh",
+          "y_chinh": [
+            "Bảo vệ các loài thủy sản",
+            "Bảo vệ sức khoẻ con người",
+            "Kinh tế – xã hội",
+            "Bảo vệ môi trường sinh thái"
+          ],
+          "loi_doc": "Vai trò của phòng, trị bệnh gồm bốn ý chính. Một, bảo vệ các loài thủy sản. Hai, bảo vệ sức khoẻ con người. Ba, kinh tế, xã hội. Bốn, bảo vệ môi trường sinh thái. Bây giờ, ta tìm hiểu cụ thể. Phòng, trị bệnh thủy sản có bốn vai trò. Thứ nhất, bảo vệ các loài thủy sản, giúp chúng sinh trưởng tốt và tăng tỉ lệ sống. Thứ hai, bảo vệ sức khoẻ con người, hạn chế bệnh lây từ thủy sản sang người như bệnh do vi khuẩn Vibrio, sán lá gan, sán lá phổi; đồng thời giảm tồn dư thuốc và hoá chất trong sản phẩm. Thứ ba, vai trò kinh tế, xã hội: giảm thiệt hại, tăng thu nhập cho người nuôi. Thứ tư, bảo vệ môi trường sinh thái: hạn chế lây lan mầm bệnh và ô nhiễm nguồn nước, nhất là với nuôi lồng trên sông, hồ.",
+          "mo_ta_hinh": "Aquaculture officer disinfecting a pond with a sprayer, healthy fish jumping, clean river nearby"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 23 gồm 2 nội dung",
+        "muc": [
+          {
+            "ten": "Khái niệm bệnh thủy sản",
+            "y": []
+          },
+          {
+            "ten": "Vai trò của phòng, trị bệnh gồm 4 vai trò",
+            "y": [
+              "Đối với thủy sản",
+              "Đối với sức khoẻ con người",
+              "Đối với kinh tế – xã hội",
+              "Đối với môi trường sinh thái"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "so": 24,
+      "ten": "Một số bệnh thủy sản phổ biến và biện pháp phòng, trị",
+      "trang": [
+        {
+          "tieu_de": "Bệnh lồi mắt ở cá rô phi",
+          "y_chinh": [
+            "Do vi khuẩn Streptococcus agalactiae",
+            "Thân đen, xuất huyết, lồi mắt",
+            "Hay gặp mùa hè, mật độ cao",
+            "Phòng tổng hợp, trị bằng chất diệt khuẩn"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 24: Một số bệnh thủy sản phổ biến và biện pháp phòng, trị. Bài 24 gồm bốn bệnh, mỗi bệnh: đặc điểm, nguyên nhân, phòng trị. Thứ nhất, bệnh lồi mắt ở cá rô phi. Thứ hai, bệnh gan thận mủ ở cá tra. Thứ ba, bệnh hoại tử thần kinh ở cá biển. Thứ tư, bệnh đốm trắng ở tôm. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Bệnh lồi mắt ở cá rô phi gồm bốn ý chính. Một, do vi khuẩn Streptococcus agalactiae. Hai, thân đen, xuất huyết, lồi mắt. Ba, hay gặp mùa hè, mật độ cao. Bốn, phòng tổng hợp, trị bằng chất diệt khuẩn. Bây giờ, ta tìm hiểu cụ thể. Bệnh lồi mắt là bệnh nguy hiểm ở cá rô phi, do vi khuẩn Streptococcus agalactiae gây ra. Dấu hiệu bệnh bao gồm: thân cá màu đen, bơi tách đàn, bỏ ăn, xuất huyết trên da; nặng thì lồi mắt, bơi xoay tròn. Bệnh thường xuất hiện vào mùa hè, trong ao hoặc lồng nuôi dày, tỉ lệ chết từ 30 đến 70 phần trăm. Phòng bệnh bằng cách khử trùng ao và nguồn nước, cho ăn hợp lí ngày nắng nóng, bổ sung chế phẩm vi sinh và vitamin. Trị bệnh bằng cách khử trùng nước, trộn chất diệt khuẩn như allicin, dịch chiết tỏi vào thức ăn từ 5 đến 7 ngày, kết hợp vitamin C.",
+          "mo_ta_hinh": "Close view of a sick tilapia with bulging eye in a net held by a farmer, cage farm background"
+        },
+        {
+          "tieu_de": "Bệnh gan thận mủ ở cá tra",
+          "y_chinh": [
+            "Do vi khuẩn Edwardsiella ictaluri",
+            "Gan, thận, lách có đốm trắng",
+            "Hay gặp mùa xuân, mùa thu",
+            "Phòng và trị tương tự bệnh lồi mắt"
+          ],
+          "loi_doc": "Bệnh gan thận mủ ở cá tra gồm bốn ý chính. Một, do vi khuẩn Edwardsiella ictaluri. Hai, gan, thận, lách có đốm trắng. Ba, hay gặp mùa xuân, mùa thu. Bốn, phòng và trị tương tự bệnh lồi mắt. Bây giờ, ta tìm hiểu cụ thể. Bệnh gan thận mủ xuất hiện ở Việt Nam từ năm 1998, rất nguy hiểm với nghề nuôi cá tra ở đồng bằng sông Cửu Long. Bệnh do vi khuẩn Edwardsiella ictaluri gây ra. Dấu hiệu bao gồm: cá kém ăn, gầy yếu, bụng chướng; mổ ra thấy gan, thận, lách có nhiều đốm trắng đục từ 0,5 đến 2,5 mi li mét. Bệnh hại nặng ở cá từ giai đoạn hương đến khoảng 6 tháng tuổi, tỉ lệ chết từ 60 đến 70 phần trăm, thường xảy ra khi thời tiết mát vào mùa xuân, mùa thu. Phòng và trị bệnh tương tự bệnh lồi mắt, kết hợp kiểm tra cá định kì để phát hiện sớm.",
+          "mo_ta_hinh": "Catfish pond in the Mekong Delta with a technician examining a catfish sample on a tray"
+        },
+        {
+          "tieu_de": "Bệnh hoại tử thần kinh ở cá biển",
+          "y_chinh": [
+            "Do Betanodavirus",
+            "Cá bơi hỗn loạn, đầu chúc xuống",
+            "Tháng 8 – 10, cá nhỏ chết nhiều",
+            "Chưa có thuốc, phòng bằng vaccine"
+          ],
+          "loi_doc": "Bệnh hoại tử thần kinh ở cá biển gồm bốn ý chính. Một, do Betanodavirus. Hai, cá bơi hỗn loạn, đầu chúc xuống. Ba, tháng 8 đến 10, cá nhỏ chết nhiều. Bốn, chưa có thuốc, phòng bằng vaccine. Bây giờ, ta tìm hiểu cụ thể. Bệnh hoại tử thần kinh, gọi tắt là VNN, là bệnh cấp tính trên nhiều loài cá biển như cá song, cá chim vây vàng. Tác nhân là Betanodavirus, một loại virus có vật chất di truyền là RNA. Dấu hiệu bao gồm: cá kém ăn, bơi lờ đờ, da tối màu; nặng thì bơi hỗn loạn, đầu chúc xuống, bóng hơi trương phồng. Bệnh hay xuất hiện từ tháng 8 đến tháng 10, cá nhỏ cỡ 2 đến 4 xăng ti mét chết từ 70 đến 100 phần trăm. Bệnh chưa có thuốc chữa, nên phải phòng bệnh tổng hợp: chọn giống sạch bệnh, xử lí thức ăn tươi, bổ sung vitamin C, và tiêm vaccine cho cá.",
+          "mo_ta_hinh": "Marine fish cage farm at sea, a worker vaccinating small grouper fish with a syringe"
+        },
+        {
+          "tieu_de": "Bệnh đốm trắng ở tôm",
+          "y_chinh": [
+            "Do virus có vật chất di truyền DNA",
+            "Đốm trắng 0,5 – 2 mm trên vỏ",
+            "Chết đến 100% sau 3 – 10 ngày",
+            "Chưa có thuốc, phòng là chủ yếu"
+          ],
+          "loi_doc": "Bệnh đốm trắng ở tôm gồm bốn ý chính. Một, do virus có vật chất di truyền DNA. Hai, đốm trắng 0,5 đến 2 mi li mét trên vỏ. Ba, chết đến 100 phần trăm sau 3 đến 10 ngày. Bốn, chưa có thuốc, phòng là chủ yếu. Bây giờ, ta tìm hiểu cụ thể. Bệnh đốm trắng là một trong những bệnh nguy hiểm nhất ở tôm sú và tôm thẻ chân trắng, do virus có vật chất di truyền DNA gây ra. Dấu hiệu bao gồm: tôm bỏ ăn, nổi lên mặt nước, dạt vào bờ, trên vỏ có đốm trắng từ 0,5 đến 2 mi li mét. Tỉ lệ chết có thể tới 100 phần trăm trong 3 đến 10 ngày. Bệnh hay xảy ra khi thời tiết thay đổi đột ngột. Bệnh chưa có thuốc đặc trị nên phòng bệnh là chủ yếu, bao gồm: chọn giống sạch bệnh có kiểm dịch, lắng lọc và khử trùng nước, ngăn vật chủ trung gian. Khi có bệnh, tuyệt đối không xả nước ao bệnh ra ngoài khi chưa khử trùng.",
+          "mo_ta_hinh": "Shrimp farmer inspecting a whiteleg shrimp held in his palm beside a pond with aerators"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 24 gồm 4 bệnh (mỗi bệnh: đặc điểm, nguyên nhân, phòng trị)",
+        "muc": [
+          {
+            "ten": "Bệnh lồi mắt ở cá rô phi",
+            "y": []
+          },
+          {
+            "ten": "Bệnh gan thận mủ ở cá tra",
+            "y": []
+          },
+          {
+            "ten": "Bệnh hoại tử thần kinh ở cá biển",
+            "y": []
+          },
+          {
+            "ten": "Bệnh đốm trắng ở tôm",
+            "y": []
+          }
+        ]
+      }
+    },
+    {
+      "so": 25,
+      "ten": "Ứng dụng công nghệ sinh học trong phòng, trị bệnh thủy sản",
+      "trang": [
+        {
+          "tieu_de": "Chẩn đoán sớm bệnh thủy sản",
+          "y_chinh": [
+            "Kĩ thuật PCR",
+            "Real-time PCR biết mức nhiễm",
+            "Kit chẩn đoán nhanh"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 25: Ứng dụng công nghệ sinh học trong phòng, trị bệnh thủy sản. Bài 25 gồm ba nội dung. Thứ nhất, chẩn đoán sớm bệnh gồm hai kĩ thuật: kĩ thuật PCR, và kit chẩn đoán nhanh. Thứ hai, sản xuất vaccine bao gồm: vaccine DNA. Thứ ba, sản xuất chế phẩm gồm hai loại: chế phẩm vi sinh, và chế phẩm thảo dược. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Chẩn đoán sớm bệnh thủy sản gồm ba ý chính. Một, kĩ thuật PCR. Hai, real-time PCR biết mức nhiễm. Ba, kit chẩn đoán nhanh. Bây giờ, ta tìm hiểu cụ thể. Công nghệ sinh học giúp chẩn đoán sớm bệnh thủy sản bằng hai kĩ thuật. Thứ nhất là kĩ thuật PCR, phát hiện chính xác virus gây bệnh như bệnh đốm trắng, bệnh đầu vàng ở tôm. Quy trình bao gồm: thu mẫu thủy sản, tách chiết DNA, rồi nhân gene đích và đọc kết quả. Kĩ thuật real-time PCR còn cho biết mức độ nhiễm nặng hay nhẹ. Thứ hai là kit chẩn đoán nhanh, còn gọi là que thử nhanh, làm được ngay tại ao nuôi, đọc kết quả sau khoảng 15 phút.",
+          "mo_ta_hinh": "Aquaculture lab technician running PCR on shrimp samples, and a rapid test strip next to a pond"
+        },
+        {
+          "tieu_de": "Vaccine và chế phẩm phòng, trị bệnh",
+          "y_chinh": [
+            "Vaccine DNA",
+            "Chế phẩm vi sinh",
+            "Chế phẩm thảo dược"
+          ],
+          "loi_doc": "Vaccine và chế phẩm phòng, trị bệnh gồm ba ý chính. Một, vaccine DNA. Hai, chế phẩm vi sinh. Ba, chế phẩm thảo dược. Bây giờ, ta tìm hiểu cụ thể. Công nghệ sinh học còn giúp sản xuất vaccine và chế phẩm. Về vaccine, vaccine vô hoạt có chi phí cao, thời gian bảo hộ ngắn. Vaccine DNA được tạo bằng cách gắn gene mã hoá kháng nguyên vào plasmid rồi nhân lên trong vi khuẩn; vaccine này ổn định, rẻ hơn và an toàn hơn. Về chế phẩm vi sinh, quy trình gồm bốn bước: phân lập chủng có lợi, nhân sinh khối, phối trộn với cơ chất, đóng gói. Về chế phẩm thảo dược, các loại thảo dược bao gồm: tỏi, thanh hao hoa vàng, xuyên tâm liên, trầu không. Ví dụ, men tỏi lên men giàu allicin, trộn 2 lít vào 1 tấn thức ăn cho cá ăn định kì để phòng bệnh.",
+          "mo_ta_hinh": "Garlic bulbs and herbal plants beside a fermentation container, fish feed being mixed with herbal liquid"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 25 gồm 3 nội dung",
+        "muc": [
+          {
+            "ten": "Chẩn đoán sớm bệnh gồm 2 kĩ thuật",
+            "y": [
+              "Kĩ thuật PCR",
+              "Kit chẩn đoán nhanh"
+            ]
+          },
+          {
+            "ten": "Sản xuất vaccine",
+            "y": [
+              "Vaccine DNA"
+            ]
+          },
+          {
+            "ten": "Sản xuất chế phẩm gồm 2 loại",
+            "y": [
+              "Chế phẩm vi sinh",
+              "Chế phẩm thảo dược"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "so": 26,
+      "ten": "Bảo vệ nguồn lợi thủy sản",
+      "trang": [
+        {
+          "tieu_de": "Ý nghĩa và nhiệm vụ",
+          "y_chinh": [
+            "Nguồn lợi thủy sản thuộc sở hữu toàn dân",
+            "Bốn ý nghĩa của bảo vệ nguồn lợi",
+            "Nhiệm vụ bảo vệ nguồn lợi"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 26: Bảo vệ nguồn lợi thủy sản. Bài 26 gồm ba nội dung. Thứ nhất, ý nghĩa bảo vệ nguồn lợi thủy sản gồm bốn ý. Thứ hai, nhiệm vụ bảo vệ nguồn lợi thủy sản. Thứ ba, biện pháp bảo vệ gồm bốn biện pháp: khai thác đúng luật, thả bổ sung loài quý hiếm, lập khu bảo tồn biển, và bảo vệ môi trường sống. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Ý nghĩa và nhiệm vụ gồm ba ý chính. Một, nguồn lợi thủy sản thuộc sở hữu toàn dân. Hai, bốn ý nghĩa của bảo vệ nguồn lợi. Ba, nhiệm vụ bảo vệ nguồn lợi. Bây giờ, ta tìm hiểu cụ thể. Nguồn lợi thủy sản là tài nguyên sinh vật trong vùng nước tự nhiên, có giá trị kinh tế, khoa học, du lịch, giải trí, thuộc sở hữu toàn dân và do Nhà nước thống nhất quản lí. Ý nghĩa của bảo vệ nguồn lợi bao gồm: bảo vệ các loài, nhất là loài quý hiếm; phục hồi, tái tạo nguồn lợi; phục vụ kinh tế, khoa học, du lịch; và bảo vệ đa dạng sinh học, cân bằng sinh thái. Nhiệm vụ bao gồm: xây dựng kế hoạch quản lí, khai thác đúng luật; dành đường di cư cho thủy sản; bồi thường khi gây thiệt hại nguồn lợi.",
+          "mo_ta_hinh": "Coral reef and seagrass bed full of fish in a Vietnamese marine protected area"
+        },
+        {
+          "tieu_de": "Biện pháp bảo vệ nguồn lợi thủy sản",
+          "y_chinh": [
+            "Khai thác đúng luật, thân thiện môi trường",
+            "Thả bổ sung loài quý hiếm",
+            "Thiết lập khu bảo tồn biển",
+            "Bảo vệ môi trường sống"
+          ],
+          "loi_doc": "Biện pháp bảo vệ nguồn lợi thủy sản gồm bốn ý chính. Một, khai thác đúng luật, thân thiện môi trường. Hai, thả bổ sung loài quý hiếm. Ba, thiết lập khu bảo tồn biển. Bốn, bảo vệ môi trường sống. Bây giờ, ta tìm hiểu cụ thể. Biện pháp bảo vệ nguồn lợi thủy sản bao gồm bốn biện pháp. Thứ nhất, khai thác đúng pháp luật, dùng ngư cụ thân thiện môi trường; nghiêm cấm đánh bắt bằng thuốc nổ, hoá chất, chích điện; không khai thác trong mùa sinh sản và trong vùng cấm. Thứ hai, thả bổ sung các loài thủy sản quý hiếm vào sông, vịnh để tăng số lượng. Thứ ba, thiết lập các khu bảo tồn biển, ví dụ khu bảo tồn biển Bái Tử Long ở Quảng Ninh, khu dự trữ sinh quyển ven biển Kiên Giang. Thứ tư, bảo vệ môi trường sống: không vứt rác bừa bãi, xả thải đúng quy định.",
+          "mo_ta_hinh": "Students and fishers releasing young fish into a river from buckets, clean riverbank"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 26 gồm 3 nội dung",
+        "muc": [
+          {
+            "ten": "Ý nghĩa bảo vệ nguồn lợi thủy sản gồm 4 ý",
+            "y": []
+          },
+          {
+            "ten": "Nhiệm vụ bảo vệ nguồn lợi thủy sản",
+            "y": []
+          },
+          {
+            "ten": "Biện pháp bảo vệ gồm 4 biện pháp",
+            "y": [
+              "Khai thác đúng luật",
+              "Thả bổ sung loài quý hiếm",
+              "Lập khu bảo tồn biển",
+              "Bảo vệ môi trường sống"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "so": 27,
+      "ten": "Khai thác nguồn lợi thủy sản",
+      "trang": [
+        {
+          "tieu_de": "Ý nghĩa và nhiệm vụ khai thác",
+          "y_chinh": [
+            "Thực phẩm, việc làm, nguyên liệu",
+            "Giữ chủ quyền biển đảo",
+            "Nhiệm vụ: đúng luật, an toàn, treo cờ Tổ quốc"
+          ],
+          "loi_doc": "Chào các em. Hôm nay chúng ta học Bài 27: Khai thác nguồn lợi thủy sản. Bài 27 gồm hai nội dung. Thứ nhất, ý nghĩa và nhiệm vụ của khai thác nguồn lợi thủy sản. Thứ hai, phương pháp khai thác gồm bốn phương pháp: lưới kéo, lưới rê, lưới vây, và câu. Sau đây, chúng ta lần lượt tìm hiểu từng nội dung. Ý nghĩa và nhiệm vụ khai thác gồm ba ý chính. Một, thực phẩm, việc làm, nguyên liệu. Hai, giữ chủ quyền biển đảo. Ba, nhiệm vụ: đúng luật, an toàn, treo cờ Tổ quốc. Bây giờ, ta tìm hiểu cụ thể. Khai thác nguồn lợi thủy sản có ý nghĩa bao gồm: cung cấp thực phẩm cho tiêu dùng và xuất khẩu, tạo việc làm, cung cấp nguyên liệu cho công nghiệp chế biến, và giúp ngư dân bám biển, gắn kinh tế biển với bảo vệ chủ quyền biển đảo. Nhiệm vụ của người khai thác bao gồm: tuân thủ quy định về vùng, ngư cụ, kích cỡ thủy sản; bảo đảm an toàn cho người và tàu; tham gia cứu hộ, bảo vệ chủ quyền; và treo cờ Tổ quốc trên tàu cá khi khai thác.",
+          "mo_ta_hinh": "Vietnamese fishing boat with the national flag at sea at sunrise, fishermen preparing nets"
+        },
+        {
+          "tieu_de": "Lưới kéo và lưới rê",
+          "y_chinh": [
+            "Lưới kéo: chủ động, lọc nước",
+            "Dắt lưới 1 – 3 giờ",
+            "Lưới rê: thụ động, chặn đường đi",
+            "Ngâm lưới 2 – 4 giờ"
+          ],
+          "loi_doc": "Lưới kéo và lưới rê gồm bốn ý chính. Một, lưới kéo: chủ động, lọc nước. Hai, dắt lưới 1 đến 3 giờ. Ba, lưới rê: thụ động, chặn đường đi. Bốn, ngâm lưới 2 đến 4 giờ. Bây giờ, ta tìm hiểu cụ thể. Phương pháp khai thác phổ biến thứ nhất là lưới kéo. Đây là phương pháp chủ động, hoạt động theo nguyên lí lọc nước bắt thủy sản. Các bước bao gồm: chuẩn bị, thả lưới, dắt lưới và thu lưới. Thời gian dắt lưới thường từ 1 đến 3 giờ; tốc độ dắt khoảng 2 đến 3 ki lô mét mỗi giờ khi bắt tôm, 6 đến 8 ki lô mét mỗi giờ khi bắt cá. Phương pháp thứ hai là lưới rê. Đây là phương pháp thụ động: lưới thả chặn ngang đường di chuyển, thủy sản bơi qua bị vướng lại. Thời gian ngâm lưới thường từ 2 đến 4 giờ.",
+          "mo_ta_hinh": "Two fishing scenes: a trawler pulling a net behind it, and fishermen hauling a long gill net from a small boat"
+        },
+        {
+          "tieu_de": "Lưới vây và câu",
+          "y_chinh": [
+            "Lưới vây: chủ động, bủa vây đàn",
+            "Dùng ánh sáng tập trung đàn",
+            "Câu: chọn lọc cao, ít hại nguồn lợi"
+          ],
+          "loi_doc": "Lưới vây và câu gồm ba ý chính. Một, lưới vây: chủ động, bủa vây đàn. Hai, dùng ánh sáng tập trung đàn. Ba, câu: chọn lọc cao, ít hại nguồn lợi. Bây giờ, ta tìm hiểu cụ thể. Phương pháp thứ ba là lưới vây, cũng là phương pháp chủ động, lọc nước bắt thủy sản. Các bước bao gồm: chuẩn bị, thăm dò đàn thủy sản, thả lưới bủa vây, rồi thu lưới và bắt thủy sản. Với một số loài, người ta dùng đèn để tập trung đàn trước khi vây. Phương pháp thứ tư là câu, có tính chọn lọc cao, không tàn phá nguồn lợi và môi trường, chi phí thấp. Câu gồm hai hình thức: câu có mồi và câu không mồi. Các em hãy so sánh: phương pháp nào thân thiện với môi trường nhất? Chúc mừng các em đã nghe hết 27 bài của chương trình.",
+          "mo_ta_hinh": "Night fishing boat with bright lights attracting squid, and a fisherman with a hand line catching fish"
+        }
+      ],
+      "dan_y": {
+        "tieu_de": "Bài 27 gồm 2 nội dung",
+        "muc": [
+          {
+            "ten": "Ý nghĩa và nhiệm vụ của khai thác nguồn lợi thủy sản",
+            "y": []
+          },
+          {
+            "ten": "Phương pháp khai thác gồm 4 phương pháp",
+            "y": [
+              "Lưới kéo",
+              "Lưới rê",
+              "Lưới vây",
+              "Câu"
+            ]
+          }
+        ]
+      }
     }
   ]
 }
