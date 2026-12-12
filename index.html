@@ -21,6 +21,12 @@ b{font-weight:600}
 @media(max-width:600px){table{font-size:13px}}
 #lg[hidden]{display:none!important}#lgb.on{background:var(--acc);color:#14201a;border-color:transparent}
 </style>
+<script>try{if(/[?&]nhung=1/.test(location.search))document.documentElement.classList.add("nhung")}catch(e){}</script>
+<style>
+html.nhung .hero,html.nhung footer,html.nhung button.nghe,html.nhung .band>.wrap>h2,html.nhung #lgb,html.nhung #lg{display:none!important}
+html.nhung article.ls:not(.chon){display:none}html.nhung section.band:not(:has(article.chon)){display:none}
+html.nhung .band{padding:12px 0 90px}html.nhung article.ls.chon{margin:0}html.nhung .wrap{padding:0 10px}
+</style>
 </head>
 <body>
 <style>
@@ -469,6 +475,11 @@ $('lgb').onclick=()=>setLg(!SHOW);setLg(SHOW);
 $('px').onclick=()=>{halt();const g=document.getElementById('lg');if(g)g.remove();$('pbar').hidden=true;document.body.classList.remove('coplayer');document.querySelectorAll('.ls.dang').forEach(e=>e.classList.remove('dang'))};
 document.querySelectorAll('.sp button').forEach(b=>b.onclick=()=>{rate=+b.dataset.r;au.playbackRate=rate;try{localStorage.setItem('cn12_rate',rate)}catch(e){}document.querySelectorAll('.sp button').forEach(x=>x.classList.toggle('on',x===b))});
 }
+</script>
+<script>
+(function(){if(!document.documentElement.classList.contains("nhung"))return;
+function chon(){var m=(location.hash.match(/b(?:ai-)?(\d+)/)||[])[1]||"1";document.querySelectorAll("article.ls").forEach(function(a){a.classList.toggle("chon",a.id==="b"+m)});window.scrollTo(0,0)}
+chon();window.addEventListener("hashchange",chon);})();
 </script>
 </body>
 </html>
