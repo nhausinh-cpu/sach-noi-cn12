@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đọc sách – Sách nói Công nghệ 12</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-reader theme-forest">
+  <header class="reader-topbar">
+    <div class="container container--reader">
+      <div class="reader-topbar__row">
+        <a class="btn-back" href="index.html" aria-label="Về mục lục">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="8" y1="6" x2="21" y2="6"></line>
+            <line x1="8" y1="12" x2="21" y2="12"></line>
+            <line x1="8" y1="18" x2="21" y2="18"></line>
+            <circle cx="4" cy="6" r="1"></circle>
+            <circle cx="4" cy="12" r="1"></circle>
+            <circle cx="4" cy="18" r="1"></circle>
+          </svg>
+          <span class="btn-back__label">Mục lục</span>
+        </a>
+
+        <div class="reader-topbar__lesson">
+          <div class="reader-topbar__badge" id="lesson-badge">Bài 1</div>
+          <div class="reader-topbar__title" id="lesson-title">Đang tải...</div>
+        </div>
+
+        <div class="reader-topbar__counter" id="page-counter" aria-live="polite">Trang 1 / 1</div>
+      </div>
+    </div>
+    <div class="progress-track" role="progressbar" id="progress-bar" aria-valuemin="1" aria-valuemax="1" aria-valuenow="1" aria-label="Tiến độ đọc bài">
+      <div class="progress-track__fill" id="progress-fill"></div>
+    </div>
+  </header>
+
+  <main class="reader-main">
+    <div class="container container--reader">
+      <article class="page-card" id="page-card" aria-label="Nội dung trang sách">
+        <div class="page-media" id="page-media">
+          <img class="page-media__img" id="page-image" alt="" decoding="async">
+          <div class="page-media__placeholder" id="page-placeholder" hidden>
+            <svg class="page-media__placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <polyline points="21 15 16 10 5 21"></polyline>
+            </svg>
+            <span class="page-media__placeholder-text" id="placeholder-caption">Hình minh hoạ trang sách</span>
+          </div>
+        </div>
+
+        <div class="page-body">
+          <h1 class="page-title" id="page-title">Đang tải nội dung...</h1>
+
+          <ul class="keypoints-list" id="keypoints-list" aria-label="Các ý chính"></ul>
+
+          <div class="reading-options" aria-label="Tuỳ chọn đọc">
+            <div class="speed-group" role="group" aria-label="Tốc độ đọc">
+              <span class="speed-group__label">Tốc độ:</span>
+              <button type="button" class="speed-btn" data-rate="0.8" aria-pressed="false">0,8x</button>
+              <button type="button" class="speed-btn" data-rate="1" aria-pressed="true">1x</button>
+              <button type="button" class="speed-btn" data-rate="1.2" aria-pressed="false">1,2x</button>
+            </div>
+
+            <button type="button" class="auto-toggle" id="btn-auto-next" aria-pressed="false">
+              <span>Tự sang trang</span>
+              <span class="auto-toggle__pill" aria-hidden="true"></span>
+            </button>
+          </div>
+
+          <p class="audio-notice" id="audio-notice" role="status" aria-live="polite" hidden></p>
+
+          <p class="reading-text" id="reading-text"></p>
+
+          <div class="lesson-nav-row">
+            <a class="lesson-nav-link" id="prev-lesson-link" href="doc.html#bai-1" hidden>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+              <span id="prev-lesson-label">Bài trước</span>
+            </a>
+
+            <a class="lesson-nav-link" id="next-lesson-link" href="doc.html#bai-2" hidden>
+              <span id="next-lesson-label">Bài tiếp theo</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <p class="shortcuts-hint">Phím tắt: Mũi tên trái / phải để chuyển trang, phím Cách để nghe hoặc tạm dừng. Trên điện thoại có thể vuốt ngang để sang trang.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Nguồn: SGK Công nghệ 12 – Lâm nghiệp, Thủy sản (Kết nối tri thức với cuộc sống)</p>
+  </footer>
+
+  <nav class="reader-dock" aria-label="Điều khiển đọc sách">
+    <div class="container container--reader reader-dock__inner">
+      <button type="button" class="nav-btn" id="btn-prev" aria-label="Trang trước">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+        <span class="nav-btn__label">Trang trước</span>
+      </button>
+
+      <button type="button" class="play-btn" id="btn-play" aria-label="Nghe đọc trang này">
+        <svg class="icon" id="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <polygon points="6 4 20 12 6 20 6 4"></polygon>
+        </svg>
+        <svg class="icon" id="icon-pause" viewBox="0 0 24 24" fill="currentColor" hidden aria-hidden="true">
+          <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+          <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+        </svg>
+        <span id="btn-play-label">Nghe</span>
+      </button>
+
+      <button type="button" class="nav-btn" id="btn-next" aria-label="Trang sau">
+        <span class="nav-btn__label">Trang sau</span>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
