@@ -1,48 +1,444 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sách nói Công nghệ 12: Lâm nghiệp – Thủy sản</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tóm tắt Công nghệ 12 – Lâm nghiệp, Thủy sản</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1512);--ink:light-dark(#14201a,#e8f1ec);--mute:light-dark(#4d5e55,#a6b8ae);--card:light-dark(#f2f7f3,#16221d);--line:light-dark(#d4e2d8,#2a3a32);--g:light-dark(#1f7a3e,#5fd08a);--gd:#135a2c;--b:light-dark(#0b6fa4,#5cc0f2);--bd:#0a4f78;--acc:#e8a317}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.12;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.scroll{overflow-x:auto}html{scroll-padding-top:20px}
+ul{margin:6px 0 0;padding-left:20px}li{margin:3px 0}
+b{font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}}
+</style>
 </head>
-<body class="page-index">
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <div class="site-header__kicker">Công nghệ 12</div>
-      <h1 class="site-header__title" id="book-title">Sách nói Công nghệ 12: Lâm nghiệp – Thủy sản</h1>
-      <p class="site-header__subtitle" id="book-subtitle">Nghe và nhìn – Bài 1 đến Bài 12 (SGK Kết nối tri thức với cuộc sống)</p>
-    </div>
-  </header>
+<body>
 
-  <main class="site-main">
-    <div class="container">
-      <section class="resume-banner" id="resume-banner" hidden aria-label="Tiếp tục bài đang đọc">
-        <div class="resume-banner__info">
-          <span class="resume-banner__label">Đang đọc dở</span>
-          <span class="resume-banner__title" id="resume-title"></span>
-        </div>
-        <a class="resume-banner__btn" id="resume-link" href="doc.html#bai-1">
-          <span>Đọc tiếp</span>
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <polyline points="9 18 15 12 9 6"></polyline>
-          </svg>
-        </a>
-      </section>
+<style>
+.hero{background:linear-gradient(90deg,var(--gd) 0 50%,var(--bd) 50% 100%);color:#fff;padding:34px 0 26px}
+.hero h1{font-size:clamp(30px,5vw,50px);font-weight:800}
+.hero p{margin:10px 0 0;max-width:60ch;opacity:.92}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin-top:22px}
+.ch{background:rgba(255,255,255,.12);border-radius:12px;padding:12px 14px;color:#fff;text-decoration:none;display:block}
+.ch small{opacity:.8;font-size:13px}.ch strong{display:block;font-size:17px;margin:2px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{background:#fff;color:#14201a;border-radius:99px;padding:2px 10px;font-size:13px;font-weight:600}
+.side{display:flex;gap:18px;margin-top:16px;font-size:14px;flex-wrap:wrap}
+.side i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+</style>
+<header class="hero"><div class="wrap">
+<h1>Công nghệ 12: Lâm nghiệp – Thủy sản<br>Tóm tắt cả chương trình (Bài 1–27)</h1>
+<p>Bám sát SGK Kết nối tri thức với cuộc sống. Mỗi bài gồm ý chính, sơ đồ hoặc bảng so sánh và từ khoá cần nhớ. Bài 1–12 có nút <b>Nghe bài này</b> để nghe đọc từng trang.</p>
+<nav class="map">
+<a class="ch" href="#c1"><small>Chương I</small><strong>Giới thiệu chung về lâm nghiệp</strong><div class="chips"><span>Bài 1</span><span>Bài 2</span></div></a>
+<a class="ch" href="#c2"><small>Chương II</small><strong>Trồng và chăm sóc rừng</strong><div class="chips"><span>Bài 3</span><span>Bài 4</span><span>Bài 5</span></div></a>
+<a class="ch" href="#c3"><small>Chương III</small><strong>Bảo vệ và khai thác rừng bền vững</strong><div class="chips"><span>Bài 6</span><span>Bài 7</span></div></a>
+<a class="ch" href="#c4"><small>Chương IV</small><strong>Giới thiệu chung về thủy sản</strong><div class="chips"><span>Bài 8</span><span>Bài 9</span></div></a>
+<a class="ch" href="#c5"><small>Chương V</small><strong>Môi trường nuôi thủy sản</strong><div class="chips"><span>Bài 10</span><span>Bài 11</span><span>Bài 12</span></div></a>
+<a class="ch" href="#c6"><small>Chương VI</small><strong>Công nghệ giống thủy sản</strong><div class="chips"><span>Bài 13</span><span>Bài 14</span><span>Bài 15</span></div></a>
+<a class="ch" href="#c7"><small>Chương VII</small><strong>Công nghệ thức ăn thủy sản</strong><div class="chips"><span>Bài 16</span><span>Bài 17</span><span>Bài 18</span></div></a>
+<a class="ch" href="#c8"><small>Chương VIII</small><strong>Công nghệ nuôi thủy sản</strong><div class="chips"><span>Bài 19</span><span>Bài 20</span><span>Bài 21</span><span>Bài 22</span></div></a>
+<a class="ch" href="#c9"><small>Chương IX</small><strong>Phòng, trị bệnh thủy sản</strong><div class="chips"><span>Bài 23</span><span>Bài 24</span><span>Bài 25</span></div></a>
+<a class="ch" href="#c10"><small>Chương X</small><strong>Bảo vệ và khai thác nguồn lợi thủy sản</strong><div class="chips"><span>Bài 26</span><span>Bài 27</span></div></a>
+</nav>
+<div class="side"><span><i style="background:#5fd08a"></i>Phần Lâm nghiệp (Bài 1–7)</span><span><i style="background:#5cc0f2"></i>Phần Thủy sản (Bài 8–27)</span></div>
+</div></header>
 
-      <div id="catalog-root">
-        <div class="status-box">Đang tải mục lục sách...</div>
-      </div>
-    </div>
-  </main>
+<style>
+.band{padding:30px 0 8px}
+.band>.wrap>h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;margin-bottom:14px}
+.band>.wrap>h2 small{display:block;font-size:14px;font-weight:600;color:var(--mute);margin-bottom:4px}
+.fo h2{color:var(--g)}.aq h2{color:var(--b)}
+.ls{background:var(--card);border-radius:16px;padding:18px;margin-bottom:18px}
+.ls h3{font-size:20px;font-weight:800;margin-bottom:4px}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:#fff;border-radius:6px;padding:1px 8px;margin-right:6px;vertical-align:2px}
+.fo .tag{background:var(--gd)}.aq .tag{background:var(--bd)}
+.nghe{display:inline-flex;align-items:center;gap:6px;margin:2px 0 10px;padding:8px 16px;min-height:40px;border-radius:99px;background:var(--b);color:#fff;font-weight:600;text-decoration:none;font-size:15px}.fo .nghe{background:var(--g)}.nghe:hover{opacity:.9}
+.key{color:var(--mute);margin:4px 0 12px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.box h4{margin:0;font-size:15px}
+.fo .box h4{color:var(--g)}.aq .box h4{color:var(--b)}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.steps div{flex:1 1 150px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:15px}
+.steps div b{display:block;font-size:13px;color:var(--acc)}
+table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px;background:var(--bg)}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{font-size:14px}
+.note{border-left:4px solid var(--acc);padding:6px 12px;margin-top:12px;background:var(--bg);border-radius:0 8px 8px 0;font-size:15px}
+.num{font-size:28px;font-weight:800;line-height:1}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-top:8px}
+.nums div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;color:var(--mute)}
+.aq .num{color:var(--b)}.fo .num{color:var(--g)}
+.bar{margin-top:8px;font-size:14px}.bar .t{height:22px;background:var(--line);border-radius:6px;position:relative;margin:3px 0 8px}
+.bar .f{position:absolute;inset:0 auto 0 0;background:var(--g);border-radius:6px}
+.bar .m{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--acc)}
+</style>
 
-  <footer class="site-footer">
-    <p>Nguồn: SGK Công nghệ 12 – Lâm nghiệp, Thủy sản (Kết nối tri thức với cuộc sống)</p>
-  </footer>
+<section class="band fo" id="c1"><div class="wrap">
+<h2><small>Chương I</small>Giới thiệu chung về lâm nghiệp</h2>
 
-  <script src="app.js" defer></script>
+<article class="ls" id="b1">
+<h3><span class="tag">Bài 1</span>Vai trò và triển vọng của lâm nghiệp</h3>
+<a class="nghe" href="doc.html#bai-1">&#9654; Nghe bài này</a>
+<p class="key">Lâm nghiệp là ngành kinh tế – kĩ thuật: quản lí, bảo vệ, phát triển, sử dụng rừng; chế biến và thương mại lâm sản.</p>
+<div class="g2">
+<div class="box"><h4>Vai trò với đời sống</h4><ul><li>Cung cấp gỗ, lâm sản, đặc sản (mật ong rừng, sâm Ngọc Linh…).</li><li>Nguyên liệu cho công nghiệp, nông nghiệp, xây dựng; dược liệu quý.</li><li>Tạo việc làm, thu nhập cho đồng bào miền núi; rừng tín ngưỡng.</li></ul></div>
+<div class="box"><h4>Vai trò với môi trường</h4><ul><li>Rừng phòng hộ đầu nguồn: điều hoà dòng chảy, chống xói mòn, giảm lũ lụt.</li><li>Rừng ven biển: chắn sóng, gió, cát bay, nước mặn.</li><li>Rừng đô thị – khu công nghiệp: lọc không khí, giảm ồn.</li><li>Nơi bảo tồn đa dạng sinh học.</li></ul></div>
+<div class="box"><h4>Triển vọng</h4><ul><li>Bảo tồn đa dạng sinh học, bảo vệ môi trường.</li><li>Tiêu dùng và xuất khẩu: mục tiêu 25 tỉ USD xuất khẩu gỗ, lâm sản năm 2030.</li><li>Thực hiện chức năng xã hội: đào tạo nghề, tăng thu nhập vùng rừng.</li></ul></div>
+</div>
+<p style="margin:14px 0 0;font-weight:600">4 đặc trưng của sản xuất lâm nghiệp</p>
+<div class="steps"><div><b>1</b>Đối tượng là cơ thể sống, chu kì dài</div><div><b>2</b>Địa bàn rộng, khó khăn giao thông, cơ sở vật chất</div><div><b>3</b>Đa dạng sản phẩm, nhiều lợi ích đặc thù</div><div><b>4</b>Tính thời vụ cao</div></div>
+<div class="note"><b>Người lao động lâm nghiệp cần:</b> sức khoẻ tốt, chăm chỉ, trách nhiệm; hiểu quy luật sinh trưởng cây rừng; có kĩ năng trồng, chăm sóc, khai thác, bảo vệ rừng, vận hành máy móc; tuân thủ an toàn lao động; yêu thiên nhiên.</div>
+</article>
+
+<article class="ls" id="b2">
+<h3><span class="tag">Bài 2</span>Hoạt động lâm nghiệp cơ bản và nguyên nhân suy thoái rừng</h3>
+<a class="nghe" href="doc.html#bai-2">&#9654; Nghe bài này</a>
+<p class="key">5 hoạt động cơ bản → 4 nguyên nhân chính gây suy thoái → 5 nhóm giải pháp.</p>
+<div class="steps"><div><b>Quản lí rừng</b>Giao, cho thuê, chuyển loại, thu hồi rừng</div><div><b>Bảo vệ rừng</b>Hệ sinh thái, động thực vật, phòng cháy, sinh vật hại</div><div><b>Phát triển rừng</b>Giống, trồng mới, trồng lại, cây phân tán</div><div><b>Sử dụng rừng</b>Khai thác lâm sản, nghiên cứu, du lịch sinh thái</div><div><b>Chế biến, thương mại</b>Lâm sản, gỗ hợp pháp</div></div>
+<div class="g2" style="margin-top:14px">
+<div class="box"><h4>Nguyên nhân suy thoái</h4><ul><li>Khai thác gỗ, lâm sản không hợp lí.</li><li>Chăn thả gia súc (phá rừng làm đồng cỏ).</li><li>Cháy rừng.</li><li>Phá rừng trồng cây công nghiệp, cây đặc sản.</li><li>Khác: chính sách đất đai, di cư…</li></ul></div>
+<div class="box"><h4>Giải pháp khắc phục</h4><ul><li>Lập quy hoạch, kế hoạch bảo vệ và phát triển rừng.</li><li>Giao, cho thuê, thu hồi rừng và đất trồng rừng.</li><li>Kiểm soát từng loại rừng bằng quy chế pháp lí riêng.</li><li>Bảo vệ động, thực vật hoang dã quý hiếm (khu bảo tồn, vườn quốc gia).</li><li>Hệ thống cơ quan quản lí từ trung ương đến địa phương.</li></ul></div>
+</div>
+</article>
+</div></section>
+
+<section class="band fo" id="c2"><div class="wrap">
+<h2><small>Chương II</small>Trồng và chăm sóc rừng</h2>
+
+<article class="ls" id="b3">
+<h3><span class="tag">Bài 3</span>Vai trò, nhiệm vụ của trồng và chăm sóc rừng</h3>
+<a class="nghe" href="doc.html#bai-3">&#9654; Nghe bài này</a>
+<div class="g2">
+<div class="box"><h4>Vai trò trồng rừng</h4><ul><li>Phủ xanh đất trống, đồi núi trọc.</li><li>Cung cấp lâm sản, giảm khai thác rừng tự nhiên.</li><li>Phòng hộ, bảo vệ môi trường.</li></ul></div>
+<div class="box"><h4>Vai trò chăm sóc rừng</h4><ul><li>Giảm cạnh tranh với cây dại, tăng tỉ lệ sống.</li><li>Tạo không gian sinh trưởng, tăng sản lượng, chất lượng gỗ.</li><li>Hạn chế sâu, bệnh.</li></ul></div>
+<div class="box"><h4>Nhiệm vụ</h4><ul><li><b>Trồng rừng:</b> phủ xanh thường xuyên; rừng sản xuất; rừng phòng hộ; rừng đặc dụng.</li><li><b>Chăm sóc:</b> làm cỏ, vun xới, bón phân, tưới nước; tỉa cành; trồng dặm, tỉa thưa.</li></ul></div>
+</div>
+</article>
+
+<article class="ls" id="b4">
+<h3><span class="tag">Bài 4</span>Quy luật sinh trưởng và phát triển của cây rừng</h3>
+<a class="nghe" href="doc.html#bai-4">&#9654; Nghe bài này</a>
+<div class="g2">
+<div class="box"><h4>Sinh trưởng</h4>Tăng kích thước, khối lượng (đường kính, chiều cao, thể tích). <b>Cây sinh trưởng nhanh:</b> đường kính tăng ≥ 2 cm/năm hoặc năng suất ≥ 15 m³/ha/năm.</div>
+<div class="box"><h4>Phát triển</h4>Biến đổi về chất, phát sinh cơ quan (thành thục, ra hoa, kết quả). Hai quá trình gắn bó chặt chẽ.</div>
+</div>
+<svg id="curve" viewBox="0 0 800 230" style="width:100%;height:auto;margin-top:12px;display:block" role="img" aria-label="Đường cong sinh trưởng cây rừng qua 4 giai đoạn">
+<rect x="20" y="20" width="180" height="170" fill="#5fd08a" opacity=".16"/><rect x="200" y="20" width="160" height="170" fill="#5fd08a" opacity=".28"/><rect x="360" y="20" width="220" height="170" fill="#5fd08a" opacity=".42"/><rect x="580" y="20" width="200" height="170" fill="#e8a317" opacity=".2"/>
+<path d="M20 185 C130 182 170 150 230 110 S 360 45 470 35 S 650 28 780 32" fill="none" stroke="#1f7a3e" stroke-width="5"/>
+<g font-size="17" font-weight="700" fill="currentColor"><text x="34" y="46">Non</text><text x="210" y="46">Gần thành thục</text><text x="372" y="70">Thành thục</text><text x="592" y="70">Già cỗi</text></g>
+<g font-size="14" fill="currentColor" opacity=".8"><text x="34" y="66">nảy mầm → ra hoa lần 1</text><text x="210" y="66">3–5 năm sau ra hoa</text><text x="372" y="90">5–10 năm sau ra hoa</text><text x="592" y="90">tăng trưởng ngừng</text></g>
+<text x="20" y="215" font-size="14" fill="currentColor" opacity=".8">Thời gian →</text>
+</svg>
+<div class="g2" style="margin-top:8px">
+<div class="box"><h4>Non</h4>Sinh trưởng mạnh, đáp ứng tốt chăm sóc nhưng chống chịu kém → tập trung chăm sóc.</div>
+<div class="box"><h4>Gần thành thục</h4>Hoa quả tăng, tán hình thành, đề kháng tốt hơn → tiếp tục chăm sóc, tỉa thưa.</div>
+<div class="box"><h4>Thành thục</h4>Sinh trưởng chậm, ra hoa đậu quả mạnh nhất → thu hạt giống tốt; khai thác rừng sản xuất ở cuối giai đoạn.</div>
+<div class="box"><h4>Già cỗi</h4>Trao đổi chất chậm, dễ sâu bệnh → khai thác cây già trong rừng phòng hộ.</div>
+</div>
+</article>
+
+<article class="ls" id="b5">
+<h3><span class="tag">Bài 5</span>Kĩ thuật trồng và chăm sóc rừng</h3>
+<a class="nghe" href="doc.html#bai-5">&#9654; Nghe bài này</a>
+<table><thead><tr><th>Khu vực</th><th>Thời vụ trồng rừng</th></tr></thead><tbody>
+<tr><td>Miền Bắc</td><td>Xuân hoặc xuân hè (tháng 2 – 7)</td></tr>
+<tr><td>Miền Trung</td><td>Mùa mưa (tháng 9 – 12)</td></tr>
+<tr><td>Miền Nam</td><td>Mùa mưa (tháng 5 – 11)</td></tr></tbody></table>
+<p style="margin:6px 0 0;font-size:14px;color:var(--mute)">Lí do chung: thời tiết mát, đủ ẩm → cây sống cao.</p>
+<div class="scroll"><table style="min-width:480px"><thead><tr><th></th><th>Gieo hạt thẳng</th><th>Trồng bằng cây con</th></tr></thead><tbody>
+<tr><td><b>Cách làm</b></td><td>Làm đất toàn diện hoặc cục bộ; gieo toàn diện, theo hàng, theo khóm (3–5 hạt/hố)</td><td>Hố 30×30×30 hoặc 40×40×40 cm, bón lót; cây rễ trần hoặc cây có bầu (xé vỏ, không làm vỡ bầu)</td></tr>
+<tr><td><b>Ưu điểm</b></td><td>Rễ phát triển tự nhiên, gieo được diện rộng</td><td>Tỉ lệ sống cao, tiết kiệm hạt, ít lần chăm sóc</td></tr>
+<tr><td><b>Nhược điểm</b></td><td>Chăm sóc nhiều, tốn hạt, cây con dễ bị côn trùng hại</td><td>Sản xuất cây con phức tạp, tốn chi phí vận chuyển, rễ dễ tổn thương</td></tr></tbody></table></div>
+<p style="margin:14px 0 0;font-weight:600">5 việc chăm sóc rừng</p>
+<div class="steps"><div><b>Làm cỏ, vun xới</b>Liên tục khoảng 3 năm đầu, trước khi bón thúc</div><div><b>Bón phân thúc</b>Tuỳ lập địa, loài cây, giai đoạn</div><div><b>Tưới nước</b>Theo bộ rễ, tuổi cây, lập địa</div><div><b>Tỉa cành, tỉa thưa</b>Cắt cành dưới 1/3 chiều cao tán, đầu mùa khô</div><div><b>Trồng dặm</b>Sau 20–30 ngày, tỉ lệ sống &lt; 85% thì trồng dặm</div></div>
+</article>
+</div></section>
+
+<section class="band fo" id="c3"><div class="wrap">
+<h2><small>Chương III</small>Bảo vệ và khai thác tài nguyên rừng bền vững</h2>
+
+<article class="ls" id="b6">
+<h3><span class="tag">Bài 6</span>Ý nghĩa, nhiệm vụ, thực trạng bảo vệ và khai thác rừng</h3>
+<a class="nghe" href="doc.html#bai-6">&#9654; Nghe bài này</a>
+<div class="g2">
+<div class="box"><h4>Ý nghĩa</h4><ul><li>Bảo vệ môi trường sống của động, thực vật.</li><li>Bảo tồn đa dạng sinh học, nguồn gene quý hiếm.</li><li>Điều hoà không khí, bảo vệ nguồn nước, giảm thiên tai.</li></ul></div>
+<div class="box"><h4>Nhiệm vụ bảo vệ rừng</h4><ul><li><b>Toàn dân:</b> chấp hành Luật Lâm nghiệp, báo cháy và vi phạm.</li><li><b>Chủ rừng:</b> phương án bảo vệ, phòng cháy, chống săn bắt.</li><li><b>UBND các cấp:</b> tuyên truyền, chỉ đạo, thanh tra, xử phạt.</li></ul></div>
+<div class="box"><h4>Nhiệm vụ khai thác bền vững</h4><ul><li>Đúng pháp luật, quy hoạch.</li><li>Hài hoà lợi ích kinh tế và phòng hộ.</li><li>Trồng lại rừng ngay vụ kế tiếp.</li><li>Loài quý hiếm theo quy định và công ước quốc tế.</li></ul></div>
+</div>
+<p style="margin:14px 0 0;font-weight:600">Thực trạng trồng rừng: tăng nhưng chưa đạt mục tiêu (giai đoạn 2006–2020)</p>
+<div class="bar">Rừng tập trung: 0,23 / mục tiêu 0,3 triệu ha/năm<div class="t"><div class="f" style="width:77%"></div></div>
+Cây phân tán: 55 / mục tiêu 200 triệu cây/năm<div class="t"><div class="f" style="width:27.5%"></div></div></div>
+<div class="note">Bảo vệ rừng có tiến bộ: rừng thiệt hại giảm (năm 2021 khoảng 1 229 ha; năm 2022 hơn 1 100 ha) nhưng vẫn cao. Rừng trồng chủ yếu vì kinh tế, cần ưu tiên rừng phòng hộ, đặc dụng.</div>
+</article>
+
+<article class="ls" id="b7">
+<h3><span class="tag">Bài 7</span>Biện pháp bảo vệ và khai thác tài nguyên rừng</h3>
+<a class="nghe" href="doc.html#bai-7">&#9654; Nghe bài này</a>
+<p style="margin:4px 0 0;font-weight:600">6 biện pháp bảo vệ</p>
+<div class="steps"><div><b>1</b>Nâng cao ý thức</div><div><b>2</b>Trồng cây</div><div><b>3</b>Ngăn chặn hành vi phá rừng</div><div><b>4</b>Phòng chống cháy rừng</div><div><b>5</b>Khu bảo tồn thiên nhiên</div><div><b>6</b>Chính sách, luật</div></div>
+<div class="scroll"><table style="min-width:480px;margin-top:14px"><thead><tr><th>Phương thức</th><th>Cách chặt</th><th>Thời gian</th><th>Phục hồi</th></tr></thead><tbody>
+<tr><td><b>Khai thác trắng</b></td><td>Chặt toàn bộ cây</td><td>1 mùa (&lt; 1 năm)</td><td>Trồng rừng</td></tr>
+<tr><td><b>Khai thác dần</b></td><td>Chặt toàn bộ, chia nhiều lần</td><td>3–4 mùa</td><td>Tái sinh tự nhiên</td></tr>
+<tr><td><b>Khai thác chọn</b></td><td>Chọn chặt cây thành thục, giữ cây non, tốt</td><td>Không hạn chế</td><td>Tái sinh tự nhiên</td></tr></tbody></table></div>
+<div class="note">Không khai thác trắng ở nơi dốc cao, mưa nhiều.</div>
+</article>
+</div></section>
+
+<section class="band aq" id="c4"><div class="wrap">
+<h2><small>Chương IV</small>Giới thiệu chung về thủy sản</h2>
+
+<article class="ls" id="b8">
+<h3><span class="tag">Bài 8</span>Vai trò và triển vọng của thủy sản</h3>
+<a class="nghe" href="doc.html#bai-8">&#9654; Nghe bài này</a>
+<div class="g2">
+<div class="box"><h4>Vai trò</h4><ul><li>Thực phẩm giàu protein.</li><li>Nguyên liệu chế biến, xuất khẩu.</li><li>Phát triển kinh tế, tạo việc làm.</li><li>Khẳng định chủ quyền biển đảo, an ninh quốc phòng.</li></ul></div>
+<div class="box"><h4>Triển vọng</h4><ul><li>Lợi thế tự nhiên (bờ biển dài, sông ngòi).</li><li>Nhu cầu tiêu dùng tăng.</li><li>Hội nhập, nhiều hiệp định thương mại.</li><li>Kinh tế biển gắn chủ quyền.</li></ul></div>
+<div class="box"><h4>Xu hướng phát triển</h4><ul><li>Bền vững, bảo vệ nguồn lợi.</li><li>Tăng tỉ lệ nuôi, giảm khai thác.</li><li>Áp dụng công nghệ cao (RAS, IoT…).</li><li>Nuôi theo VietGAP, GlobalGAP.</li></ul></div>
+</div>
+<div class="nums">
+<div><span class="num">3 260 km</span><br>bờ biển</div>
+<div><span class="num">11 tỉ USD</span><br>xuất khẩu năm 2022</div>
+<div><span class="num">9,8 triệu tấn</span><br>mục tiêu sản lượng 2030 (nuôi 7,0)</div>
+<div><span class="num">14–16 tỉ</span><br>USD xuất khẩu/năm, mục tiêu 2030</div>
+</div>
+<div class="note"><b>Người lao động thủy sản cần:</b> sức khoẻ, trách nhiệm; kiến thức nuôi trồng, phòng trị bệnh, khai thác; vận hành thiết bị; an toàn lao động, bảo vệ môi trường; hiểu luật khai thác, xuất khẩu.</div>
+</article>
+
+<article class="ls" id="b9">
+<h3><span class="tag">Bài 9</span>Các nhóm thủy sản và phương thức nuôi phổ biến</h3>
+<a class="nghe" href="doc.html#bai-9">&#9654; Nghe bài này</a>
+<div class="g2">
+<div class="box"><h4>Theo nguồn gốc</h4><ul><li><b>Bản địa:</b> cá diếc, ốc nhồi, ếch đồng.</li><li><b>Nhập nội:</b> cá hồi vân, cá tầm, cá nheo Mĩ.</li></ul></div>
+<div class="box"><h4>Theo cấu tạo (5 nhóm)</h4>Cá · Giáp xác · Thân mềm · Rong, tảo · Bò sát và lưỡng cư</div>
+<div class="box"><h4>Theo tính ăn</h4>Ăn thực vật (trắm cỏ) · Ăn tạp (rô phi) · Ăn động vật (cá quả)</div>
+<div class="box"><h4>Theo môi trường</h4>Nước ngọt · lợ · mặn<br>Ôn đới – nước lạnh (cá tầm, cá hồi) · Nhiệt đới – nước ấm (rô phi, cá tra)</div>
+</div>
+<div class="scroll"><table style="min-width:520px;margin-top:14px"><thead><tr><th>Phương thức</th><th>Đặc điểm</th><th>Ưu điểm</th><th>Nhược điểm</th></tr></thead><tbody>
+<tr><td><b>Quảng canh</b></td><td>Dựa hoàn toàn vào giống, thức ăn tự nhiên; diện tích lớn, mật độ thấp</td><td>Vốn thấp, ít rủi ro, giá bán cao</td><td>Năng suất thấp, khó quản lí</td></tr>
+<tr><td><b>Bán thâm canh</b></td><td>Thức ăn tự nhiên + nhân tạo; kiểm soát một phần</td><td>Dễ vận hành, hợp điều kiện kinh tế</td><td>Năng suất thấp hơn thâm canh</td></tr>
+<tr><td><b>Thâm canh</b></td><td>Giống nhân tạo, thức ăn công nghiệp, nước chủ động, thiết bị hỗ trợ</td><td>Năng suất, hiệu quả cao</td><td>Vốn lớn, rủi ro cao</td></tr></tbody></table></div>
+</article>
+</div></section>
+
+<section class="band aq" id="c5"><div class="wrap">
+<h2><small>Chương V</small>Môi trường nuôi thủy sản</h2>
+
+<article class="ls" id="b10">
+<h3><span class="tag">Bài 10</span>Giới thiệu về môi trường nuôi thủy sản</h3>
+<a class="nghe" href="doc.html#bai-10">&#9654; Nghe bài này</a>
+<div class="g2">
+<div class="box"><h4>Thủy lí</h4><ul><li><b>Nhiệt độ:</b> động vật biến nhiệt, ảnh hưởng hô hấp, tiêu hoá, sinh sản.</li><li><b>Độ trong:</b> cá 20–30 cm, tôm 30–45 cm.</li><li><b>Màu nước:</b> nước ngọt xanh nõn chuối (tảo lục); lợ, mặn vàng nâu (màu trà). Tránh xanh rêu, vàng cam, đỏ gạch.</li></ul></div>
+<div class="box"><h4>Thủy hoá</h4><ul><li><b>pH:</b> tôm thích hợp 6,5–8,5.</li><li><b>NH₃:</b> cho phép &lt; 0,5 mg/L.</li><li><b>Oxygen hoà tan:</b> thiếu thì cá nổi đầu.</li></ul></div>
+<div class="box"><h4>Thủy sinh</h4><ul><li>VSV có lợi (Bacillus, Lactobacillus, Nitrosomonas, Nitrobacter) phân giải chất thải, khí độc.</li><li>VSV có hại (Aeromonas, Vibrio…) gây bệnh → giảm có hại, tăng có lợi.</li></ul></div>
+</div>
+<table><thead><tr><th>Loài</th><th>Giới hạn (°C)</th><th>Thích hợp (°C)</th></tr></thead><tbody>
+<tr><td>Cá rô phi</td><td>10–39</td><td>25–30</td></tr><tr><td>Cá chép</td><td>4–35</td><td>23–28</td></tr><tr><td>Cá tầm</td><td>5–31</td><td>18–25</td></tr><tr><td>Tôm càng xanh</td><td>22–33</td><td>28–30</td></tr><tr><td>Cua biển</td><td>18–32</td><td>25–29</td></tr></tbody></table>
+<p style="margin:14px 0 0;font-weight:600">5 yếu tố ảnh hưởng môi trường nuôi</p>
+<div class="steps"><div><b>Nguồn nước</b>Ngọt (&lt; 5‰), biển ven bờ (&gt; 5‰)</div><div><b>Tính lưu động</b>Nước đứng dễ ô nhiễm → bơm, sục khí, quạt</div><div><b>Thổ nhưỡng</b>Chất trong đất khuếch tán vào nước</div><div><b>Thời tiết</b>Nắng, mưa bão, gió</div><div><b>Quy trình nuôi</b>Mật độ, cho ăn dư thừa</div></div>
+</article>
+
+<article class="ls" id="b11">
+<h3><span class="tag">Bài 11</span>Quản lí môi trường nuôi thủy sản</h3>
+<a class="nghe" href="doc.html#bai-11">&#9654; Nghe bài này</a>
+<p class="key">Vai trò: duy trì điều kiện sống ổn định, ngăn ô nhiễm diện rộng, giảm chi phí xử lí, bảo vệ sức khoẻ con người.</p>
+<div class="steps"><div><b>Trước khi nuôi</b>Kiểm tra, xử lí nguồn nước; có hệ thống dự trữ nước</div><div><b>Trong khi nuôi</b>Thủy lí (che mát, nâng nhiệt); thủy hoá (đo độ mặn, pH, oxygen, NH₃); thủy sinh (tảo); chất thải (chế phẩm vi sinh, enzyme)</div><div><b>Sau khi nuôi</b>Xử lí nước thải: bể lắng, lọc, hoá chất, chế phẩm sinh học</div></div>
+<div class="g2" style="margin-top:14px">
+<div class="box"><h4>Thực hành 1: Đo độ mặn, pH, oxygen hoà tan</h4>Khởi động máy → chọn chế độ đo, nhúng điện cực vào mẫu → đợi 5–10 giây, đọc và ghi kết quả.</div>
+<div class="box"><h4>Thực hành 2: Quan sát sinh vật phù du</h4>Đặt bông lên lam kính, nhỏ mẫu, đậy lamen → soi từ vật kính nhỏ đến lớn → ghi chép, vẽ lại.</div>
+</div>
+</article>
+
+<article class="ls" id="b12">
+<h3><span class="tag">Bài 12</span>Biện pháp xử lí môi trường nuôi thủy sản</h3>
+<a class="nghe" href="doc.html#bai-12">&#9654; Nghe bài này</a>
+<p style="margin:4px 0 0;font-weight:600">4 bước xử lí nước trước khi nuôi</p>
+<div class="steps"><div><b>Bước 1</b>Lắng lọc: loại rác, cá tạp</div><div><b>Bước 2</b>Diệt tạp, khử khuẩn</div><div><b>Bước 3</b>Khử hoá chất tồn dư</div><div><b>Bước 4</b>Bón phân gây màu</div></div>
+<div class="g2" style="margin-top:14px">
+<div class="box"><h4>Sau thu hoạch</h4><ul><li>Bổ sung hệ vi sinh vật có lợi phân giải chất hữu cơ, chất độc.</li><li>Dùng thực vật (tảo, rong) hấp thụ chất độc, rồi động vật (nghêu, sò, hàu) lọc nước.</li></ul></div>
+<div class="box"><h4>Công nghệ sinh học</h4><ul><li><b>Chất thải hữu cơ:</b> chế phẩm Bacillus, Lactobacillus…; enzyme amylase, protease, cellulase.</li><li><b>Khí độc:</b> vi khuẩn chuyển hoá nitrogen.</li><li><b>VSV gây hại:</b> probiotics, Streptomyces đối kháng mầm bệnh.</li></ul></div>
+</div>
+<div class="steps" style="margin-top:12px"><div><b>NH₃ (độc)</b>từ thức ăn thừa, chất thải</div><div><b>Nitrosomonas →</b>NO₂⁻ (độc)</div><div><b>Nitrobacter →</b>NO₃⁻ (ít độc, cây thủy sinh hấp thụ)</div></div>
+</article>
+</div></section>
+
+<section class="band aq" id="c6"><div class="wrap">
+<h2><small>Chương VI</small>Công nghệ giống thủy sản</h2>
+
+<article class="ls" id="b13">
+<h3><span class="tag">Bài 13</span>Vai trò của giống thủy sản</h3>
+<p class="key">Giống thủy sản là loài động vật thủy sản, rong, tảo dùng để sản xuất giống, làm giống: bố mẹ, trứng, tinh, phôi, ấu trùng, mảnh cơ thể, bào tử, con giống. Cá thể cùng giống có ngoại hình, thể chất, sức sinh sản tương đối giống nhau.</p>
+<div class="g2">
+<div class="box"><h4>Giống được bán phải</h4><ul><li>Thuộc danh mục loài được phép kinh doanh.</li><li>Công bố tiêu chuẩn, hợp quy.</li><li>Chất lượng đúng tiêu chuẩn công bố.</li><li>Được kiểm dịch.</li></ul></div>
+<div class="box"><h4>Vai trò 1: Quyết định năng suất</h4>Cùng điều kiện nuôi thâm canh, sau 4 tháng: cá trê vàng đạt 250–300 g/con, cá trê phi đạt 500–1 000 g/con.</div>
+<div class="box"><h4>Vai trò 2: Quy định chất lượng sản phẩm</h4>Mỗi loài, giống có hàm lượng protein, lipid, khoáng, vitamin khác nhau trong phần ăn được.</div>
+</div>
+</article>
+
+<article class="ls" id="b14">
+<h3><span class="tag">Bài 14</span>Sinh sản của cá và tôm</h3>
+<div class="scroll"><table style="min-width:520px"><thead><tr><th></th><th>Cá</th><th>Tôm</th></tr></thead><tbody>
+<tr><td><b>Tuổi thành thục</b></td><td>Rô phi 4–6 tháng; chép 12–18 tháng; cá tra đực 24, cái 36 tháng</td><td>Tôm sú khoảng 8 tháng (90–100 g); tôm thẻ khoảng 10 tháng (40–45 g)</td></tr>
+<tr><td><b>Mùa sinh sản</b></td><td>Miền Bắc tháng 3–4; miền Nam đầu mùa mưa (tháng 5)</td><td>Sú đẻ quanh năm (rộ tháng 3–4, 7–10); thẻ tháng 12 – tháng 4</td></tr>
+<tr><td><b>Phương thức</b></td><td>Đẻ trứng, thụ tinh ngoài trong nước</td><td>Giao vĩ rồi đẻ trứng; tôm nước ngọt ôm trứng ở chân bụng</td></tr>
+<tr><td><b>Điều kiện</b></td><td>Nhiệt độ, oxygen, dòng chảy, giá thể (cá tra bơi ngược dòng lên Campuchia)</td><td>Di cư sinh sản: tôm càng xanh ra cửa sông lợ; tôm sú ra biển sâu</td></tr>
+<tr><td><b>Sức sinh sản</b></td><td>Cao do thụ tinh ngoài (cá tra 500 000–750 000 trứng/cá cái)</td><td>Tôm sú 300 000–1 200 000 trứng/con (tự nhiên)</td></tr></tbody></table></div>
+<p style="margin:14px 0 0;font-weight:600">Ương cá giống: 2 giai đoạn</p>
+<div class="steps"><div><b>Cá bột → cá hương</b>Ao 500–2 000 m², sâu 1,2–1,5 m; mật độ 100–250 con/m²; khoảng 25 ngày</div><div><b>Cá hương → cá giống</b>Ao 1 000–2 000 m²; mật độ 10–20 con/m²; thức ăn đạm 30–40%; 30–60 ngày</div></div>
+<p style="margin:14px 0 0;font-weight:600">Ương tôm giống trong bể (4–8 m³, nước mặn 28–30‰)</p>
+<div class="steps"><div><b>Nauplius</b>Không cho ăn</div><div><b>Zoea</b>Tảo + thức ăn nhân tạo, 4 lần/ngày</div><div><b>Mysis</b>Thức ăn nhân tạo + Artemia</div><div><b>Postlarvae</b>Thu sau khoảng 12 ngày (thẻ), 15 ngày (sú)</div></div>
+<div class="note">Thả giống vào sáng sớm hoặc chiều mát, cân bằng nhiệt độ để tránh sốc. Ấu trùng tôm tắm formol 200 ppm trong 30 giây trước khi thả.</div>
+</article>
+
+<article class="ls" id="b15">
+<h3><span class="tag">Bài 15</span>Ứng dụng công nghệ sinh học trong chọn và nhân giống thủy sản</h3>
+<div class="g2">
+<div class="box"><h4>Chỉ thị phân tử (chọn giống)</h4>Xác định sớm cá thể mang gene mong muốn (lớn nhanh, kháng bệnh), rút ngắn thời gian, giảm chi phí. Ví dụ: cá tra chịu mặn, tôm thẻ lớn nhanh.</div>
+<div class="box"><h4>Kích dục tố</h4>LRHa, HCG, PG, GnRHa: tiêm cho cá đã thành thục để chủ động sinh sản nhân tạo quy mô lớn (tiêm liều sơ bộ rồi liều quyết định).</div>
+<div class="box"><h4>Điều khiển giới tính</h4>Rô phi đực, tôm càng xanh đực lớn nhanh hơn. Trộn 17α-methyl testosterone vào thức ăn cá bột 21 ngày → 85–95% cá đực.</div>
+</div>
+<p style="margin:14px 0 0;font-weight:600">Bảo quản lạnh tinh trùng</p>
+<div class="steps"><div><b>Ngắn hạn</b>Thu tinh → pha loãng với chất bảo quản → thêm kháng sinh → tủ lạnh 0–4 °C (vài giờ đến 1 tháng)</div><div><b>Dài hạn</b>Thu tinh → kiểm tra hoạt lực (&gt; 50%) → pha chất chống đông → làm lạnh trong hơi nitrogen → ngâm nitrogen lỏng −196 °C</div></div>
+</article>
+</div></section>
+
+<section class="band aq" id="c7"><div class="wrap">
+<h2><small>Chương VII</small>Công nghệ thức ăn thủy sản</h2>
+
+<article class="ls" id="b16">
+<h3><span class="tag">Bài 16</span>Thức ăn thủy sản</h3>
+<p class="key">Thành phần: nước + chất khô. Chất khô gồm chất hữu cơ (protein, lipid, carbohydrate, vitamin) và chất vô cơ (khoáng đa lượng Ca, P, Mg…; vi lượng Fe, Cu, Mn, Zn…).</p>
+<div class="g2">
+<div class="box"><h4>Thức ăn hỗn hợp</h4>Đủ chất dinh dưỡng, phù hợp từng loài, từng giai đoạn.</div>
+<div class="box"><h4>Chất bổ sung</h4>Vitamin, khoáng, amino acid: tăng giá trị dinh dưỡng, giúp tiêu hoá, hấp thu tốt.</div>
+<div class="box"><h4>Thức ăn tươi sống</h4>Giun quế, sinh vật phù du, tảo: giàu protein, hợp loài bắt mồi chủ động.</div>
+<div class="box"><h4>Nguyên liệu</h4>Nhóm cung cấp protein, nhóm cung cấp năng lượng và chất phụ gia để phối chế thức ăn.</div>
+</div>
+</article>
+
+<article class="ls" id="b17">
+<h3><span class="tag">Bài 17</span>Phương pháp bảo quản và chế biến thức ăn thủy sản</h3>
+<div class="scroll"><table style="min-width:480px"><thead><tr><th>Nhóm</th><th>Cách bảo quản</th><th>Thời gian</th></tr></thead><tbody>
+<tr><td>Hỗn hợp (viên nổi, chìm)</td><td>Nơi khô, mát; kê kệ cách sàn 10–15 cm</td><td>2–3 tháng</td></tr>
+<tr><td>Chất bổ sung</td><td>Bao gói riêng, dán nhãn, tránh ánh sáng</td><td>Đến 2 năm</td></tr>
+<tr><td>Tươi sống</td><td>Ngăn mát 4–8 °C; tủ đông; nuôi giữ trong bể</td><td>3–5 ngày (mát); cá tạp đông đến 1 tháng</td></tr>
+<tr><td>Nguyên liệu</td><td>Bột cá: sấy khô, bọc kín; ngô, sắn: để dạng hạt, miếng khô</td><td>Tuỳ loại</td></tr></tbody></table></div>
+<p style="margin:14px 0 0;font-weight:600">Chế biến thức ăn công nghiệp</p>
+<div class="steps"><div><b>1</b>Chọn nguyên liệu</div><div><b>2</b>Sơ chế: phơi, sấy, nghiền</div><div><b>3</b>Phối trộn, thêm khoáng, phụ gia</div><div><b>4</b>Trộn chất kết dính, ép viên</div><div><b>5</b>Sấy, đóng gói, bảo quản</div></div>
+<div class="note"><b>Thủ công</b> (quy mô nhỏ): cắt, thái, xay cho vừa miệng con nuôi. <b>Thực hành:</b> cắt cỏ 5–10 cm cho cá trắm cỏ giống; xay cá tạp cho lươn, ba ba, giữ ngăn mát.</div>
+</article>
+
+<article class="ls" id="b18">
+<h3><span class="tag">Bài 18</span>Ứng dụng công nghệ sinh học trong bảo quản, chế biến thức ăn thủy sản</h3>
+<p style="margin:4px 0 0;font-weight:600">Thức ăn giàu lysine từ phế phụ phẩm cá tra (khoảng 60% thân cá không dùng làm thực phẩm)</p>
+<div class="steps"><div><b>1</b>Xử lí nguyên liệu, bỏ phần nhiều mỡ</div><div><b>2</b>Làm khô, nghiền bột</div><div><b>3</b>Thủy phân bằng enzyme</div><div><b>4</b>Ép viên, sấy</div><div><b>5</b>Đóng bao, bảo quản</div></div>
+<p style="margin:14px 0 0;font-weight:600">Lên men khô đậu nành (thay bột cá, tăng protein, bỏ chất kháng dinh dưỡng)</p>
+<div class="steps"><div><b>1</b>Nhân sinh khối vi sinh vật có lợi</div><div><b>2</b>Phối trộn</div><div><b>3</b>Lên men</div><div><b>4</b>Đánh giá chế phẩm</div><div><b>5</b>Sấy 40 °C đến ẩm 9–11%, đóng gói</div></div>
+<div class="note"><b>Bảo quản:</b> bổ sung enzyme và chế phẩm vi sinh ức chế nấm mốc, vi khuẩn để kéo dài thời gian bảo quản.</div>
+</article>
+</div></section>
+
+<section class="band aq" id="c8"><div class="wrap">
+<h2><small>Chương VIII</small>Công nghệ nuôi thủy sản</h2>
+
+<article class="ls" id="b19">
+<h3><span class="tag">Bài 19</span>Công nghệ nuôi một số loài thủy sản phổ biến ở Việt Nam</h3>
+<div class="g2">
+<div class="box"><h4>Cá rô phi trong lồng</h4><ul><li>Đặt nơi quy hoạch, nước sạch: pH 6,5–8,5; oxygen &gt; 4 mg/L; dòng chảy 0,2–0,3 m/s.</li><li>Thả tháng 3–4; tắm nước muối 2% trong 5–10 phút.</li><li>Viên nổi đạm 30–35% rồi 28–30%; 2 lần/ngày; 5–7% rồi 3–5% khối lượng cá.</li><li>Vệ sinh lồng; thu sau 6–8 tháng, cá &gt; 1 kg.</li></ul></div>
+<div class="box"><h4>Tôm thẻ chân trắng trong ao (3 giai đoạn)</h4><ul><li>Ao 1 000–2 000 m², lót bạt HDPE, cống xả giữa ao.</li><li>Giống PL dài 9–11 mm. Mật độ: 500–1 000 → 250–500 → 100–150 con/m².</li><li>Cho ăn 4–6 lần/ngày, kiểm tra sàng ăn; xi phông hằng ngày; thay 20–30% nước mỗi 4–5 ngày.</li><li>Thu khi đạt 30–50 con/kg.</li></ul></div>
+<div class="box"><h4>Ngao Bến Tre ngoài bãi triều</h4><ul><li>Bãi cát bùn (cát 60–80%), độ mặn 15–25‰, phơi bãi không quá 8 giờ/ngày.</li><li>Thả tháng 4–6 và 9–10.</li><li>Ngao ăn lọc, không cần cho ăn; san thưa, vệ sinh lưới.</li><li>Thu sau 12–18 tháng (30–50 con/kg).</li></ul></div>
+</div>
+</article>
+
+<article class="ls" id="b20">
+<h3><span class="tag">Bài 20</span>Nuôi thủy sản theo tiêu chuẩn VietGAP</h3>
+<p class="key">VietGAP: quy phạm thực hành nuôi tốt, nhằm an toàn thực phẩm, giảm dịch bệnh, giảm ô nhiễm, có trách nhiệm xã hội và truy xuất được nguồn gốc. Lợi ích cho cơ sở nuôi, người lao động, cơ sở chế biến và người tiêu dùng.</p>
+<div class="steps"><div><b>1</b>Chuẩn bị nơi nuôi, nhận diện mối nguy</div><div><b>2</b>Giống rõ nguồn gốc, kiểm dịch, khử trùng</div><div><b>3</b>Quản lí thức ăn, môi trường, dịch bệnh (không dùng hormone tăng trưởng)</div><div><b>4</b>Thu hoạch, ghi chép xuất bán</div><div><b>5</b>Thu gom, xử lí chất thải</div><div><b>6</b>Ghi chép, lưu hồ sơ</div><div><b>7</b>Kiểm tra nội bộ ít nhất 1 lần/năm</div></div>
+</article>
+
+<article class="ls" id="b21">
+<h3><span class="tag">Bài 21</span>Một số ứng dụng công nghệ cao trong nuôi thủy sản</h3>
+<p style="margin:4px 0 0;font-weight:600">Hệ thống nuôi tuần hoàn (RAS): nước được xử lí và quay lại bể nuôi</p>
+<div class="steps"><div><b>1 Bể nuôi</b>Nước thải đi ra</div><div><b>2 Lọc cơ học</b>Giữ chất thải rắn</div><div><b>3 Bể chứa</b>Chất thải hoà tan</div><div><b>4 Lọc sinh học</b>Vi khuẩn chuyển hoá NH₃, NO₂⁻, H₂S; bổ sung oxygen</div><div><b>5 Bể nước sạch</b>Quay lại bể nuôi</div></div>
+<div class="g2" style="margin-top:14px">
+<div class="box"><h4>RAS</h4><b>Ưu:</b> năng suất cao, tiết kiệm nước, an toàn sinh học. <b>Nhược:</b> chỉ hợp loài giá trị cao (cá hồi, cá tầm, tôm hùm), vốn và điện năng lớn. Kết hợp trồng rau thủy canh gọi là Aquaponic.</div>
+<div class="box"><h4>Biofloc</h4>Hạt lơ lửng gồm vi khuẩn, tảo, động vật nguyên sinh; giữ tỉ lệ C/N 10–20/1 để vi khuẩn biến chất thải thành thức ăn. Nuôi tôm thẻ: giảm chi phí 17%, thức ăn 30%, tỉ lệ sống 95%. Hợp với tôm, rô phi, cá chép.</div>
+</div>
+</article>
+
+<article class="ls" id="b22">
+<h3><span class="tag">Bài 22</span>Bảo quản và chế biến sản phẩm thủy sản</h3>
+<div class="g2">
+<div class="box"><h4>Bảo quản</h4><ul><li><b>Lạnh</b> (dưới 4 °C): ức chế enzyme, vi sinh vật.</li><li><b>Làm khô</b> (phơi, sấy): 6 tháng – 1 năm.</li><li><b>Ướp muối</b>: chênh lệch nồng độ muối ức chế vi sinh vật.</li><li><b>Công nghệ cao:</b> bọt khí nitrogen nano (UFB) giữ tươi cá ngừ; hầm polyurethane giữ hải sản 20 ngày (hầm thường 7 ngày).</li></ul></div>
+<div class="box"><h4>Chế biến</h4><ul><li><b>Nước mắm:</b> chuẩn bị cá, muối → ủ chượp 6–12 tháng → rút, lọc → đóng chai.</li><li><b>Tôm chua:</b> sơ chế, ngâm rượu → gia vị → ủ 5–7 ngày.</li><li><b>Cá phi lê đông lạnh:</b> cấp đông tâm ≤ −18 °C, kho −20 ± 2 °C.</li><li><b>Đóng hộp</b>; <b>surimi</b> từ mực nhờ enzyme tạo gel.</li></ul></div>
+</div>
+<div class="note"><b>Thực hành:</b> phơi, sấy khô cá, tôm, mực; làm chả cá (sơ chế → để đông 2 giờ → xay với gia vị → nặn viên → chiên hoặc trữ đông).</div>
+</article>
+</div></section>
+
+<section class="band aq" id="c9"><div class="wrap">
+<h2><small>Chương IX</small>Phòng, trị bệnh thủy sản</h2>
+
+<article class="ls" id="b23">
+<h3><span class="tag">Bài 23</span>Vai trò của phòng, trị bệnh thủy sản</h3>
+<p class="key">Bệnh thủy sản là trạng thái không bình thường khi có nguyên nhân tác động: phản xạ chậm, tách đàn, mất thăng bằng, bỏ ăn, chậm lớn, có tổn thương, nặng thì chết. Mầm bệnh xâm nhập qua con giống, nguồn nước, thức ăn, dụng cụ, kí chủ trung gian.</p>
+<div class="steps"><div><b>Với thủy sản</b>Tăng tỉ lệ sống, bảo vệ đàn giống</div><div><b>Với con người</b>Hạn chế bệnh lây sang người (sán lá gan, Vibrio…), giảm tồn dư thuốc</div><div><b>Kinh tế – xã hội</b>Giảm thiệt hại, tăng thu nhập</div><div><b>Môi trường</b>Hạn chế lây lan, ô nhiễm nước</div></div>
+</article>
+
+<article class="ls" id="b24">
+<h3><span class="tag">Bài 24</span>Một số bệnh thủy sản phổ biến và biện pháp phòng, trị</h3>
+<div class="scroll"><table style="min-width:620px"><thead><tr><th>Bệnh</th><th>Tác nhân</th><th>Dấu hiệu, thời điểm</th><th>Phòng, trị</th></tr></thead><tbody>
+<tr><td><b>Lồi mắt</b> (cá rô phi)</td><td>Vi khuẩn <i>Streptococcus agalactiae</i> (Gram dương)</td><td>Thân đen, xuất huyết, lồi mắt, bơi xoay tròn; mùa hè, mật độ cao; chết 30–70%</td><td>Khử trùng ao, nước; trộn chất diệt khuẩn (allicin, dịch tỏi…) vào thức ăn 5–7 ngày, thêm vitamin C</td></tr>
+<tr><td><b>Gan thận mủ</b> (cá tra)</td><td>Vi khuẩn <i>Edwardsiella ictaluri</i> (Gram âm)</td><td>Bụng chướng; gan, thận, lách có đốm trắng 0,5–2,5 mm; mùa xuân, thu mát; chết 60–70%</td><td>Như trên; kiểm tra định kì, tránh sốc</td></tr>
+<tr><td><b>Hoại tử thần kinh VNN</b> (cá biển)</td><td><i>Betanodavirus</i> (RNA)</td><td>Bơi hỗn loạn, đầu chúc xuống, bóng hơi phồng; tháng 8–10; cá 2–4 cm chết 70–100%</td><td>Chưa có thuốc: phòng tổng hợp, dùng vaccine</td></tr>
+<tr><td><b>Đốm trắng</b> (tôm)</td><td>Virus DNA</td><td>Đốm trắng 0,5–2 mm trên vỏ; chết đến 100% sau 3–10 ngày; khi thời tiết đổi đột ngột</td><td>Chưa có thuốc: giống sạch bệnh, an toàn sinh học; không xả nước ao bệnh khi chưa khử trùng</td></tr></tbody></table></div>
+</article>
+
+<article class="ls" id="b25">
+<h3><span class="tag">Bài 25</span>Ứng dụng công nghệ sinh học trong phòng, trị bệnh thủy sản</h3>
+<div class="g2">
+<div class="box"><h4>Chẩn đoán sớm</h4><ul><li><b>PCR:</b> thu mẫu → tách DNA → nhân gene đích, đọc kết quả. Real-time PCR còn biết mức nhiễm nặng hay nhẹ.</li><li><b>Kit chẩn đoán nhanh:</b> làm tại hiện trường, đọc kết quả sau khoảng 15 phút.</li></ul></div>
+<div class="box"><h4>Vaccine</h4>Vaccine vô hoạt: chi phí cao, bảo hộ ngắn. <b>Vaccine DNA:</b> gắn gene mã hoá kháng nguyên vào plasmid, nhân trong vi khuẩn; ổn định, rẻ hơn, an toàn hơn.</div>
+<div class="box"><h4>Chế phẩm vi sinh và thảo dược</h4><ul><li>Vi sinh: phân lập → nhân sinh khối (Bacillus ở pH 7–7,5, 30–35 °C) → phối trộn → đóng gói.</li><li>Thảo dược: tỏi lên men giàu allicin (10–15 ngày mùa hè), trộn 2 lít/1 tấn thức ăn.</li></ul></div>
+</div>
+</article>
+</div></section>
+
+<section class="band aq" id="c10"><div class="wrap">
+<h2><small>Chương X</small>Bảo vệ và khai thác nguồn lợi thủy sản</h2>
+
+<article class="ls" id="b26">
+<h3><span class="tag">Bài 26</span>Bảo vệ nguồn lợi thủy sản</h3>
+<p class="key">Nguồn lợi thủy sản: tài nguyên sinh vật trong vùng nước tự nhiên có giá trị kinh tế, khoa học, du lịch, giải trí; thuộc sở hữu toàn dân, Nhà nước thống nhất quản lí.</p>
+<div class="g2">
+<div class="box"><h4>Ý nghĩa</h4><ul><li>Bảo vệ loài, nhất là loài quý hiếm.</li><li>Phục hồi, tái tạo nguồn lợi.</li><li>Phục vụ kinh tế, khoa học, du lịch.</li><li>Bảo vệ đa dạng sinh học, cân bằng sinh thái.</li></ul></div>
+<div class="box"><h4>Nhiệm vụ</h4><ul><li>Lập kế hoạch quản lí; khai thác đúng luật.</li><li>Dành đường di cư, hành lang cho thủy sản.</li><li>Bồi thường thiệt hại khi gây tổn hại nguồn lợi.</li></ul></div>
+<div class="box"><h4>Biện pháp</h4><ul><li>Khai thác đúng luật; cấm thuốc nổ, hoá chất, chích điện; không khai thác mùa sinh sản.</li><li>Thả bổ sung loài quý hiếm.</li><li>Lập khu bảo tồn biển.</li><li>Bảo vệ môi trường sống.</li></ul></div>
+</div>
+</article>
+
+<article class="ls" id="b27">
+<h3><span class="tag">Bài 27</span>Khai thác nguồn lợi thủy sản</h3>
+<p class="key">Ý nghĩa: thực phẩm trong nước và xuất khẩu, việc làm, nguyên liệu chế biến, giúp ngư dân bám biển giữ chủ quyền. Nhiệm vụ: đúng vùng, ngư cụ, kích cỡ; an toàn người và tàu; tham gia cứu hộ, treo cờ Tổ quốc trên tàu.</p>
+<div class="scroll"><table style="min-width:520px"><thead><tr><th>Phương pháp</th><th>Kiểu</th><th>Nguyên lí</th><th>Điểm cần nhớ</th></tr></thead><tbody>
+<tr><td><b>Lưới kéo</b></td><td>Chủ động</td><td>Lọc nước bắt thủy sản, giữ ở đụt lưới</td><td>Dắt lưới 1–3 giờ; tôm 2–3 km/giờ, cá 6–8 km/giờ</td></tr>
+<tr><td><b>Lưới rê</b></td><td>Thụ động</td><td>Chặn ngang đường đi, thủy sản vướng lưới</td><td>Ngâm lưới 2–4 giờ</td></tr>
+<tr><td><b>Lưới vây</b></td><td>Chủ động</td><td>Lọc nước, bủa vây đàn</td><td>Thăm dò đàn; có thể dùng ánh sáng tập trung đàn</td></tr>
+<tr><td><b>Câu</b></td><td>Có mồi, không mồi</td><td>Thủy sản ăn mồi hoặc mắc lưỡi</td><td>Chọn lọc cao, ít hại nguồn lợi, chi phí thấp</td></tr></tbody></table></div>
+</article>
+</div></section>
+
+<style>
+footer{padding:18px 0 34px;font-size:14px;color:var(--mute)}
+</style>
+<footer><div class="wrap">Nguồn: SGK Công nghệ 12 – Lâm nghiệp, Thủy sản (Kết nối tri thức với cuộc sống), Bài 1–27.</div></footer>
 </body>
 </html>
