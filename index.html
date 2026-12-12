@@ -36,7 +36,7 @@ b{font-weight:600}
 </style>
 <header class="hero"><div class="wrap">
 <h1>Công nghệ 12: Lâm nghiệp – Thủy sản<br/>Tóm tắt cả chương trình (Bài 1–27)</h1>
-<p>Bám sát SGK Kết nối tri thức với cuộc sống. Mỗi bài gồm ý chính, sơ đồ hoặc bảng so sánh và từ khoá cần nhớ. Mỗi bài có nút <b>Nghe bài này</b>: bấm vào là nghe giảng ngay trên trang.</p>
+<p>Mỗi bài gồm ý chính, sơ đồ hoặc bảng so sánh và từ khoá cần nhớ. Mỗi bài có nút <b>Nghe bài này</b>: bấm vào là nghe giảng ngay trên trang.</p>
 <nav class="map">
 <a class="ch" href="#c1"><small>Chương I</small><strong>Giới thiệu chung về lâm nghiệp</strong><div class="chips"><span>Bài 1</span><span>Bài 2</span></div></a>
 <a class="ch" href="#c2"><small>Chương II</small><strong>Trồng và chăm sóc rừng</strong><div class="chips"><span>Bài 3</span><span>Bài 4</span><span>Bài 5</span></div></a>
@@ -74,7 +74,7 @@ b{font-weight:600}
 .pbar .ti b{color:var(--acc);white-space:nowrap}.pbar .ti span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pbar .row{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:center}
 .pbar button{font:inherit;font-size:15px;font-weight:600;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 12px;cursor:pointer}
-.pbar #pp{background:var(--gd);color:#fff;border-color:transparent;min-width:118px}
+.pbar #pp{background:linear-gradient(180deg,#ffb300,#f57c00);color:#1a1200;border-color:transparent;min-width:150px;min-height:52px;font-size:18px;font-weight:800;box-shadow:0 4px 14px rgba(245,124,0,.55)}.pbar #pp.dang{background:linear-gradient(180deg,#ef5350,#c62828);color:#fff;box-shadow:0 0 0 0 rgba(239,83,80,.6);animation:nhip 1.6s infinite}@keyframes nhip{0%{box-shadow:0 0 0 0 rgba(239,83,80,.55)}70%{box-shadow:0 0 0 12px rgba(239,83,80,0)}100%{box-shadow:0 0 0 0 rgba(239,83,80,0)}}
 .pbar .sp button.on{background:var(--acc);color:#14201a;border-color:transparent}
 .pbar .x{min-width:44px}
 .pbar .tr{height:4px;background:var(--line);border-radius:4px;margin-top:6px;overflow:hidden}.pbar .tr i{display:block;height:100%;width:0;background:var(--acc)}
@@ -454,7 +454,7 @@ function panel(){const a=document.getElementById('b'+L.so);if(!a)return;let g=do
 const p=L.trang[k];SS=sents(p.loi_doc);g.innerHTML='<h4>Lời giảng · Mục '+(k+1)+'/'+L.trang.length+'</h4><h5>'+esc(p.tieu_de)+'</h5><p>'+SS.map((x,i)=>'<s data-i="'+i+'">'+esc(x.t)+'</s>').join('')+'</p>';g.hidden=!SHOW;(SHOW?g:a).scrollIntoView({behavior:'smooth',block:'start'})}
 function setLg(v){SHOW=v;try{localStorage.setItem('sn-lg2',v?'1':'0')}catch(e){}const b=$('lgb');b.setAttribute('aria-pressed',v);b.classList.toggle('on',v);b.textContent=v?'Ẩn lời giảng':'Lời giảng';const g=$('lg');if(g){g.hidden=!v;if(v)g.scrollIntoView({behavior:'smooth',block:'start'})}}
 function hl(i){document.querySelectorAll('#lg s').forEach(x=>x.classList.toggle('hl',+x.dataset.i===i))}
-function ui(){const p=L.trang[k];$('pb-b').textContent='Bài '+L.so+' · Mục '+(k+1)+'/'+L.trang.length;$('pb-t').textContent=p.tieu_de;$('pp').innerHTML=on?'&#10074;&#10074; Tạm dừng':'&#9654; Nghe';$('pb-p').style.width=((k+1)/L.trang.length*100)+'%'}
+function ui(){const p=L.trang[k];$('pb-b').textContent='Bài '+L.so+' · Mục '+(k+1)+'/'+L.trang.length;$('pb-t').textContent=p.tieu_de;$('pp').innerHTML=on?'&#10074;&#10074; Tạm dừng':'&#9654; Nghe';$('pp').classList.toggle('dang',on);$('pb-p').style.width=((k+1)/L.trang.length*100)+'%'}
 function halt(){on=false;au.pause();if(window.speechSynthesis)speechSynthesis.cancel()}
 function play(){on=true;ui();panel();TM=null;fetch('am-thanh/bai-'+pad(L.so)+'-trang-'+pad(k+1)+'.json').then(r=>r.ok?r.json():null).then(j=>{TM=j&&j.sentences}).catch(()=>{});const st='am-thanh/bai-'+pad(L.so)+'-trang-'+pad(k+1)+'.mp3';au.src=st;au.playbackRate=rate;au.onerror=()=>{if(on)tts()};au.play().catch(()=>{if(on)tts()})}
 function tts(){if(!window.speechSynthesis){halt();ui();return}speechSynthesis.cancel();const t=SS.map(x=>x.t);const v=speechSynthesis.getVoices().find(x=>/^vi/i.test(x.lang));let i=0;const go=()=>{if(!on)return;if(i>=t.length){next(true);return}hl(i);const u=new SpeechSynthesisUtterance(t[i]);u.lang='vi-VN';if(v)u.voice=v;u.rate=rate;u.onend=()=>{i++;go()};speechSynthesis.speak(u)};go()}

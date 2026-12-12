@@ -59,7 +59,7 @@ a{color:inherit}
 .bar .in{max-width:820px;margin:0 auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center}
 .bar button{font:inherit;font-size:15px;font-weight:600;min-height:46px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px;cursor:pointer}
 .bar button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.bar #play{background:var(--td);color:#fff;border-color:transparent;min-width:120px;font-size:17px}
+.bar{box-shadow:0 -6px 18px rgba(0,0,0,.2)}.bar #play{background:linear-gradient(180deg,#ffb300,#f57c00);color:#1a1200;border-color:transparent;min-width:160px;min-height:54px;font-size:19px;font-weight:800;box-shadow:0 4px 14px rgba(245,124,0,.55)}.bar #play.dang{background:linear-gradient(180deg,#ef5350,#c62828);color:#fff;animation:nhip 1.6s infinite}@keyframes nhip{0%{box-shadow:0 0 0 0 rgba(239,83,80,.55)}70%{box-shadow:0 0 0 12px rgba(239,83,80,0)}100%{box-shadow:0 0 0 0 rgba(239,83,80,0)}}
 .bar .sp{display:flex;gap:4px}.bar .sp button{padding:0 10px;min-width:52px}.bar .sp button.on{background:var(--t);color:var(--bg);border-color:transparent}
 .msg{max-width:820px;margin:0 auto;font-size:13px;color:var(--mute);text-align:center;min-height:0}
 </style>
@@ -104,7 +104,7 @@ function render(){
 function mark(scroll){cards.forEach((c,i)=>c.classList.toggle('on',i===cur));$('#prog').style.width=((cur+1)/cards.length*100)+'%';if(scroll&&cards[cur])cards[cur].scrollIntoView({behavior:'smooth',block:'start'})}
 function hl(k){const c=cards[cur];if(!c)return;c.querySelectorAll('.ld s').forEach(s=>s.classList.toggle('hl',+s.dataset.k===k))}
 function clearHl(){document.querySelectorAll('.ld s.hl').forEach(s=>s.classList.remove('hl'))}
-function setBtn(){$('#play').innerHTML=playing?'&#10074;&#10074; Tạm dừng':'&#9654; Nghe'}
+function setBtn(){$('#play').innerHTML=playing?'&#10074;&#10074; Tạm dừng':'&#9654; Nghe';$('#play').classList.toggle('dang',playing)}
 function stop(){playing=false;audio.pause();if(window.speechSynthesis)speechSynthesis.cancel();clearHl();setBtn()}
 function sentIdxAt(t){if(!timings)return -1;const p=lesson.trang[cur].loi_doc;let ci=-1;for(const s of timings)if(t>=s.start)ci=s.charStart;else break;if(ci<0)return 0;const ss=splitSent(p);let k=0;ss.forEach((s,i)=>{if(s.s<=ci)k=i});return k}
 async function start(){
