@@ -495,12 +495,12 @@ function boSang(){document.querySelectorAll('.dang-doc').forEach(e=>e.classList.
 function ui(){const n=SEG.length;$('pb-b').textContent='Bài '+soBai+' · '+(n?Math.min(k+1,n):0)+'/'+n;$('pb-t').textContent=SEG[k]?SEG[k].t:'';
   $('pp').innerHTML=on?'&#10074;&#10074; Tạm dừng':'&#9654; Nghe';$('pp').classList.toggle('dang',on);$('pb-p').style.width=(n?(k+1)/n*100:0)+'%'}
 const KA=(()=>{let W=window;try{if(window.top!==window&&window.top.document)W=window.top}catch(e){}
-  let a=null;const ms=W.navigator&&W.navigator.mediaSession;
-  return{bat(){try{if(!a){a=new W.Audio(new URL('am-thanh/im-lang.mp3',location.href).href);a.loop=true;a.volume=0.05}a.play().catch(()=>{})}catch(e){}
+  let a=null,wl=null,muon=false;const ms=W.navigator&&W.navigator.mediaSession;const giuSang=()=>{try{if(muon&&!wl&&W.navigator.wakeLock&&W.document.visibilityState==='visible')W.navigator.wakeLock.request('screen').then(x=>{wl=x;x.addEventListener('release',()=>{wl=null})}).catch(()=>{})}catch(e){}};W.document.addEventListener('visibilitychange',giuSang);
+  return{bat(){muon=true;giuSang();try{if(!a){a=new W.Audio(new URL('am-thanh/im-lang.mp3',location.href).href);a.loop=true;a.volume=0.05}a.play().catch(()=>{})}catch(e){}
     if(ms)try{const h=document.querySelector('#b'+soBai+' h3');ms.metadata=new W.MediaMetadata({title:h?[...h.childNodes].map(n=>n.textContent).join(' ').replace(/\s+/g,' ').trim():'Bài '+soBai,artist:'Ôn tập Công nghệ 12'});ms.playbackState='playing';
       ms.setActionHandler('play',()=>play());ms.setActionHandler('pause',()=>{halt();ui()});
       ms.setActionHandler('nexttrack',()=>{if(k<SEG.length-1){k++;play()}});ms.setActionHandler('previoustrack',()=>{if(k>0)k--;play()})}catch(e){}},
-    tat(){try{a&&a.pause()}catch(e){}if(ms)try{ms.playbackState='paused'}catch(e){}}}})();
+    tat(){muon=false;try{wl&&wl.release()}catch(e){}wl=null;try{a&&a.pause()}catch(e){}if(ms)try{ms.playbackState='paused'}catch(e){}}}})();
 function halt(){on=false;phien++;if(window.speechSynthesis)speechSynthesis.cancel();boSang();KA.tat()}
 function play(){if(!SEG.length)return;if(!window.speechSynthesis){$('pb-t').textContent='Máy này chưa hỗ trợ đọc tiếng Việt.';return}
   on=true;const ph=++phien;speechSynthesis.cancel();KA.bat();ui();const s=SEG[k];boSang();s.el.classList.add('dang-doc');if(!document.hidden)s.el.scrollIntoView({behavior:'smooth',block:'center'});
